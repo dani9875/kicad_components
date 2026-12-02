@@ -6,12 +6,12 @@
 	(descr "Slide Switch DPDT 300mA @ 6V Surface Mount Rectangular Columnar JS202011SCQN, LCSC C221666")
 	(tags "SMD JS202011SCQN")
 	(property "Reference" "REF**"
-		(at 0 -6.75 0)
+		(at 0 -4.9022 0)
 		(layer "F.SilkS")
-		(uuid "90c1eb95-4809-44e3-a63a-1e6fe84a7a1e")
+		(uuid "a07fdd77-0a38-406c-bd01-abfaca50d2c3")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -19,7 +19,8 @@
 	(property "Value" "[SLIDE_SWITCH]C&K JS202011SCQN"
 		(at 0 6.75 0)
 		(layer "F.Fab")
-		(uuid "958bb711-4132-4d91-99ac-8f56e4ee9686")
+		(hide yes)
+		(uuid "00e49926-4db7-4771-bb6b-9273da11e1f8")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "00ef2596-94e6-4181-b0e2-be7e89609de8")
+		(uuid "73c56ce0-39a6-400b-a44e-2d89c526fbaa")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "61f1386e-2796-4514-b59c-1a2de70af4f5")
+		(uuid "d7eac227-f759-49f0-a0f0-063968f647e1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "83430736-9c57-41f3-9815-c1e09baef8ab")
+		(uuid "73aa15dc-4ae1-4a55-9a65-047412bb10d6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "207021c6-43f2-4420-b97b-fdcdd296f6b2")
+		(uuid "24327ba5-7c65-41ec-93bf-abd8286bc182")
 	)
 	(fp_line
 		(start -4.5 1.8)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "022e9279-6d4e-4678-92f8-f82472c8cf98")
+		(uuid "84ce4499-d46c-466d-bc78-adf492f860eb")
 	)
 	(fp_line
 		(start -3.37 1.8)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0e84ecf1-a975-4518-aff1-9e2d39a79c3d")
+		(uuid "9f6ed7d2-dcf1-4461-8db7-9295b0fcd223")
 	)
 	(fp_line
 		(start -2.54 -1.02)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9a7ac295-aaca-4c45-b9f3-3f00d9e64c41")
+		(uuid "4d81fc4b-2682-4b61-b89f-3a46bb5dbc51")
 	)
 	(fp_line
 		(start -2.54 1.02)
@@ -110,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "54107820-2422-47e6-9f06-2be4eacf8cc5")
+		(uuid "73e93e0f-7dcd-4aa3-adbd-1b3bd89565c6")
 	)
 	(fp_line
 		(start -1.71 -1.8)
@@ -120,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "53f69a98-240f-4b07-9ed3-44ef4ebce748")
+		(uuid "c48bbc93-8462-456b-9e5a-34ac49ec42c8")
 	)
 	(fp_line
 		(start -0.83 1.8)
@@ -130,7 +131,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "65d756e9-d0e8-41a6-842a-5cb44fc01b97")
+		(uuid "c0bc8907-48fd-4500-abf0-b3cdce085dde")
 	)
 	(fp_line
 		(start -0.76 -1.02)
@@ -140,7 +141,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "5bc1bf1b-6fde-41c3-ac48-bcaf1f3fb9e5")
+		(uuid "ab452916-c34e-41a9-92f4-ce8b85e4cd97")
 	)
 	(fp_line
 		(start 0.3 -0.9)
@@ -150,7 +151,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "acb6b06f-0311-4430-9a69-9aaa61d82b00")
+		(uuid "f6aeeeff-1e21-405d-8e3a-3637616cfd7a")
 	)
 	(fp_line
 		(start 0.3 0.9)
@@ -160,7 +161,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d1eac2b2-fece-48de-9051-551cdf638ee9")
+		(uuid "7e716323-d61f-4adb-910b-e58cd4fbf89f")
 	)
 	(fp_line
 		(start 0.83 -1.8)
@@ -170,7 +171,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "dc1a6ef3-7837-45a6-a73d-17802ec5b27a")
+		(uuid "cc94b237-b447-4f7f-a946-ef229f12a782")
 	)
 	(fp_line
 		(start 1.71 1.8)
@@ -180,7 +181,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "37432f89-3b34-4cd9-9d3f-c5d32203deaa")
+		(uuid "53c039ea-43fd-4f11-9f0b-e94e9a7bec7b")
 	)
 	(fp_line
 		(start 1.8 -0.9)
@@ -190,7 +191,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d2000aa1-1f2e-47f7-9e0a-cf4931746cff")
+		(uuid "1932c4e8-239b-4118-9d62-b89bf719a1e9")
 	)
 	(fp_line
 		(start 1.8 0.9)
@@ -200,7 +201,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "38f33b44-53dd-4ee7-8324-d13d2021417f")
+		(uuid "a8212b78-a043-473e-a5ca-04b6a6f5f05b")
 	)
 	(fp_line
 		(start 2.54 -1.02)
@@ -210,7 +211,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0559d40f-67d1-4168-8fec-cd10a989433c")
+		(uuid "60453f48-73c0-4acf-ae6c-d23efffacd99")
 	)
 	(fp_line
 		(start 2.54 1.02)
@@ -220,7 +221,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a9853d99-00a9-4a12-9374-20108743de6f")
+		(uuid "a767f9dd-368e-4501-a044-5fb9428a6d68")
 	)
 	(fp_line
 		(start 3.37 -1.8)
@@ -230,7 +231,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c6f4dd48-5b79-40ce-8d10-c65710c57c69")
+		(uuid "e3ddda89-acba-42fb-8fe6-561b7d4ac6a3")
 	)
 	(fp_line
 		(start 4.5 -1.8)
@@ -240,7 +241,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "607eb011-ac59-4a3c-bf94-0d1b15ad940d")
+		(uuid "b246a075-dcf7-4b6f-ae7e-1b69fe6e741e")
 	)
 	(fp_line
 		(start 4.5 1.8)
@@ -250,100 +251,37 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3a8b620e-af19-4bb0-8f02-d66bdf46d708")
+		(uuid "003c90c5-b9cf-4de5-9473-ebd1fd8877b6")
 	)
 	(fp_circle
-		(center -4.5 2.4)
-		(end -4.4 2.4)
+		(center -3.81 2.4)
+		(end -3.71 2.4)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "dae3fe50-093c-4197-8249-a3da35378347")
+		(uuid "c64ce750-0db7-4188-96a6-6c83d31ad275")
 	)
-	(fp_circle
-		(center -4.5 3.75)
-		(end -4.47 3.75)
+	(fp_rect
+		(start -4.953 -4.191)
+		(end 4.953 4.2418)
 		(stroke
-			(width 0.06)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "F.SilkS")
-		(uuid "c99c3645-317f-42b0-8e4b-c4a1eda4c0e3")
-	)
-	(fp_circle
-		(center -2.7 3.9)
-		(end -2.6 3.9)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "ddfebf78-6f4a-4af9-8c98-2f896fa856a9")
-	)
-	(fp_line
-		(start -4.5 -1.75)
-		(end 4.5 -1.75)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "fabdf60a-16c1-4d0e-8d96-1889dcc139d0")
-	)
-	(fp_line
-		(start -4.5 1.75)
-		(end -4.5 -1.75)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "581ca5df-8841-4662-a8c2-5d85663f613d")
-	)
-	(fp_line
-		(start 4.5 -1.75)
-		(end 4.5 1.75)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "0c18f754-cd66-4d84-bf10-40914d0b0a82")
-	)
-	(fp_line
-		(start 4.5 1.75)
-		(end -4.5 1.75)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "5fb5eda5-d193-4a92-bf4b-95392ce3b75b")
-	)
-	(fp_text user "C&K"
-		(at 2.81 0.24 0)
-		(layer "F.SilkS")
-		(uuid "a48655a1-2c7b-4ee1-beb9-b10a234a4bc6")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left)
-		)
+		(layer "F.Fab")
+		(uuid "6b1bc818-aed9-48ff-a2e6-4c4579042ce2")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5f2a009a-998b-44ad-9199-c600f014794e")
+		(uuid "918aad82-3897-4e58-b591-13067b073984")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -352,37 +290,37 @@
 		(at -2.5 2.75)
 		(size 1.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "57f7298e-aa28-4b5b-9a64-db2455f1f0c0")
+		(uuid "6145fe21-ebc4-4222-8609-3db53067d96a")
 	)
 	(pad "2" smd rect
 		(at 0 2.75)
 		(size 1.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "0999bc63-64ea-4f39-af8d-ed3451b5c404")
+		(uuid "070f6404-79f7-442d-a9cf-b546e6299a31")
 	)
 	(pad "3" smd rect
 		(at 2.5 2.75)
 		(size 1.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "76b09452-4716-4cca-9c22-1637681ff260")
+		(uuid "0b558a71-ffc3-4eb1-8127-8659f080981e")
 	)
 	(pad "4" smd rect
 		(at -2.5 -2.75)
 		(size 1.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "f33ae81b-8907-4712-87b0-915b90161647")
+		(uuid "b2d3c4d6-f2ec-4531-992d-1bd441ddd45c")
 	)
 	(pad "5" smd rect
 		(at 0 -2.75)
 		(size 1.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "d1f00f65-bb97-4136-8cfc-9ed633126041")
+		(uuid "49a81398-7e53-49c4-a208-33e0d5ee9660")
 	)
 	(pad "6" smd rect
 		(at 2.5 -2.75)
 		(size 1.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "aacf3ea3-f338-4221-ba9f-e0893c6f9084")
+		(uuid "570f27f6-5000-4392-be37-2bfd01404606")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[SLIDE_SWITCH]C&K JS202011SCQN/[SLIDE_SWITCH]C&K JS202011SCQN.step"
