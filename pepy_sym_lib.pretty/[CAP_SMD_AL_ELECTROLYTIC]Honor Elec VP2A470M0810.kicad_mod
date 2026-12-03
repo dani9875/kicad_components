@@ -1,0 +1,228 @@
+(footprint "[CAP_SMD_AL_ELECTROLYTIC]Honor Elec VP2A470M0810"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "47uF ±20% 100V Aluminum Electrolytic Capacitors VP2A470M0810, LCSC C4054390")
+	(tags "SMD,D8xL10.5mm VP2A470M0810")
+	(property "Reference" "REF**"
+		(at 0 -5.0038 0)
+		(layer "F.SilkS")
+		(uuid "9fce7dc7-ddc9-4d12-8bf1-f613ecb9883e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[CAP_SMD_AL_ELECTROLYTIC]Honor Elec VP2A470M0810"
+		(at 0.4572 4.445 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c0923c8-ac5f-4d17-84c1-5a2526b5185f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f4348fe-f309-4caf-8634-fed3c11f189e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0caf4546-4b83-4a74-9c00-f9a052a7c2da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C4054390"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "075ba72d-0b30-4c20-95ce-6db5c8e71d49")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.2 -2.49)
+		(end -4.2 -0.78)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "41be80ce-242e-479e-856b-37a97f300c80")
+	)
+	(fp_line
+		(start -4.2 2.49)
+		(end -4.2 0.78)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b858521-ad85-4a2c-9fa0-2f0778be6284")
+	)
+	(fp_line
+		(start -2.46 -4.23)
+		(end -4.2 -2.49)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97ac2471-329b-4197-9a13-91acd2ab1866")
+	)
+	(fp_line
+		(start -2.46 4.23)
+		(end -4.2 2.49)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "767c6898-ccf6-4a3e-8b14-93cb00494ab0")
+	)
+	(fp_line
+		(start 4.2 -4.23)
+		(end -2.46 -4.23)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4086e92a-474a-4b25-944e-4027a8f0343a")
+	)
+	(fp_line
+		(start 4.2 -0.78)
+		(end 4.2 -4.23)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b64e48ec-5402-460b-9b99-88ee0b297480")
+	)
+	(fp_line
+		(start 4.2 0.78)
+		(end 4.2 4.23)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "888961c1-0e82-4244-ba7c-0917274c2fd0")
+	)
+	(fp_line
+		(start 4.2 4.23)
+		(end -2.46 4.23)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d3165b31-e586-4d4f-8aeb-4dde4d2ce241")
+	)
+	(fp_poly
+		(pts
+			(xy -5.440985 1.784502) (xy -5.440985 2.033499) (xy -4.445 2.033499) (xy -4.445 1.784502) (xy -5.440985 1.784502)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "1ee00e9e-976d-4785-a8c9-cd20430419ef")
+	)
+	(fp_poly
+		(pts
+			(xy -5.067504 1.078992) (xy -5.067504 2.739009) (xy -4.818507 2.739009) (xy -4.818507 1.078992) (xy -5.067504 1.078992)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3ad2312d-a997-4a82-b13a-88d5551dca66")
+	)
+	(fp_poly
+		(pts
+			(xy 5.461 1.784502) (xy 5.461 2.033499) (xy 4.465015 2.033499) (xy 4.465015 1.784502) (xy 5.461 1.784502)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3a043a0d-32a9-448b-a966-6959e3006e50")
+	)
+	(fp_rect
+		(start -5.7404 -4.6736)
+		(end 5.8928 4.7752)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1506232e-71a4-4dce-b729-b4511f33ec2b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6b1bdfb3-1373-47a1-ae34-3587ce55d05f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.27 0)
+		(size 4.2 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dc63c6a0-ad87-4d5b-9f55-2bb161e64af1")
+	)
+	(pad "2" smd rect
+		(at 3.27 0)
+		(size 4.2 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c641b91a-f2b5-4f1d-92ab-87a08a4d0356")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[CAP_SMD_AL_ELECTROLYTIC]Honor Elec VP2A470M0810/[CAP_SMD_AL_ELECTROLYTIC]Honor Elec VP2A470M0810.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -180)
+		)
+	)
+)
