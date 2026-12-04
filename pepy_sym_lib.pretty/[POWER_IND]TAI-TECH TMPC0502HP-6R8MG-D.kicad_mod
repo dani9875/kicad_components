@@ -1,0 +1,211 @@
+(footprint "[POWER_IND]TAI-TECH TMPC0502HP-6R8MG-D"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2.4A 6.8uH ±20% 3.8A 130mΩ SMD,5.7x5.2mm Fixed Inductors TMPC0502HP-6R8MG-D, LCSC C357160")
+	(tags "SMD,5.7x5.2mm TMPC0502HP-6R8MG-D")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "d850bcf2-3053-4234-b1f6-393a82d1a67d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[POWER_IND]TAI-TECH TMPC0502HP-6R8MG-D"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "7777bbe7-14dc-4fc7-951d-66e29284627a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32c2da40-f375-4a01-b104-2bcaadb46aeb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33da15df-b4b3-4043-8d6c-631a744a720d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C357160"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56623373-ce5b-4bf4-91af-e75ccb793a55")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.85 -2.6)
+		(end -2.85 -1.48)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "232d53e6-bd4a-4fa9-8522-5c82a343a4e9")
+	)
+	(fp_line
+		(start -2.85 -2.6)
+		(end 2.85 -2.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b1db7da7-d37d-4d98-8780-6603bd3c8b5a")
+	)
+	(fp_line
+		(start -2.85 1.48)
+		(end -2.85 2.64)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be68c2bd-996b-4414-b004-007da9a5ecea")
+	)
+	(fp_line
+		(start 2.84 2.64)
+		(end -2.86 2.64)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "162a17ef-4d8d-42ab-9e03-e1f110a8720c")
+	)
+	(fp_line
+		(start 2.85 -2.6)
+		(end 2.85 -1.48)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc76956e-49e3-49ce-8b1f-62ce2388f278")
+	)
+	(fp_line
+		(start 2.85 1.48)
+		(end 2.85 2.64)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa6e1af8-ab5e-47ea-9b72-9dff99fb5c08")
+	)
+	(fp_circle
+		(center -2.85 2.6)
+		(end -2.82 2.6)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a47af1af-c099-42f7-b339-41b88a747601")
+	)
+	(fp_line
+		(start -2.85 -2.6)
+		(end 2.85 -2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "03a31d89-648a-460c-8941-d9b00cf1afa6")
+	)
+	(fp_line
+		(start -2.85 2.6)
+		(end -2.85 -2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "15e9e837-3efd-4913-a9b0-43ed7d31f732")
+	)
+	(fp_line
+		(start 2.85 -2.6)
+		(end 2.85 2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "114f58e1-6d9a-4dee-9126-2788098b4555")
+	)
+	(fp_line
+		(start 2.85 2.6)
+		(end -2.85 2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9cad5f39-fa5e-4835-a4b7-c6098dbcaf35")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "cb48afb3-06ca-438a-8467-588e9498acb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.4 0 270)
+		(size 2.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5a4e07a2-306d-4f8f-b03f-3975580e8328")
+	)
+	(pad "2" smd rect
+		(at 2.4 0 270)
+		(size 2.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "41e0da95-ef9f-47f6-8223-36620cb55df7")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[POWER_IND]TAI-TECH TMPC0502HP-6R8MG-D/[POWER_IND]TAI-TECH TMPC0502HP-6R8MG-D.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
