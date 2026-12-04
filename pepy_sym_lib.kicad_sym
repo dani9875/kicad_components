@@ -25433,7 +25433,7 @@
 			)
 		)
 		(property "ki_keywords" "CAP SMD AL ELECTROLYTIC Aluminum Electrolytic Capacitors - SMD Aluminum Electrolytic Capacitors"
-			(at 0 -6.35 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -68436,7 +68436,7 @@
 			(offset 1.016)
 			(hide yes)
 		)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
@@ -68451,8 +68451,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 0 -6.096 0)
+		(property "Value" "MountingHole"
+			(at 0 -6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
