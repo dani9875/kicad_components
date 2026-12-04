@@ -1,4 +1,4 @@
-(footprint "[CASTELLATED]1x04 P2.0mm D1.5mm"
+(footprint "[CASTELLATED]1x04 P2.0mm Receiver Pad"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "200049e4-3254-4758-b043-a4fbf6a4007c")
+		(uuid "a0402a52-7305-429f-811e-76732c85300e")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 4 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "95d49935-47ed-4167-aa3c-0b2bb1169042")
+		(uuid "4369eba0-8845-45aa-af4e-0ff9eff33904")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4a0f0487-487f-45c9-bedc-fe21cf5cc16c")
+		(uuid "e4a1a27d-099c-4fe9-904d-b9c974cb250c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6f9655ed-2295-4807-8b55-9e2e16a6c07d")
+		(uuid "5cfbee55-29f3-4045-884f-8d1b10b9b9d3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -65,7 +65,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d4f0c216-6f02-48db-82e9-0e6e3ca80f35")
+		(uuid "ec827385-fbea-422d-ac8e-a49b0eb329c3")
 	)
 	(fp_line
 		(start 4.5 0)
@@ -75,7 +75,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "db7b2dec-8a9d-4721-bad5-4ffe06fb72ac")
+		(uuid "2c6f9da1-7bed-4c78-b3bd-bd72dced6325")
 	)
 	(fp_arc
 		(start -4 2)
@@ -86,7 +86,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a532f8a0-7b37-4b43-85e3-4a8d9956805a")
+		(uuid "28fb2196-226d-4d07-875c-dc149afd6b5f")
 	)
 	(fp_arc
 		(start 4.5 1.5)
@@ -97,12 +97,12 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8edc099d-b385-4099-aa34-5df466566d90")
+		(uuid "d83b1f5c-9703-4c07-be8b-801705ee6f36")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 180)
 		(layer "B.Fab")
-		(uuid "8e248bcf-2998-4629-a981-a14c5713d95c")
+		(uuid "3d0ece44-56f4-4543-a55e-7197d91eb1c3")
 		(effects
 			(font
 				(size 1 1)
@@ -111,45 +111,36 @@
 			(justify mirror)
 		)
 	)
-	(pad "1" thru_hole roundrect
+	(pad "1" smd roundrect
 		(at 3 2 180)
-		(size 1.8 2.4)
-		(drill 1.5)
-		(property pad_prop_castellated)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
+		(size 1.8 2.8698)
+		(drill
+			(offset 0 0.2349)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.139)
-		(uuid "302e603f-cd04-4919-b415-5e63f56c3016")
+		(uuid "104f9bef-db85-480c-84f2-04526b7b38c7")
 	)
-	(pad "2" thru_hole roundrect
-		(at 1 2 180)
-		(size 1.8 2.4)
-		(drill 1.5)
-		(property pad_prop_castellated)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
+	(pad "2" smd roundrect
+		(at 1 1.7778 180)
+		(size 1.8 2.869)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.139)
-		(uuid "5ba342e4-dfd5-4c41-8951-058bd7d59a21")
+		(uuid "f38407f6-202d-42e1-b340-ba9cadc744a6")
 	)
-	(pad "3" thru_hole roundrect
-		(at -1 2 180)
-		(size 1.8 2.4)
-		(drill 1.5)
-		(property pad_prop_castellated)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
+	(pad "3" smd roundrect
+		(at -1 1.7778 180)
+		(size 1.8 2.869)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.139)
-		(uuid "e9afbb28-c85a-43bc-b625-d018e2861fb9")
+		(uuid "8b06aa80-39be-4f0a-9018-9b446de35846")
 	)
-	(pad "4" thru_hole roundrect
-		(at -3 2 180)
-		(size 1.8 2.4)
-		(drill 1.5)
-		(property pad_prop_castellated)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
+	(pad "4" smd roundrect
+		(at -3 1.7651 180)
+		(size 1.8 2.8698)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.139)
-		(uuid "772db13f-58e7-4e49-92fc-4eabaf26e2c8")
+		(uuid "6b990b48-dbbb-4216-9e10-0d61777af2da")
 	)
 	(embedded_fonts no)
 )
