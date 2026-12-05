@@ -3384,7 +3384,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "  Ningbo Kangnex Elec"
+		(property "Manufacturer" "Ningbo Kangnex Elec"
 			(at -0.254 -15.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68439,7 +68439,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "MH"
 			(at 0 3.556 0)

@@ -3384,7 +3384,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "  Ningbo Kangnex Elec"
+		(property "Manufacturer" "Ningbo Kangnex Elec"
 			(at -0.254 -15.494 0)
 			(show_name no)
 			(do_not_autoplace no)
