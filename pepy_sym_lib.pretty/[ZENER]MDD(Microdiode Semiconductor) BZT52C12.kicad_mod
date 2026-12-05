@@ -6,12 +6,12 @@
 	(descr "Zener Diode Independent 12V 500mW Surface Mount SOD-123 BZT52C12, LCSC C173429")
 	(tags "SOD-123 BZT52C12")
 	(property "Reference" "REF**"
-		(at 0 -4 0)
+		(at 0 -1.6764 0)
 		(layer "F.SilkS")
-		(uuid "4cb7dc21-3a25-41e8-b560-8c6d7d04f7ed")
+		(uuid "3facdc37-7fd9-4edd-abbc-5454742d4239")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.7 0.7)
 				(thickness 0.15)
 			)
 		)
@@ -19,7 +19,7 @@
 	(property "Value" "[ZENER]MDD(Microdiode Semiconductor) BZT52C12"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "33536207-1ad3-40a9-b867-be76cfa8f6e7")
+		(uuid "1e549c2b-2acb-47d1-aaa0-360ab96b9ebe")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1c27892d-7d60-4b12-9b8a-7e5b0d38b5fa")
+		(uuid "226f1da7-6171-4b19-be5c-696366a17cff")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e79d8785-9aa8-4282-876a-4b006416a987")
+		(uuid "403a2d28-0c3c-4a4d-b90d-79313993afe9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +53,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e5236707-7aae-47f4-bb02-7aa2641638df")
+		(uuid "bb4c18e5-0398-40eb-a63b-243296689b39")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +70,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9d450e93-f134-47d0-a50a-c50891d3a174")
+		(uuid "2d1c23a6-eb95-40d3-8804-297da4d213f9")
 	)
 	(fp_line
 		(start -1.38 0.93)
@@ -80,7 +80,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "336f05d8-a837-4efd-9d91-09019a99d5b5")
+		(uuid "4a90a8dd-78d0-4855-a690-474f9136fe83")
 	)
 	(fp_line
 		(start -0.97 -0.93)
@@ -90,7 +90,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c6bd4bb7-5753-458c-ac15-17288b880e8f")
+		(uuid "7026fa00-7bdb-46eb-af87-c1eb13453114")
 	)
 	(fp_line
 		(start 1.38 -0.93)
@@ -100,7 +100,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c783eb38-2918-4d5e-9371-d61456623c03")
+		(uuid "bde52c79-842b-4ecd-a05e-05b47d30ddf4")
 	)
 	(fp_line
 		(start 1.38 0.93)
@@ -110,18 +110,18 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "5d9f773d-2356-4176-9d7a-1550cf4ec87c")
+		(uuid "2a4cf677-c453-4812-9f1f-5f2f6a482c86")
 	)
 	(fp_circle
 		(center -1.85 0.8)
-		(end -1.82 0.8)
+		(end -1.778 0.872)
 		(stroke
 			(width 0.06)
 			(type solid)
 		)
-		(fill no)
+		(fill yes)
 		(layer "F.SilkS")
-		(uuid "51fef554-872b-40d5-98f0-900dd6b27e8f")
+		(uuid "8f353209-ccf5-4db7-9ad4-b1fb43384c9d")
 	)
 	(fp_poly
 		(pts
@@ -134,7 +134,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "a1d80047-e56a-4c68-86c4-dbefdcae622e")
+		(uuid "a56a9f62-2577-496f-a515-553cb9ff0dd9")
 	)
 	(fp_poly
 		(pts
@@ -146,55 +146,26 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "25b167ed-94ec-4d45-844b-277fd42f4aef")
+		(uuid "8653716a-15e8-41a2-b178-3a1a7ff00d1d")
 	)
-	(fp_line
-		(start -1.35 -0.8)
-		(end 1.35 -0.8)
+	(fp_rect
+		(start -2.205744 -1.143)
+		(end 2.188456 1.1684)
 		(stroke
-			(width 0.05)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
-		(layer "F.CrtYd")
-		(uuid "31f78825-a98f-4b9a-9f92-41d4cbc80d1f")
-	)
-	(fp_line
-		(start -1.35 0.8)
-		(end -1.35 -0.8)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "d8360692-2589-4a1a-9d58-c182656623a3")
-	)
-	(fp_line
-		(start 1.35 -0.8)
-		(end 1.35 0.8)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "98093d15-356b-45e8-85f7-775354dca1f4")
-	)
-	(fp_line
-		(start 1.35 0.8)
-		(end -1.35 0.8)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "5b0ddb94-7200-4438-baf9-fce87b6cab11")
+		(fill no)
+		(layer "F.Fab")
+		(uuid "df8d1f36-8167-4755-a143-9e419c997458")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "1210bc48-79fb-45c1-97d9-bc3780d1051c")
+		(uuid "0cc82753-2563-412c-9a12-2f3f099e0d6a")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -203,13 +174,13 @@
 		(at -1.64 0)
 		(size 0.91 1.22)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "d1624bdf-bc06-459a-968b-b6e39da472ed")
+		(uuid "7c655c7f-cee3-489c-bc27-566dd4619f9c")
 	)
 	(pad "2" smd rect
 		(at 1.64 0)
 		(size 0.91 1.22)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "23302c2b-b658-426f-8015-6be2d8d3f9f6")
+		(uuid "efb7b8db-9630-4640-8197-519b4ea82bda")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[ZENER]MDD(Microdiode Semiconductor) BZT52C12/[ZENER]MDD(Microdiode Semiconductor) BZT52C12.step"
