@@ -1,0 +1,194 @@
+(footprint "[PTC]RUILON SMD1210P150TF"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Polymeric PTC Resettable Fuse 6V 1.5A Surface Mount 1210 SMD1210P150TF, LCSC C20806")
+	(tags "1210 SMD1210P150TF")
+	(property "Reference" "REF**"
+		(at 0 -2.3876 0)
+		(layer "F.SilkS")
+		(uuid "c4f14b7c-6e95-4e32-9639-2cf500fa3a27")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[PTC]RUILON SMD1210P150TF"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea8a6bf2-f74d-4d79-8db2-3c8510d9978b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d964c549-3a49-496e-81c5-c323192c1a1a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5fa067d7-a76d-42a0-8df6-f3724c58472c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C20806"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f94ad7d-af2a-42cb-a8dd-1e70a7a62db4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.67 -1.4)
+		(end -2.67 1.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc21bd65-29e3-4011-bac0-5d0d58afe666")
+	)
+	(fp_line
+		(start -2.29 -1.65)
+		(end -0.9 -1.65)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fed2253e-45a9-4945-9686-1a70ea924dcb")
+	)
+	(fp_line
+		(start -0.89 1.65)
+		(end -2.29 1.65)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c8a69d2-f60e-427f-bde6-806286dc4bdb")
+	)
+	(fp_line
+		(start 0.89 1.65)
+		(end 2.29 1.65)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a74c9608-b3b3-4c65-b47e-3be2e2501f94")
+	)
+	(fp_line
+		(start 2.29 -1.65)
+		(end 0.9 -1.65)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f2ae34e-0f3c-46e7-8af5-9d6198ef5078")
+	)
+	(fp_line
+		(start 2.67 -1.4)
+		(end 2.67 1.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52d7f82b-3812-45a8-a7e3-43b4c1ccb1f5")
+	)
+	(fp_arc
+		(start 0 0)
+		(mid -0.19 -0.19)
+		(end 0 -0.38)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0d80295-3774-4cb8-8e53-2746b8330de7")
+	)
+	(fp_arc
+		(start 0 0)
+		(mid 0.19 0.19)
+		(end 0 0.38)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "588244fd-7f4b-4e44-a3fc-4691e37505f7")
+	)
+	(fp_rect
+		(start -2.921 -1.8796)
+		(end 2.8956 1.905)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "00b1129d-e15d-497d-8f9c-331a0e206e21")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "79cc3984-1a6d-4d46-8b12-e0a8568dee2d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.6 0)
+		(size 1.485 2.781)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "97add54b-f08e-4d68-be25-98fb12097669")
+	)
+	(pad "2" smd rect
+		(at 1.6 0)
+		(size 1.485 2.781)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0f12a5a9-121c-463c-87d2-abd73d364bfa")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[PTC]RUILON SMD1210P150TF/[PTC]RUILON SMD1210P150TF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
