@@ -1,0 +1,217 @@
+(footprint "[MOV]BOURNS MOV-14D431K"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "430V 4.5kA Varistor Through Hole,P=7.5mm MOV-14D431K, LCSC C1527438")
+	(tags "Through Hole,P=7.5mm MOV-14D431K")
+	(property "Reference" "REF**"
+		(at 0 -5.5 0)
+		(layer "F.SilkS")
+		(uuid "0b8f18e4-23e7-4cde-ba53-99db59c7a502")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[MOV]BOURNS MOV-14D431K"
+		(at 0 5.5 0)
+		(layer "F.Fab")
+		(uuid "40b72483-5e20-4966-b006-789ecfdc4201")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b1e7135-6d7e-49e4-a5a0-926bf5d6cdb9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2804885-4fb5-4614-bf59-7be4ae080e66")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C1527438"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c4c5eb5-7293-452d-b5b2-5c7a91903e82")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -8.25 -2.8)
+		(end 8.25 -2.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f707c95-e445-4d78-b7d3-ac4234efa77d")
+	)
+	(fp_line
+		(start -8.25 2.8)
+		(end -8.25 -2.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b499a2b0-cfe8-44a1-bc59-1fd034cd3ec8")
+	)
+	(fp_line
+		(start 8.25 -2.8)
+		(end 8.25 2.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "84160137-de55-44da-8c6e-7697576ed1b8")
+	)
+	(fp_line
+		(start 8.25 2.8)
+		(end -8.25 2.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cb38f34f-cba6-4852-88d3-7a793fec31ee")
+	)
+	(fp_circle
+		(center -8.38 -2.93)
+		(end -8.35 -2.93)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fed92a79-5af3-45c6-bc54-eda2065903aa")
+	)
+	(fp_line
+		(start -8.38 -2.93)
+		(end 8.38 -2.93)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ca67a7aa-aa6e-4d23-9c0a-1a58b6611a04")
+	)
+	(fp_line
+		(start -8.38 2.93)
+		(end -8.38 -2.93)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c21f800b-7b41-49aa-8648-ffa007cd3a09")
+	)
+	(fp_line
+		(start 8.38 -2.93)
+		(end 8.38 2.93)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d3f588f3-b501-4a3b-8a53-19f907547b07")
+	)
+	(fp_line
+		(start 8.38 2.93)
+		(end -8.38 2.93)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5a492b0b-73d7-45ae-a9c8-2a0fc9b36eb6")
+	)
+	(fp_circle
+		(center -3.8 -1.5)
+		(end -3.5 -1.5)
+		(stroke
+			(width 0.6)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b79125b1-01f0-47ed-b88b-7883dbb74714")
+	)
+	(fp_circle
+		(center 3.8 1.5)
+		(end 4.1 1.5)
+		(stroke
+			(width 0.6)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "06b574ef-c9d7-4f9d-8883-fe8810c1434f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7e2d69ed-e94d-4959-85dd-c0dee2f017ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -3.8 -1.5)
+		(size 2 2)
+		(drill 1.399998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "17a1011a-0f64-40c3-9c7c-2dc59c340e07")
+	)
+	(pad "2" thru_hole circle
+		(at 3.8 1.5)
+		(size 2 2)
+		(drill 1.399998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1c0110b1-bd24-4272-acfa-9c8245cfd51c")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[MOV]BOURNS MOV-14D431K/[MOV]BOURNS MOV-14D431K.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

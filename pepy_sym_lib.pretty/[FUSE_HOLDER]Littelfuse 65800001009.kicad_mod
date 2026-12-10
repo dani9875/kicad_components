@@ -1,0 +1,211 @@
+(footprint "[FUSE_HOLDER]Littelfuse 65800001009"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Cylindrical 10A 1 SMD Fuseholders RoHS 65800001009, LCSC C122783")
+	(tags "SMD 65800001009")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "44559ee8-de87-4373-a966-e3e26f5aac38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[FUSE_HOLDER]Littelfuse 65800001009"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "1f438cd6-ab64-49e7-92bd-409b2ef5baac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20ed243d-845a-49a4-a451-50fa8bb54d02")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f20b81e-12c0-4927-8d35-6b23d6fa0bc4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C122783"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "925d6649-d2dc-4c5b-95bc-e2e791fcbfea")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -11.3 -5.08)
+		(end 11.43 -5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cccf8884-2292-41c3-b263-a0119c377ac9")
+	)
+	(fp_line
+		(start -11.3 -3.3)
+		(end -11.3 -5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "370fd1c7-6d7c-4baa-8ea4-92ba15a79688")
+	)
+	(fp_line
+		(start -11.3 3.43)
+		(end -11.3 5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "77a7014f-551e-41e4-b5d3-38d8990ced1c")
+	)
+	(fp_line
+		(start -11.3 5.08)
+		(end 11.43 5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9edc5dde-d77e-4d9d-96d9-add56a6248ca")
+	)
+	(fp_line
+		(start 11.43 -5.08)
+		(end 11.43 -3.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e3d48b1-4d7a-4497-b320-c76deeea0d3c")
+	)
+	(fp_line
+		(start 11.43 5.08)
+		(end 11.43 3.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6359a3cf-487e-44e1-a85d-94408957f866")
+	)
+	(fp_circle
+		(center -11.35 -5.04)
+		(end -11.32 -5.04)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "05c77863-3bd1-491b-85fe-baa95b4998ad")
+	)
+	(fp_line
+		(start -11.35 -5.04)
+		(end 11.35 -5.04)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a07f086f-ddef-48a8-966c-71d68eaaffa1")
+	)
+	(fp_line
+		(start -11.35 5.04)
+		(end -11.35 -5.04)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f6bdd2e7-f67e-4c6f-a933-fd0997de778c")
+	)
+	(fp_line
+		(start 11.35 -5.04)
+		(end 11.35 5.04)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "378009d0-40be-48a1-9a57-449602498fbc")
+	)
+	(fp_line
+		(start 11.35 5.04)
+		(end -11.35 5.04)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "827cff93-86ca-4dd1-827e-ad99beb552db")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "177d9785-c6d6-4d27-af93-4b51a37018b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -8.9 0 180)
+		(size 6 6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "416745f6-cdd8-4584-abcd-7304ce1e5d4f")
+	)
+	(pad "2" smd rect
+		(at 8.9 0)
+		(size 6 6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a934fdb1-5161-40fd-82ac-1d23569e72d4")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[FUSE_HOLDER]Littelfuse 65800001009/[FUSE_HOLDER]Littelfuse 65800001009.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
