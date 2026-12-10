@@ -1,0 +1,482 @@
+(footprint "[POWER_RELAY]Songle Relay SLA-12VDC-SL-C"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Power Relay 1 Form C: 1C (SPDT-CO) 12V Coil Through Hole,27.6x32mm SLA-12VDC-SL-C, LCSC C125736")
+	(tags "Through Hole,32x27.6mm SLA-12VDC-SL-C")
+	(property "Reference" "REF**"
+		(at 0 -16.67 0)
+		(layer "F.SilkS")
+		(uuid "e7499b21-f971-4c1a-ba76-7cdb7ac23fee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[POWER_RELAY]Songle Relay SLA-12VDC-SL-C"
+		(at 0 16.67 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e6ed232-af97-4a02-8e32-a11bc595d5c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "199a5941-15c1-4939-b24f-4a290de2b458")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0bae3588-1968-47c2-a82f-0343efc29fb2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C125736"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c7602d69-cd95-43b2-9e4d-8c0cb1193dce")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -13.8 1.5)
+		(end -13.8 -15.37)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e21e0650-73a3-4445-8e2c-4b065b60ceb3")
+	)
+	(fp_line
+		(start -13.75 1.5)
+		(end -13.8 1.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c0ced39a-5ef8-4a2f-ba6e-0f14c1119a5a")
+	)
+	(fp_line
+		(start -11.25 1.5)
+		(end -13.75 1.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f224f16-a9be-46e3-ba49-922014833c1c")
+	)
+	(fp_line
+		(start -11.25 16.5)
+		(end -11.25 1.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1069e54d-70e7-45b7-9f29-92df3e2942f5")
+	)
+	(fp_line
+		(start -8.89 -1.05)
+		(end -8.89 12.67)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d907145c-afa8-4afe-881a-ec175daf80a3")
+	)
+	(fp_line
+		(start -8.89 12.67)
+		(end -1.52 12.67)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0952920b-abc8-4a86-a97d-9b4d792ade37")
+	)
+	(fp_line
+		(start -6.86 -2.32)
+		(end -0.25 -2.32)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8ca41094-0045-46d9-a78b-d85d356b5d00")
+	)
+	(fp_line
+		(start -0.32 -2.38)
+		(end 3.86 -7.86)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a056c241-f562-4cdc-9547-f4e664045292")
+	)
+	(fp_line
+		(start 4.32 -8.41)
+		(end 6.39 -12.18)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c0374a51-35a3-4ec1-a51b-e5cd7777d9ef")
+	)
+	(fp_line
+		(start 7.11 -12.73)
+		(end 6.75 -12.73)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b6d925bd-0786-4ea4-91c5-ccf2231df24c")
+	)
+	(fp_line
+		(start 8.7 -6.07)
+		(end 8.7 -7.47)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7641644c-f8cd-4ad8-95d9-daa4a5cc358f")
+	)
+	(fp_line
+		(start 8.75 -2.75)
+		(end 8.75 16.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18982601-c4f7-40eb-a475-8b3e53cbc8e2")
+	)
+	(fp_line
+		(start 8.75 16.5)
+		(end -11.25 16.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5475ff61-93b4-4b54-94f9-69764549a62d")
+	)
+	(fp_line
+		(start 9 -2.75)
+		(end 8.75 -2.75)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d05f6485-6700-49bc-9509-ff6a28765bbc")
+	)
+	(fp_line
+		(start 13.7 -15.37)
+		(end -13.8 -15.37)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8027b98f-f11c-4d66-875d-4e95b90ed291")
+	)
+	(fp_line
+		(start 13.7 -15.37)
+		(end 13.75 -15.37)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2fd0210f-2ae7-4055-9d03-73e539ca8009")
+	)
+	(fp_line
+		(start 13.75 -15.37)
+		(end 13.75 -2.75)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8fe47f01-c23d-4caa-8e83-09f88ba66b26")
+	)
+	(fp_line
+		(start 13.75 -2.75)
+		(end 9 -2.75)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c0b7d56-25df-49d0-ae0f-55f3c4b88192")
+	)
+	(fp_arc
+		(start -4.9 9.08)
+		(mid -3.453557 8.544973)
+		(end -2.568886 9.808226)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ed1ef4f-1082-4cb9-b579-45c5b7b79501")
+	)
+	(fp_arc
+		(start -2.58 9.71)
+		(mid -1.376828 8.440717)
+		(end -0.08201 9.616366)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "acc5d220-b06d-4a1d-a2f0-bc85ba9cae4e")
+	)
+	(fp_arc
+		(start -0.08 9.71)
+		(mid 1.123172 8.440717)
+		(end 2.41799 9.616366)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a248e6da-a414-447e-bead-08b3ebed201e")
+	)
+	(fp_arc
+		(start 2.54161 9.620563)
+		(mid 3.497346 8.474413)
+		(end 4.87 9.06)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "74684031-4985-4b36-94ef-fa8995ade732")
+	)
+	(fp_circle
+		(center 4.06 -8.16)
+		(end 4.47 -8.16)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7e87aac7-0354-4f23-8739-da6a84ee9683")
+	)
+	(fp_circle
+		(center 6.35 -12.73)
+		(end 6.75 -12.73)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "3796afa3-7c3a-4b13-ba4a-39341af4248c")
+	)
+	(fp_circle
+		(center 8.7 -7.87)
+		(end 9.1 -7.87)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d0863c34-5e14-48dd-8bd1-90b14b900286")
+	)
+	(fp_circle
+		(center 13.75 -15.42)
+		(end 13.78 -15.42)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "bd631764-ec36-4eb3-a396-47fd84b135a7")
+	)
+	(fp_rect
+		(start -14.605 -15.8496)
+		(end 14.5288 16.9672)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c3056a37-25fb-4e04-8190-8b7f4759df09")
+	)
+	(fp_circle
+		(center -8.9 -2.57)
+		(end -8.45 -2.57)
+		(stroke
+			(width 0.9)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "69388f81-3c1f-4e40-b57c-a522a3b7d56c")
+	)
+	(fp_circle
+		(center -5.08 10.13)
+		(end -4.85 10.13)
+		(stroke
+			(width 0.45)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cb71bba9-8c6b-44f5-bb25-fb1afa78ad19")
+	)
+	(fp_circle
+		(center 0 12.67)
+		(end 0.45 12.67)
+		(stroke
+			(width 0.9)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e4a5a88c-980e-4b3e-9b6a-0aefbc784fec")
+	)
+	(fp_circle
+		(center 5.08 10.13)
+		(end 5.31 10.13)
+		(stroke
+			(width 0.45)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "891942a0-b228-4e95-a327-6b31fd38c605")
+	)
+	(fp_circle
+		(center 8.9 -12.67)
+		(end 9.35 -12.67)
+		(stroke
+			(width 0.9)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "737e320f-e6f6-4625-8d9f-bc9914570e20")
+	)
+	(fp_circle
+		(center 8.9 -5.07)
+		(end 9.35 -5.07)
+		(stroke
+			(width 0.9)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "150f58fc-7ef8-4082-8998-691f71150ed2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "94f817b5-4320-45f0-b158-0f4cceda1b14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 8.9 -12.67)
+		(size 2.794 2.794)
+		(drill 1.999996)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "164b665b-e1b7-45b7-be6c-4d743d0497f4")
+	)
+	(pad "2" thru_hole circle
+		(at 8.9 -5.07)
+		(size 2.794 2.794)
+		(drill 2.00152)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c66226bd-bc25-4d97-9546-610ee7e919ca")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 10.13)
+		(size 1.778 1.778)
+		(drill 1.10236)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f8fab3e5-2cf6-44d7-a0c5-fcb68ff372a0")
+	)
+	(pad "4" thru_hole circle
+		(at -5.08 10.13)
+		(size 1.778 1.778)
+		(drill 1.10236)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5b069b2f-f531-421c-8cdf-b64cc0dacae0")
+	)
+	(pad "5" thru_hole circle
+		(at -8.9 -2.57)
+		(size 2.794 2.794)
+		(drill 1.999996)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2c551c70-ad6d-4bbf-82c9-b3aa315c48cb")
+	)
+	(pad "6" thru_hole circle
+		(at 0 12.67)
+		(size 2.8 2.8)
+		(drill 1.999996)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8c3b69f7-53bb-4533-a2ba-e820af7d039d")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[POWER_RELAY]Songle Relay SLA-12VDC-SL-C/[POWER_RELAY]Songle Relay SLA-12VDC-SL-C.step"
+		(offset
+			(xyz 0 5 0.5)
+		)
+		(scale
+			(xyz 1 1 1.1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

@@ -1,0 +1,261 @@
+(footprint "[BANANA_SOCKET]4MM SHROUDED BLACK"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Jacks, Plugs RoHS FCR7350B, LCSC C6555263")
+	(tags "- FCR7350B")
+	(property "Reference" "REF**"
+		(at 0 -9.08 0)
+		(layer "F.SilkS")
+		(uuid "9f157841-479a-49fe-b722-ad46c962906c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[BANANA_SOCKET]4MM SHROUDED BLACK"
+		(at 0 9.08 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8ae7cdd-cc24-417f-9624-ccd3a0dfbe71")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "459cb88a-da78-4a5e-9c33-04ece6dd51da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3615deef-e162-4ad2-9199-744225eb6460")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C6555263"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71e3acc3-f6d5-43c4-94a7-66d29097e97f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6 -6.78)
+		(end -6 -5.74)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11719fa6-5231-44ad-b4fc-972cb145779b")
+	)
+	(fp_line
+		(start -6 -4.42)
+		(end -6 4.42)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7aa4e410-8bbb-4e7a-97dc-d914c67927c2")
+	)
+	(fp_line
+		(start -6 5.74)
+		(end -6 12.22)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3f11a11e-bdbe-4904-9fd2-8a2b686c61ed")
+	)
+	(fp_line
+		(start -6 12.22)
+		(end 6 12.22)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "989f18a2-4f7e-40c4-a5d6-dbc66008c7cc")
+	)
+	(fp_line
+		(start -5.5 12.22)
+		(end -5.5 26.22)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e83ecd76-67e9-44a4-a154-5ef71c4fe998")
+	)
+	(fp_line
+		(start -5.5 26.22)
+		(end 5.5 26.22)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "399cbf66-3b02-45fb-990f-eaa9b471d0d5")
+	)
+	(fp_line
+		(start 5.5 26.22)
+		(end 5.5 12.22)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae5a6140-80f2-4011-9a99-bc56ea645d63")
+	)
+	(fp_line
+		(start 6 -6.78)
+		(end -6 -6.78)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ff838731-5aa8-43c7-b092-963ac63562c9")
+	)
+	(fp_line
+		(start 6 -5.74)
+		(end 6 -6.78)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6dc170ac-708e-46e8-9339-9bdbaf12fa6a")
+	)
+	(fp_line
+		(start 6 4.42)
+		(end 6 -4.42)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1734ba9-8d57-4f88-8699-aea757b7a69e")
+	)
+	(fp_line
+		(start 6 12.22)
+		(end 6 5.74)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ff26ca8-b70f-4178-ab79-c971733419d4")
+	)
+	(fp_rect
+		(start -6.3627 -7.3152)
+		(end 6.3627 27.2542)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c961392e-e28c-4718-9d55-ee0444b61b51")
+	)
+	(fp_circle
+		(center 0 -1.28)
+		(end 0.45 -1.28)
+		(stroke
+			(width 0.9)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4b4b3f1c-b16d-470d-8cb5-3df5735ae086")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.7526 0)
+		(layer "F.Fab")
+		(uuid "869530b6-af9a-479b-9a9a-dce4d37d1985")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -5.08 5.08)
+		(size 1.8 1.8)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "95bd4c80-78d0-499e-8fad-987b9c662f2e")
+	)
+	(pad "2" thru_hole circle
+		(at -5.08 -5.08)
+		(size 1.8 1.8)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b9705ce2-da42-4b69-b266-d93c83242ad7")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 -5.08)
+		(size 1.8 1.8)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0f383b8f-1b49-4805-b411-21f19318089e")
+	)
+	(pad "4" thru_hole circle
+		(at 5.08 5.08)
+		(size 1.8 1.8)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9075cdd1-366a-46df-807e-bcb228e00104")
+	)
+	(pad "5" thru_hole circle
+		(at 0 -1.28)
+		(size 3 3)
+		(drill 2.199996)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9af67cf4-9bd5-47a6-8918-bc6c36377053")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[BANANA_SOCKET]4MM SHROUDED BLACK/[BANANA_SOCKET]4MM SHROUDED BLACK.step"
+		(offset
+			(xyz 0 -12.3 6)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
