@@ -1,0 +1,255 @@
+(footprint "[ACDC_POWER_MODULE]HI-LINK HLK-PM12"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "12V 350mA AC/DC-DC Through Hole,34.8x20.5mm AC DC Converters HLK-PM12, LCSC C209905")
+	(tags "Through Hole,34.8x20.5mm HLK-PM12")
+	(property "Reference" "REF**"
+		(at 0 -11.5 0)
+		(layer "F.SilkS")
+		(uuid "d13cd936-ac56-44f9-93a5-936f12bf799b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[ACDC_POWER_MODULE]HI-LINK HLK-PM12"
+		(at 0 11.5 0)
+		(layer "F.Fab")
+		(uuid "f9e11ccb-4217-4edd-a16f-af45657e4919")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b45f6b84-a650-4004-bc9e-6558f9aefaea")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f7a5433-1814-40fb-9068-fbe557a92f69")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C209905"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32cc556c-564b-47ac-99b6-fb78f582b3a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -17.4 -10.25)
+		(end 17.4 -10.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "720f701f-c073-43f4-92b3-b93f4c1aa522")
+	)
+	(fp_line
+		(start -17.4 10.25)
+		(end -17.4 -10.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8d9abea7-069b-4ae9-9206-0ff4d8cb7665")
+	)
+	(fp_line
+		(start 17.4 -10.25)
+		(end 17.4 10.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0ea983b-1256-4748-ba95-7634a7dc474e")
+	)
+	(fp_line
+		(start 17.4 10.25)
+		(end -17.4 10.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "586f1fa3-9413-4192-a595-fd337b8d676f")
+	)
+	(fp_circle
+		(center -17.4 -10.25)
+		(end -17.37 -10.25)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "0cd972be-d47b-4103-ada0-bae800629419")
+	)
+	(fp_line
+		(start -17.4 -10.25)
+		(end 17.4 -10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "736c89b4-e6d4-449c-bbc5-06e57106ce9a")
+	)
+	(fp_line
+		(start -17.4 10.25)
+		(end -17.4 -10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7189b23e-b950-4113-9731-f060500cc82e")
+	)
+	(fp_line
+		(start 17.4 -10.25)
+		(end 17.4 10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cc771619-2fb4-497e-a08f-1332c1067abc")
+	)
+	(fp_line
+		(start 17.4 10.25)
+		(end -17.4 10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "402d8f28-25bb-411f-b413-08e05b2349e7")
+	)
+	(fp_circle
+		(center -14.54 -2.5)
+		(end -14.34 -2.5)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e2539bda-a414-40be-a688-a75942b04d57")
+	)
+	(fp_circle
+		(center -14.54 2.5)
+		(end -14.34 2.5)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "503f80d4-b1a2-4021-b3f0-926ea0554cdd")
+	)
+	(fp_circle
+		(center 14.54 -7.5)
+		(end 14.74 -7.5)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e431089e-f5f7-4218-99d6-f917ee3cc80e")
+	)
+	(fp_circle
+		(center 14.54 7.5)
+		(end 14.74 7.5)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "28f99c1f-2015-49f6-a468-eb89a2407229")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b554bed7-121e-4ed6-8e87-158b68e6a58c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -14.54 -2.5)
+		(size 2 2)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "85479d29-ed39-4466-aef7-a452a83fd9bd")
+	)
+	(pad "2" thru_hole circle
+		(at -14.54 2.5)
+		(size 2 2)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d800b327-1aa1-43e9-b23f-d6da4c200a61")
+	)
+	(pad "3" thru_hole circle
+		(at 14.54 -7.5)
+		(size 2 2)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "271efcb9-7235-4b2e-a9f0-4e9f587d69b9")
+	)
+	(pad "4" thru_hole circle
+		(at 14.54 7.5)
+		(size 2 2)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "602d70b5-0f91-4cd9-9cad-dca774830b58")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[ACDC_POWER_MODULE]HI-LINK HLK-PM12/[ACDC_POWER_MODULE]HI-LINK HLK-PM12.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
