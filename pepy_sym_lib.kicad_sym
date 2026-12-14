@@ -12634,7 +12634,7 @@
 		)
 		(symbol "[ACDC_POWER_MODULE]HI-LINK HLK-5M05_0_1"
 			(pin power_in line
-				(at -8.89 1.27 0)
+				(at -8.89 2.54 0)
 				(length 2.54)
 				(name "AC"
 					(effects
@@ -12652,7 +12652,7 @@
 				)
 			)
 			(pin power_in line
-				(at -8.89 -1.27 0)
+				(at -8.89 -2.54 0)
 				(length 2.54)
 				(name "AC"
 					(effects
@@ -12670,7 +12670,7 @@
 				)
 			)
 			(pin power_out line
-				(at 8.89 -1.27 180)
+				(at 8.89 -2.54 180)
 				(length 2.54)
 				(name "-VO"
 					(effects
@@ -12688,7 +12688,7 @@
 				)
 			)
 			(pin power_out line
-				(at 8.89 1.27 180)
+				(at 8.89 2.54 180)
 				(length 2.54)
 				(name "+VO"
 					(effects
@@ -13018,7 +13018,7 @@
 		)
 		(symbol "[ACDC_POWER_MODULE]HI-LINK HLK-PM12_0_1"
 			(pin power_in line
-				(at -8.89 1.27 0)
+				(at -8.89 2.54 0)
 				(length 2.54)
 				(name "AC"
 					(effects
@@ -13036,7 +13036,7 @@
 				)
 			)
 			(pin power_in line
-				(at -8.89 -1.27 0)
+				(at -8.89 -2.54 0)
 				(length 2.54)
 				(name "AC"
 					(effects
@@ -13054,7 +13054,7 @@
 				)
 			)
 			(pin power_out line
-				(at 8.89 -1.27 180)
+				(at 8.89 -2.54 180)
 				(length 2.54)
 				(name "-VO"
 					(effects
@@ -13072,7 +13072,7 @@
 				)
 			)
 			(pin power_out line
-				(at 8.89 1.27 180)
+				(at 8.89 2.54 180)
 				(length 2.54)
 				(name "+VO"
 					(effects
@@ -13279,8 +13279,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "Y"
-			(at 0 2.54 0)
+		(property "Reference" "X"
+			(at 0 6.096 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13290,7 +13290,7 @@
 			)
 		)
 		(property "Value" "G32258192MUBCK2O"
-			(at 0 -2.54 0)
+			(at 0 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13300,7 +13300,7 @@
 			)
 		)
 		(property "Footprint" "pepy_sym_lib:[ACT_CRYSTAL_OSC]Yajingxin G32258192MUBCK2O"
-			(at 0 -6.35 0)
+			(at 0.254 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13311,7 +13311,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/2f824271ab22a38347e8a63ce0f08b20.pdf?productCode=C20885053"
-			(at 0 -8.89 0)
+			(at 0.254 -11.938 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13322,7 +13322,7 @@
 			)
 		)
 		(property "Description" "Oscillator 8.192MHz 1.8V~3.3V SMD3225-4P"
-			(at 0 -11.43 0)
+			(at 0.254 -14.478 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13333,7 +13333,7 @@
 			)
 		)
 		(property "Manufacturer" "Yajingxin"
-			(at 0 -13.97 0)
+			(at 0.254 -17.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13344,7 +13344,7 @@
 			)
 		)
 		(property "LCSC Part" "C20885053"
-			(at 0 -16.51 0)
+			(at 0.254 -19.558 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13355,18 +13355,7 @@
 			)
 		)
 		(property "Package" "SMD3225-4P"
-			(at 0 -19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "ACT CRYSTAL OSC Crystals"
-			(at 0 -21.59 0)
+			(at 0.254 -22.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13377,7 +13366,7 @@
 			)
 		)
 		(property "Frequency" "8.192MHz"
-			(at 0 -24.13 0)
+			(at 0.254 -27.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13388,7 +13377,7 @@
 			)
 		)
 		(property "Frequency tolerance" "±10ppm"
-			(at 0 -26.67 0)
+			(at 0.254 -29.718 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13399,7 +13388,18 @@
 			)
 		)
 		(property "Supply voltage" "1.8V~3.3V"
-			(at 0 -29.21 0)
+			(at 0.254 -32.258 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "ACT CRYSTAL OSC Crystals"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13418,22 +13418,11 @@
 					(type default)
 				)
 				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center -6.35 3.81)
-				(radius 0.38)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
 					(type none)
 				)
 			)
-			(pin unspecified line
-				(at -10.16 2.54 0)
+			(pin input line
+				(at -10.16 3.81 0)
 				(length 2.54)
 				(name "OE/NC"
 					(effects
@@ -13451,7 +13440,7 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 -2.54 0)
+				(at -10.16 -3.81 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -13468,8 +13457,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 10.16 -2.54 180)
+			(pin output line
+				(at 10.16 -3.81 180)
 				(length 2.54)
 				(name "OUT"
 					(effects
@@ -13487,7 +13476,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 2.54 180)
+				(at 10.16 3.81 180)
 				(length 2.54)
 				(name "VDD"
 					(effects
@@ -15264,7 +15253,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "BT"
-			(at 0 2.54 0)
+			(at 0 3.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15284,7 +15273,7 @@
 			)
 		)
 		(property "Footprint" "pepy_sym_lib:[BATTERY_HOLDER]MYOUNG BH-18650-B1BA002"
-			(at 0 -6.35 0)
+			(at 0 -4.318 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15295,7 +15284,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5f2599547507c2c2cd861970e69d32be.pdf?productCode=C2988620"
-			(at 0 -8.89 0)
+			(at 0 -6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15306,7 +15295,7 @@
 			)
 		)
 		(property "Description" "Battery Holder BH-Au Compatible with 18650 Battery Horizontal SMT 180 Degree"
-			(at 0 -11.43 0)
+			(at 0 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15317,7 +15306,7 @@
 			)
 		)
 		(property "Manufacturer" "MYOUNG"
-			(at 0 -13.97 0)
+			(at 0 -11.938 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15328,7 +15317,7 @@
 			)
 		)
 		(property "LCSC Part" "C2988620"
-			(at 0 -16.51 0)
+			(at 0 -14.478 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15339,7 +15328,7 @@
 			)
 		)
 		(property "Package" "-"
-			(at 0 -19.05 0)
+			(at 0 -17.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15350,7 +15339,7 @@
 			)
 		)
 		(property "ki_keywords" "BATTERY HOLDER Battery Connectors Battery Holders, Clips, Contacts"
-			(at 0 -21.59 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -15363,19 +15352,7 @@
 		(symbol "[BATTERY_HOLDER]MYOUNG BH-18650-B1BA002_0_1"
 			(polyline
 				(pts
-					(xy 1.02 1.27) (xy 1.02 -1.02)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.25 2.29) (xy 0.25 -1.78)
+					(xy -1.27 2.29) (xy -1.27 -1.78)
 				)
 				(stroke
 					(width 0)
@@ -15399,7 +15376,19 @@
 			)
 			(polyline
 				(pts
-					(xy -1.27 2.29) (xy -1.27 -1.78)
+					(xy 0.25 2.29) (xy 0.25 -1.78)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.02 1.27) (xy 1.02 -1.02)
 				)
 				(stroke
 					(width 0)
@@ -15410,25 +15399,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 -0.00 0)
-				(length 3.81)
-				(name "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 5.08 -0.00 180)
+				(at 5.08 0 180)
 				(length 3.81)
 				(name "1"
 					(effects
@@ -15438,6 +15409,24 @@
 					)
 				)
 				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24853,7 +24842,7 @@
 			)
 		)
 		(property "ki_keywords" "CAP SMD 0805 2012Metric Multilayer Ceramic Capacitors MLCC - SMD/SMT Ceramic Capacitors"
-			(at 0 -6.35 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42808,7 +42797,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "D"
-			(at 0 2.54 0)
+			(at 0 11.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42818,7 +42807,7 @@
 			)
 		)
 		(property "Value" "BAV99,215"
-			(at 0 -2.54 0)
+			(at 0 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42828,7 +42817,7 @@
 			)
 		)
 		(property "Footprint" "pepy_sym_lib:[DIODE]Nexperia BAV99,215"
-			(at 0 -6.35 0)
+			(at 1.27 -13.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42839,7 +42828,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8b7720fc960f8626e375ebd15030b1eb.pdf?productCode=C2500"
-			(at 0 -8.89 0)
+			(at 1.27 -16.002 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42850,7 +42839,7 @@
 			)
 		)
 		(property "Description" "Diode Array 1 Pair Series Connection 100V 215mA Surface Mount SOT-23"
-			(at 0 -11.43 0)
+			(at 1.27 -18.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42861,7 +42850,7 @@
 			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 0 -13.97 0)
+			(at 1.27 -21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42872,7 +42861,7 @@
 			)
 		)
 		(property "LCSC Part" "C2500"
-			(at 0 -16.51 0)
+			(at 1.27 -23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42883,18 +42872,7 @@
 			)
 		)
 		(property "Package" "SOT-23"
-			(at 0 -19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "DIODE Switching Diode Diode Arrays"
-			(at 0 -21.59 0)
+			(at 1.27 -26.162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42905,7 +42883,7 @@
 			)
 		)
 		(property "Reverse voltage" "100V"
-			(at 0 -24.13 0)
+			(at 1.27 -27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42916,7 +42894,7 @@
 			)
 		)
 		(property "Forward current" "125mA"
-			(at 0 -26.67 0)
+			(at 1.27 -30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42927,7 +42905,18 @@
 			)
 		)
 		(property "Forward voltage" "1.25V@150mA"
-			(at 0 -29.21 0)
+			(at 1.27 -33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "DIODE Switching Diode Diode Arrays"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -42938,21 +42927,129 @@
 			)
 		)
 		(symbol "[DIODE]Nexperia BAV99,215_0_1"
+			(polyline
+				(pts
+					(xy -4.953 5.207) (xy 2.917 5.207) (xy 2.917 -4.953)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.413 2.667) (xy 0.127 5.207) (xy -2.413 7.747) (xy -2.413 2.667)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.413 2.667) (xy 0.127 5.207) (xy -2.413 7.747) (xy -2.413 2.667)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.413 -7.493) (xy -2.413 -2.413)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.413 -7.493) (xy -2.413 -2.413)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.127 7.747) (xy 0.127 2.667)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.127 7.747) (xy 0.127 2.667)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.127 -2.413) (xy -2.413 -4.953) (xy 0.127 -7.493) (xy 0.127 -2.413)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.127 -2.413) (xy -2.413 -4.953) (xy 0.127 -7.493) (xy 0.127 -2.413)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.917 -4.953) (xy -4.953 -4.953)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
-				(start -10.16 5.08)
-				(end 10.41 -5.08)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 -2.54) (xy 2.54 -2.54)
-				)
+				(start 5.207 10.287)
+				(end -4.953 -10.283)
 				(stroke
 					(width 0)
 					(type default)
@@ -42963,7 +43060,7 @@
 			)
 			(polyline
 				(pts
-					(xy -7.62 -0.00) (xy -2.54 -0.00)
+					(xy 5.207 0.127) (xy 2.917 0.127)
 				)
 				(stroke
 					(width 0)
@@ -42971,118 +43068,10 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.08 -5.08) (xy -5.08 2.79) (xy 5.08 2.79)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 2.79) (xy 5.08 -5.08)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.00 5.08) (xy 0.00 2.79)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -7.62 -0.00) (xy -2.54 -0.00)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 -2.54) (xy 2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 -0.00) (xy 5.08 -2.54) (xy 7.62 -0.00) (xy 2.54 -0.00)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -2.54) (xy -5.08 -0.00) (xy -7.62 -2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -2.54) (xy -5.08 -0.00) (xy -7.62 -2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 -0.00) (xy 5.08 -2.54) (xy 7.62 -0.00) (xy 2.54 -0.00)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 			(pin input line
-				(at -5.08 -10.16 90)
+				(at -10.033 5.207 0)
 				(length 5.08)
 				(name "1"
 					(effects
@@ -43100,7 +43089,7 @@
 				)
 			)
 			(pin input line
-				(at 5.08 -10.16 90)
+				(at -10.033 -4.953 0)
 				(length 5.08)
 				(name "2"
 					(effects
@@ -43118,7 +43107,7 @@
 				)
 			)
 			(pin input line
-				(at 0.00 10.16 270)
+				(at 10.287 0.127 180)
 				(length 5.08)
 				(name "3"
 					(effects
@@ -43236,17 +43225,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "DIODE Switching Diode Single Diodes"
-			(at 0 -21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Reverse voltage" "75V"
 			(at 0 -24.13 0)
 			(show_name no)
@@ -43280,19 +43258,18 @@
 				)
 			)
 		)
-		(symbol "[DIODE]ST(Semtech) 1N4148W_0_1"
-			(polyline
-				(pts
-					(xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.52) (xy 1.27 1.52)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
+		(property "ki_keywords" "DIODE Switching Diode Single Diodes"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
+		)
+		(symbol "[DIODE]ST(Semtech) 1N4148W_0_1"
 			(polyline
 				(pts
 					(xy -1.27 -1.52) (xy -1.27 1.52)
@@ -43305,26 +43282,20 @@
 					(type none)
 				)
 			)
-			(pin passive line
-				(at 5.08 -0.00 180)
-				(length 3.81)
-				(name "A"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(polyline
+				(pts
+					(xy 1.27 1.52) (xy -1.27 0) (xy 1.27 -1.52) (xy 1.27 1.52)
 				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin passive line
-				(at -5.08 -0.00 0)
+				(at -5.08 0 0)
 				(length 3.81)
 				(name "K"
 					(effects
@@ -43334,6 +43305,24 @@
 					)
 				)
 				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -43437,7 +43426,7 @@
 			)
 		)
 		(symbol "[EEPROM]MICROCHIP 93LC56-ISN_0_1"
-			(pin unspecified line
+			(pin tri_state line
 				(at 8.89 -3.81 180)
 				(length 2.54)
 				(name "DO"
@@ -58411,7 +58400,7 @@
 			)
 		)
 		(symbol "[HDMI_TRANSMITTER]Analog Devices ADV7513BSWZ_0_1"
-			(pin unspecified line
+			(pin power_in line
 				(at -15.24 73.66 0)
 				(length 2.54)
 				(name "DVDD"
@@ -58429,7 +58418,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -16.51 0)
 				(length 2.54)
 				(name "VSYNC"
@@ -58447,7 +58436,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -21.59 0)
 				(length 2.54)
 				(name "SPDIF"
@@ -58465,7 +58454,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -26.67 0)
 				(length 2.54)
 				(name "MCLK"
@@ -58483,7 +58472,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -34.29 0)
 				(length 2.54)
 				(name "I2S0"
@@ -58501,7 +58490,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -36.83 0)
 				(length 2.54)
 				(name "I2S1"
@@ -58519,7 +58508,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -39.37 0)
 				(length 2.54)
 				(name "I2S2"
@@ -58537,7 +58526,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -41.91 0)
 				(length 2.54)
 				(name "I2S3"
@@ -58555,7 +58544,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -31.75 0)
 				(length 2.54)
 				(name "SCLK"
@@ -58573,7 +58562,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -29.21 0)
 				(length 2.54)
 				(name "LRCLK"
@@ -58591,7 +58580,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -15.24 71.12 0)
 				(length 2.54)
 				(name "DVDD"
@@ -58609,7 +58598,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 -36.83 180)
 				(length 2.54)
 				(name "PVDD"
@@ -58627,7 +58616,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 -22.86 180)
 				(length 2.54)
 				(name "BGVDD"
@@ -58645,7 +58634,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 15.24 -5.08 180)
 				(length 2.54)
 				(name "R_EXT"
@@ -58663,7 +58652,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 -29.21 180)
 				(length 2.54)
 				(name "AVDD"
@@ -58681,7 +58670,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 15.24 -1.27 180)
 				(length 2.54)
 				(name "HPD"
@@ -58699,7 +58688,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 19.05 180)
 				(length 2.54)
 				(name "TXC–"
@@ -58717,7 +58706,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 21.59 180)
 				(length 2.54)
 				(name "TXC+"
@@ -58735,7 +58724,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 -31.75 180)
 				(length 2.54)
 				(name "AVDD"
@@ -58753,7 +58742,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 25.4 180)
 				(length 2.54)
 				(name "TX0–"
@@ -58771,7 +58760,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 27.94 180)
 				(length 2.54)
 				(name "TX0+"
@@ -58789,7 +58778,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 15.24 68.58 180)
 				(length 2.54)
 				(name "PD"
@@ -58807,7 +58796,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 31.75 180)
 				(length 2.54)
 				(name "TX1–"
@@ -58825,7 +58814,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 34.29 180)
 				(length 2.54)
 				(name "TX1+"
@@ -58843,7 +58832,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 -26.67 180)
 				(length 2.54)
 				(name "AVDD"
@@ -58861,7 +58850,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 38.1 180)
 				(length 2.54)
 				(name "TX2–"
@@ -58879,7 +58868,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 40.64 180)
 				(length 2.54)
 				(name "TX2+"
@@ -58897,7 +58886,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin open_collector line
 				(at -15.24 57.15 0)
 				(length 2.54)
 				(name "INT"
@@ -58915,7 +58904,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -15.24 63.5 0)
 				(length 2.54)
 				(name "DVDD_3V"
@@ -58933,7 +58922,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 15.24 13.97 180)
 				(length 2.54)
 				(name "CEC"
@@ -58951,7 +58940,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -15.24 68.58 0)
 				(length 2.54)
 				(name "DVDD"
@@ -58969,7 +58958,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 15.24 11.43 180)
 				(length 2.54)
 				(name "CEC_CLK"
@@ -58987,7 +58976,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 15.24 6.35 180)
 				(length 2.54)
 				(name "DDCSCL"
@@ -59005,7 +58994,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 15.24 3.81 180)
 				(length 2.54)
 				(name "DDCSDA"
@@ -59023,7 +59012,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 15.24 71.12 180)
 				(length 2.54)
 				(name "SCL"
@@ -59041,7 +59030,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 15.24 73.66 180)
 				(length 2.54)
 				(name "SDA"
@@ -59059,7 +59048,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -10.16 0)
 				(length 2.54)
 				(name "D23"
@@ -59077,7 +59066,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -7.62 0)
 				(length 2.54)
 				(name "D22"
@@ -59095,7 +59084,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -5.08 0)
 				(length 2.54)
 				(name "D21"
@@ -59113,7 +59102,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -2.54 0)
 				(length 2.54)
 				(name "D20"
@@ -59131,7 +59120,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 0 0)
 				(length 2.54)
 				(name "D19"
@@ -59149,7 +59138,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 2.54 0)
 				(length 2.54)
 				(name "D18"
@@ -59167,7 +59156,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 5.08 0)
 				(length 2.54)
 				(name "D17"
@@ -59185,7 +59174,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 7.62 0)
 				(length 2.54)
 				(name "D16"
@@ -59203,7 +59192,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 10.16 0)
 				(length 2.54)
 				(name "D15"
@@ -59221,7 +59210,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 12.7 0)
 				(length 2.54)
 				(name "D14"
@@ -59239,7 +59228,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 15.24 0)
 				(length 2.54)
 				(name "D13"
@@ -59257,7 +59246,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 17.78 0)
 				(length 2.54)
 				(name "D12"
@@ -59275,7 +59264,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 20.32 0)
 				(length 2.54)
 				(name "D11"
@@ -59293,7 +59282,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 22.86 0)
 				(length 2.54)
 				(name "D10"
@@ -59311,7 +59300,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -15.24 66.04 0)
 				(length 2.54)
 				(name "DVDD"
@@ -59329,7 +59318,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 25.4 0)
 				(length 2.54)
 				(name "D9"
@@ -59347,7 +59336,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 52.07 0)
 				(length 2.54)
 				(name "CLK"
@@ -59365,7 +59354,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 27.94 0)
 				(length 2.54)
 				(name "D8"
@@ -59383,7 +59372,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 30.48 0)
 				(length 2.54)
 				(name "D7"
@@ -59401,7 +59390,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 33.02 0)
 				(length 2.54)
 				(name "D6"
@@ -59419,7 +59408,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 35.56 0)
 				(length 2.54)
 				(name "D5"
@@ -59437,7 +59426,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 38.1 0)
 				(length 2.54)
 				(name "D4"
@@ -59455,7 +59444,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 40.64 0)
 				(length 2.54)
 				(name "D3"
@@ -59473,7 +59462,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 43.18 0)
 				(length 2.54)
 				(name "D2"
@@ -59491,7 +59480,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 45.72 0)
 				(length 2.54)
 				(name "D1"
@@ -59509,7 +59498,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 48.26 0)
 				(length 2.54)
 				(name "D0"
@@ -59527,7 +59516,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -19.05 0)
 				(length 2.54)
 				(name "DE"
@@ -59545,7 +59534,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -13.97 0)
 				(length 2.54)
 				(name "HSYNC"
@@ -59563,7 +59552,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 -41.91 180)
 				(length 2.54)
 				(name "EP"
@@ -72218,7 +72207,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 2.54 0)
+			(at 0 6.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -72228,7 +72217,7 @@
 			)
 		)
 		(property "Value" "SN74LVC1G123DCUR"
-			(at 0 -2.54 0)
+			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -72238,7 +72227,7 @@
 			)
 		)
 		(property "Footprint" "pepy_sym_lib:[MONOSTABLE]TI SN74LVC1G123DCUR"
-			(at 0 -6.35 0)
+			(at 0 -9.652 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -72249,7 +72238,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/207b86b979972c7563ac5ed5873f4384.pdf?productCode=C352969"
-			(at 0 -8.89 0)
+			(at 0 -12.192 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -72260,7 +72249,7 @@
 			)
 		)
 		(property "Description" "Schmitt trigger VSSOP-8-0.5mm Multivibrators RoHS"
-			(at 0 -11.43 0)
+			(at 0 -14.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -72271,7 +72260,7 @@
 			)
 		)
 		(property "Manufacturer" "TI"
-			(at 0 -13.97 0)
+			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -72282,7 +72271,7 @@
 			)
 		)
 		(property "LCSC Part" "C352969"
-			(at 0 -16.51 0)
+			(at 0 -17.272 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -72293,7 +72282,7 @@
 			)
 		)
 		(property "Package" "VSSOP-8-0.5mm"
-			(at 0 -19.05 0)
+			(at 0 -19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -72304,7 +72293,7 @@
 			)
 		)
 		(property "ki_keywords" "MONOSTABLE 74 Series Multivibrators"
-			(at 0 -21.59 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -72316,19 +72305,8 @@
 		)
 		(symbol "[MONOSTABLE]TI SN74LVC1G123DCUR_0_1"
 			(rectangle
-				(start -12.70 6.35)
-				(end 12.70 -6.35)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center -11.43 5.08)
-				(radius 0.38)
+				(start -12.7 5.334)
+				(end 12.7 -5.08)
 				(stroke
 					(width 0)
 					(type default)
@@ -72337,7 +72315,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 3.81 0)
 				(length 2.54)
 				(name "~{A}"
@@ -72355,7 +72333,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 1.27 0)
 				(length 2.54)
 				(name "B"
@@ -72373,7 +72351,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -1.27 0)
 				(length 2.54)
 				(name "~{CLR}"
@@ -72409,7 +72387,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 15.24 -3.81 180)
 				(length 2.54)
 				(name "Q"
@@ -72427,7 +72405,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 15.24 -1.27 180)
 				(length 2.54)
 				(name "Cext"
@@ -72445,7 +72423,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 15.24 1.27 180)
 				(length 2.54)
 				(name "Rext/Cext"
@@ -75262,7 +75240,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -11.43 2.54 0)
 				(length 5.08)
 				(name "1"
@@ -75280,7 +75258,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -11.43 -2.54 0)
 				(length 5.08)
 				(name "2"
@@ -75298,7 +75276,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 11.43 -2.54 180)
 				(length 5.08)
 				(name "3"
@@ -75316,7 +75294,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 11.43 2.54 180)
 				(length 5.08)
 				(name "4"
@@ -75405,7 +75383,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 2.54 0)
+			(at 0 8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -75415,7 +75393,7 @@
 			)
 		)
 		(property "Value" "MOC3063M"
-			(at 0 -2.54 0)
+			(at 0 -9.144 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -75425,7 +75403,7 @@
 			)
 		)
 		(property "Footprint" "pepy_sym_lib:[OPTO_COUPLER]onsemi MOC3063M"
-			(at 0 -6.35 0)
+			(at 0 -11.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -75436,7 +75414,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/435b341c5ecc4a95b1d2f6786baf4cd1.pdf?productCode=C8920"
-			(at 0 -8.89 0)
+			(at 0 -13.716 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -75447,7 +75425,7 @@
 			)
 		)
 		(property "Description" "600V/us 600V 30mA 1.5V DIP-6 Triac, SCR Output Optoisolators RoHS"
-			(at 0 -11.43 0)
+			(at 0 -16.256 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -75458,7 +75436,7 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 0 -13.97 0)
+			(at 0 -18.796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -75469,7 +75447,7 @@
 			)
 		)
 		(property "LCSC Part" "C8920"
-			(at 0 -16.51 0)
+			(at 0 -21.336 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -75480,7 +75458,7 @@
 			)
 		)
 		(property "Package" "DIP-6"
-			(at 0 -19.05 0)
+			(at 0 -23.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -75491,7 +75469,7 @@
 			)
 		)
 		(property "ki_keywords" "OPTO COUPLER Optocouplers - Thyristor Signal Output Triac, SCR Output Optoisolators"
-			(at 0 -21.59 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -75510,34 +75488,13 @@
 					(type default)
 				)
 				(fill
-					(type background)
-				)
-			)
-			(rectangle
-				(start -6.35 -2.54)
-				(end 0.76 -6.86)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 4.57 -5.08)
-				(radius 0.25)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
 					(type none)
 				)
 			)
-			(circle
-				(center 4.57 5.08)
-				(radius 0.25)
+			(polyline
+				(pts
+					(xy -7.112 5.08) (xy -5.59 5.08) (xy -5.59 0) (xy -6.858 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -75555,108 +75512,23 @@
 					(type default)
 				)
 				(fill
-					(type background)
+					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 4.57 -0.76) (xy 3.56 2.03) (xy 2.54 -0.76) (xy 4.57 -0.76)
-				)
+			(rectangle
+				(start -4.318 -2.54)
+				(end 0.76 -6.86)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.57 2.03) (xy 5.59 -0.76) (xy 6.60 2.03) (xy 4.57 2.03)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
+					(type none)
 				)
 			)
 			(polyline
 				(pts
 					(xy -3.56 1.27) (xy -7.62 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -8.89 5.08) (xy -5.59 5.08) (xy -5.59 -0.00) (xy -8.89 -0.00)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 2.03) (xy 6.60 2.03)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 -0.76) (xy 6.60 -0.76)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 8.89 5.08) (xy 4.57 5.08) (xy 4.57 2.03)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.57 -0.76) (xy 4.57 -5.08) (xy 8.89 -5.08)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.57 -0.76) (xy 3.56 -1.52) (xy -2.29 -1.52)
 				)
 				(stroke
 					(width 0)
@@ -75680,19 +75552,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.76 -5.08) (xy 4.57 -5.08)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.02 3.30) (xy 1.27 2.29) (xy -1.52 1.52) (xy 1.27 0.25)
+					(xy -1.02 3.3) (xy 1.27 2.29) (xy -1.52 1.52) (xy 1.27 0.25)
 				)
 				(stroke
 					(width 0)
@@ -75716,7 +75576,43 @@
 			)
 			(polyline
 				(pts
+					(xy 0.76 -5.08) (xy 4.57 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.27 0.25) (xy 0.25 0.25)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.03) (xy 6.6 2.03)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -0.76) (xy 6.6 -0.76)
 				)
 				(stroke
 					(width 0)
@@ -75738,15 +75634,78 @@
 					(type none)
 				)
 			)
-			(text "Zero\nCrossing\nCircuit"
-				(at -5.59 -3.91 0)
-				(effects
-					(font
-						(size 1.41 1.41)
-					)
+			(circle
+				(center 4.57 5.08)
+				(radius 0.25)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
-			(pin unspecified line
+			(polyline
+				(pts
+					(xy 4.57 2.03) (xy 5.59 -0.76) (xy 6.6 2.03) (xy 4.57 2.03)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.57 -0.76) (xy 3.56 -1.52) (xy -2.29 -1.52)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.57 -0.76) (xy 4.57 -5.08) (xy 5.842 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.57 -0.76) (xy 3.56 2.03) (xy 2.54 -0.76) (xy 4.57 -0.76)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.588 5.08) (xy 4.57 5.08) (xy 4.57 2.03)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
 				(at -13.97 5.08 0)
 				(length 5.08)
 				(name "A"
@@ -75764,8 +75723,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -13.97 -0.00 0)
+			(pin passive line
+				(at -13.97 0 0)
 				(length 5.08)
 				(name "K"
 					(effects
@@ -75800,7 +75759,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 13.97 -5.08 180)
 				(length 5.08)
 				(name "MT"
@@ -75819,7 +75778,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 13.97 -0.00 180)
+				(at 13.97 -2.54 180)
 				(length 5.08)
 				(name "NC"
 					(effects
@@ -75836,7 +75795,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 13.97 5.08 180)
 				(length 5.08)
 				(name "MT"
@@ -75851,6 +75810,27 @@
 						(font
 							(size 1.27 1.27)
 						)
+					)
+				)
+			)
+		)
+		(symbol "[OPTO_COUPLER]onsemi MOC3063M_1_1"
+			(circle
+				(center 4.57 -5.08)
+				(radius 0.25)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(text "ZeroCrossing"
+				(at -1.778 -4.572 0)
+				(effects
+					(font
+						(size 0.5 0.5)
 					)
 				)
 			)
@@ -76758,7 +76738,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 2.54 0)
+			(at 0 8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -76768,7 +76748,7 @@
 			)
 		)
 		(property "Value" "IP5306-I2C"
-			(at 0 -2.54 0)
+			(at 0.254 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -76778,7 +76758,7 @@
 			)
 		)
 		(property "Footprint" "pepy_sym_lib:[PMIC]INJOINIC IP5306-I2C"
-			(at 0 -6.35 0)
+			(at -1.016 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -76789,7 +76769,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3c9b0ee5c86c2cb32831b6055fabae83.pdf?productCode=C488349"
-			(at 0 -8.89 0)
+			(at 0.254 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -76800,7 +76780,7 @@
 			)
 		)
 		(property "Description" "Battery Charging IC Lithium Battery ESOP-8"
-			(at 0 -11.43 0)
+			(at 0.254 -10.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -76811,7 +76791,7 @@
 			)
 		)
 		(property "Manufacturer" "INJOINIC"
-			(at 0 -13.97 0)
+			(at 0.254 -13.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -76822,7 +76802,7 @@
 			)
 		)
 		(property "LCSC Part" "C488349"
-			(at 0 -16.51 0)
+			(at 0.254 -15.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -76833,7 +76813,7 @@
 			)
 		)
 		(property "Package" "ESOP-8"
-			(at 0 -19.05 0)
+			(at 0.254 -18.288 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -76844,7 +76824,7 @@
 			)
 		)
 		(property "ki_keywords" "PMIC Battery Management ICs Battery Management"
-			(at 0 -21.59 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -76857,18 +76837,7 @@
 		(symbol "[PMIC]INJOINIC IP5306-I2C_0_1"
 			(rectangle
 				(start -8.89 7.62)
-				(end 8.89 -7.62)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center -7.62 6.35)
-				(radius 0.38)
+				(end 8.89 -4.826)
 				(stroke
 					(width 0)
 					(type default)
@@ -76878,7 +76847,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 2.54 0)
+				(at -11.43 6.35 0)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -76895,8 +76864,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -11.43 -0.00 0)
+			(pin bidirectional line
+				(at -11.43 3.81 0)
 				(length 2.54)
 				(name "LED1"
 					(effects
@@ -76913,8 +76882,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -11.43 -2.54 0)
+			(pin bidirectional line
+				(at -11.43 1.27 0)
 				(length 2.54)
 				(name "LED2"
 					(effects
@@ -76931,8 +76900,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -11.43 -5.08 0)
+			(pin bidirectional line
+				(at -11.43 -1.27 0)
 				(length 2.54)
 				(name "LED3"
 					(effects
@@ -76949,8 +76918,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 11.43 -5.08 180)
+			(pin input line
+				(at 11.43 -3.81 180)
 				(length 2.54)
 				(name "KEY"
 					(effects
@@ -76967,8 +76936,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 11.43 -2.54 180)
+			(pin power_in line
+				(at 11.43 -1.27 180)
 				(length 2.54)
 				(name "BAT"
 					(effects
@@ -76985,8 +76954,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 11.43 -0.00 180)
+			(pin power_out line
+				(at 11.43 1.27 180)
 				(length 2.54)
 				(name "SW"
 					(effects
@@ -77003,8 +76972,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 11.43 2.54 180)
+			(pin power_out line
+				(at 11.43 3.81 180)
 				(length 2.54)
 				(name "VOUT"
 					(effects
@@ -77022,7 +76991,7 @@
 				)
 			)
 			(pin power_in line
-				(at 11.43 5.08 180)
+				(at 11.43 6.35 180)
 				(length 2.54)
 				(name "EP"
 					(effects
@@ -78659,8 +78628,8 @@
 				)
 			)
 		)
-		(property "ki_keywords" "POWER IND Inductors/Coils/Transformers Fixed Inductors"
-			(at 0 0 0)
+		(property "DCR" "14mΩ"
+			(at 0 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -78670,8 +78639,8 @@
 				)
 			)
 		)
-		(property "DCR" "14mΩ"
-			(at 0 -6.35 0)
+		(property "ki_keywords" "POWER IND Inductors/Coils/Transformers Fixed Inductors"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80294,7 +80263,7 @@
 			)
 		)
 		(property "Value" "STW70N60M2"
-			(at 0 -2.54 0)
+			(at -5.588 -5.588 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80304,7 +80273,7 @@
 			)
 		)
 		(property "Footprint" "pepy_sym_lib:[POWER_NMOS]ST STW70N60M2"
-			(at 0 -6.35 0)
+			(at 0 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80315,7 +80284,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/932dfd1a69c9e7aaf1b8edd694b64cd7.pdf?productCode=C457473"
-			(at 0 -8.89 0)
+			(at 0 -10.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80326,7 +80295,7 @@
 			)
 		)
 		(property "Description" "N-Channel 650V 68A 450W Through Hole TO-247"
-			(at 0 -11.43 0)
+			(at 0 -13.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80337,7 +80306,7 @@
 			)
 		)
 		(property "Manufacturer" "ST"
-			(at 0 -13.97 0)
+			(at 0 -15.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80348,7 +80317,7 @@
 			)
 		)
 		(property "LCSC Part" "C457473"
-			(at 0 -16.51 0)
+			(at 0 -18.288 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80359,18 +80328,7 @@
 			)
 		)
 		(property "Package" "TO-247"
-			(at 0 -19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "POWER NMOS MOSFETs Single FETs, MOSFETs"
-			(at 0 -21.59 0)
+			(at 0 -20.828 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80381,7 +80339,7 @@
 			)
 		)
 		(property "Vds" "650V"
-			(at 0 -24.13 0)
+			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80392,7 +80350,7 @@
 			)
 		)
 		(property "Id" "68A"
-			(at 0 -26.67 0)
+			(at 0 -25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80403,7 +80361,7 @@
 			)
 		)
 		(property "Rds(on)" "40mΩ"
-			(at 0 -29.21 0)
+			(at 0 -27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80414,7 +80372,18 @@
 			)
 		)
 		(property "Vgs(th)" "4V"
-			(at 0 -31.75 0)
+			(at 0 -30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "POWER NMOS MOSFETs Single FETs, MOSFETs"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -80427,7 +80396,7 @@
 		(symbol "[POWER_NMOS]ST STW70N60M2_0_1"
 			(polyline
 				(pts
-					(xy 0.00 3.05) (xy 2.54 3.05) (xy 2.54 3.81) (xy 5.08 3.81) (xy 5.08 1.78)
+					(xy -4.06 -0.25) (xy -3.81 0) (xy -2.29 0) (xy -2.03 0.25)
 				)
 				(stroke
 					(width 0)
@@ -80439,7 +80408,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.00 1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy 5.08 -1.27) (xy 5.08 0.51)
+					(xy -4.06 -3.56) (xy -3.81 -3.3) (xy -2.29 -3.3) (xy -2.03 -3.05)
 				)
 				(stroke
 					(width 0)
@@ -80451,7 +80420,7 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -0.51) (xy 0.00 -0.51)
+					(xy -3.05 0) (xy -3.05 1.27)
 				)
 				(stroke
 					(width 0)
@@ -80463,115 +80432,7 @@
 			)
 			(polyline
 				(pts
-					(xy -0.51 3.56) (xy -0.51 -1.02)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.00 3.56) (xy 0.00 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.00 0.76) (xy 0.00 1.78)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.00 -1.02) (xy 0.00 -0.00)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.23 1.84) (xy 5.86 1.84)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 -3.81) (xy 2.54 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.51 1.27) (xy -3.15 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.05 -0.00) (xy -3.05 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.05 -4.06) (xy -3.05 -3.20)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 -4.06) (xy -3.05 -4.06)
+					(xy -3.05 0) (xy -3.81 -1.27) (xy -2.29 -1.27) (xy -3.05 0)
 				)
 				(stroke
 					(width 0)
@@ -80595,7 +80456,7 @@
 			)
 			(polyline
 				(pts
-					(xy -4.06 -0.25) (xy -3.81 -0.00) (xy -2.29 -0.00) (xy -2.03 0.25)
+					(xy -3.05 -3.3) (xy -2.29 -2.03) (xy -3.81 -2.03) (xy -3.05 -3.3)
 				)
 				(stroke
 					(width 0)
@@ -80607,7 +80468,7 @@
 			)
 			(polyline
 				(pts
-					(xy -4.06 -3.56) (xy -3.81 -3.30) (xy -2.29 -3.30) (xy -2.03 -3.05)
+					(xy -3.05 -4.06) (xy -3.05 -3.2)
 				)
 				(stroke
 					(width 0)
@@ -80619,14 +80480,146 @@
 			)
 			(polyline
 				(pts
-					(xy 0.00 1.27) (xy 1.52 0.76) (xy 1.52 1.78) (xy 0.00 1.27)
+					(xy -0.51 3.56) (xy -0.51 -1.02)
 				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type background)
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.51 1.27) (xy -3.15 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 3.56) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 3.05) (xy 2.54 3.05) (xy 2.54 3.81) (xy 5.08 3.81) (xy 5.08 1.78)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 1.52 0.76) (xy 1.52 1.78) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy 5.08 -1.27) (xy 5.08 0.51)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.76) (xy 0 1.78)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.02) (xy 0 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -0.51) (xy 0 -0.51)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -3.81) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -4.06) (xy -3.05 -4.06)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.23 1.84) (xy 5.86 1.84)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(polyline
@@ -80638,52 +80631,10 @@
 					(type default)
 				)
 				(fill
-					(type background)
+					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -3.05 -3.30) (xy -2.29 -2.03) (xy -3.81 -2.03) (xy -3.05 -3.30)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.05 -0.00) (xy -3.81 -1.27) (xy -2.29 -1.27) (xy -3.05 -0.00)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(pin unspecified line
-				(at 2.54 6.35 270)
-				(length 2.54)
-				(name "D"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 1.27 0)
 				(length 2.54)
 				(name "G"
@@ -80701,7 +80652,25 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
+				(at 2.54 6.35 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
 				(at 2.54 -6.35 90)
 				(length 2.54)
 				(name "S"
@@ -82114,7 +82083,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 7.62 180)
 				(length 2.54)
 				(name "1"
@@ -82132,7 +82101,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 12.7 180)
 				(length 2.54)
 				(name "2"
@@ -82150,7 +82119,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 15.24 180)
 				(length 2.54)
 				(name "3"
@@ -82168,7 +82137,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 20.32 180)
 				(length 2.54)
 				(name "4"
@@ -82186,7 +82155,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -7.62 20.32 0)
 				(length 2.54)
 				(name "5"
@@ -82204,7 +82173,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 7.62 17.78 180)
 				(length 2.54)
 				(name "3"
@@ -82222,7 +82191,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -7.62 12.7 0)
 				(length 2.54)
 				(name "7"
@@ -82240,7 +82209,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -7.62 7.62 0)
 				(length 2.54)
 				(name "8"
@@ -95157,6 +95126,207 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "[RES_SMD_0805_2012Metric]VISHAY TNPW08053K00BEEA"
+		(pin_numbers
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 0 1.524 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "TNPW08053K00BEEA"
+			(at 0 -3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pepy_sym_lib:[RES_SMD_0805_2012Metric]"
+			(at 0.254 -5.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/582f8282027972d7482292302802334c.pdf?productCode=C843873"
+			(at 0.254 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "125mW 3kΩ Thin Film Resistor ±25ppm/℃ ±0.1% 0805 Chip Resistor - Surface Mount RoHS"
+			(at 0 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C843873"
+			(at 0 -9.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Nvalue" "3k"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.7 0.7)
+				)
+			)
+		)
+		(property "Manufacturer" "VISHAY"
+			(at 0.254 -13.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 0.254 -15.494 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±0.1%"
+			(at 0 -17.272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "125mW"
+			(at 0 -19.812 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±25ppm/°C"
+			(at 0 -24.892 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "RES SMD 0805 2012Metric Pre-ordered RLCs Chip Resistor - Surface Mount"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "[RES_SMD_0805_2012Metric]VISHAY TNPW08053K00BEEA_1_1"
+			(rectangle
+				(start -1.778 0.762)
+				(end 1.778 -0.762)
+				(stroke
+					(width 0.15)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -2.54 0 0)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 0 180)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "[RES_SMD_0805_2012Metric]Viking AR05BTCW7501"
 		(pin_numbers
 			(hide yes)
@@ -95319,207 +95489,6 @@
 			)
 		)
 		(symbol "[RES_SMD_0805_2012Metric]Viking AR05BTCW7501_1_1"
-			(rectangle
-				(start -1.778 0.762)
-				(end 1.778 -0.762)
-				(stroke
-					(width 0.15)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin passive line
-				(at -2.54 0 0)
-				(length 0.762)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 0 180)
-				(length 0.762)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "[RES_SMD_0805_2012Metric]VISHAY TNPW08053K00BEEA"
-		(pin_numbers
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "R"
-			(at 0 1.524 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TNPW08053K00BEEA"
-			(at 0 -3.556 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pepy_sym_lib:[RES_SMD_0805_2012Metric]"
-			(at 0.254 -5.588 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/582f8282027972d7482292302802334c.pdf?productCode=C843873"
-			(at 0.254 -7.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "125mW 3kΩ Thin Film Resistor ±25ppm/℃ ±0.1% 0805 Chip Resistor - Surface Mount RoHS"
-			(at 0 -11.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C843873"
-			(at 0 -9.398 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Nvalue" "3k"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.7 0.7)
-				)
-			)
-		)
-		(property "Manufacturer" "VISHAY"
-			(at 0.254 -13.208 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0805"
-			(at 0.254 -15.494 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±0.1%"
-			(at 0 -17.272 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "125mW"
-			(at 0 -19.812 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TCR" "±25ppm/°C"
-			(at 0 -24.892 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "RES SMD 0805 2012Metric Pre-ordered RLCs Chip Resistor - Surface Mount"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "[RES_SMD_0805_2012Metric]VISHAY TNPW08053K00BEEA_1_1"
 			(rectangle
 				(start -1.778 0.762)
 				(end 1.778 -0.762)
@@ -96123,7 +96092,7 @@
 			)
 		)
 		(property "ki_keywords" "RES SMD 1206 3216Metric Resistors Chip Resistor - Surface Mount"
-			(at 0 -6.35 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -96536,7 +96505,7 @@
 			)
 		)
 		(property "ki_keywords" "RES SMD 1206 3216Metric Resistors Chip Resistor - Surface Mount"
-			(at 0 -6.35 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -97136,17 +97105,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "RES SMD 2512 6432Metric Resistors Chip Resistor - Surface Mount"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Voltage rating" "200V"
 			(at 0 -6.35 0)
 			(show_name no)
@@ -97160,6 +97118,17 @@
 		)
 		(property "TCR" "±100ppm/°C"
 			(at 0 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "RES SMD 2512 6432Metric Resistors Chip Resistor - Surface Mount"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -104551,7 +104520,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "Q"
-			(at 0 2.54 0)
+			(at 0 4.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -104561,7 +104530,7 @@
 			)
 		)
 		(property "Value" "BT136-600E,127"
-			(at 0 -2.54 0)
+			(at -8.128 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -104637,7 +104606,7 @@
 			)
 		)
 		(property "ki_keywords" "TRIAC TRIACs"
-			(at 0 -21.59 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -104650,31 +104619,7 @@
 		(symbol "[TRIAC]WeEn BT136-600E,127_0_1"
 			(polyline
 				(pts
-					(xy 1.02 -0.25) (xy 2.54 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy -1.78 1.27) (xy -4.57 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 1.27) (xy 1.02 1.27)
 				)
 				(stroke
 					(width 0)
@@ -104698,7 +104643,7 @@
 			)
 			(polyline
 				(pts
-					(xy 1.02 -1.27) (xy 1.02 3.81)
+					(xy -1.78 -1.02) (xy 0.76 0.25) (xy -1.78 1.52) (xy -1.78 -1.02)
 				)
 				(stroke
 					(width 0)
@@ -104717,40 +104662,46 @@
 					(type default)
 				)
 				(fill
-					(type background)
+					(type none)
 				)
 			)
 			(polyline
 				(pts
-					(xy -1.78 -1.02) (xy 0.76 0.25) (xy -1.78 1.52) (xy -1.78 -1.02)
+					(xy 1.02 -0.25) (xy 2.54 -1.27)
 				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type background)
+					(type none)
 				)
 			)
-			(pin unspecified line
-				(at -5.08 1.27 0)
-				(length 1.27)
-				(name "M2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(polyline
+				(pts
+					(xy 1.02 -1.27) (xy 1.02 3.81)
 				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
-			(pin unspecified line
+			(polyline
+				(pts
+					(xy 3.81 1.27) (xy 1.02 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
 				(at 5.08 1.27 180)
 				(length 1.27)
 				(name "M1"
@@ -104768,7 +104719,25 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
+				(at -5.08 1.27 0)
+				(length 1.27)
+				(name "M2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
 				(at 2.54 -3.81 90)
 				(length 2.54)
 				(name "G"
@@ -104887,17 +104856,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "TVS TVS Diodes"
-			(at 0 -21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Standoff voltage" "376V"
 			(at 0 -24.13 0)
 			(show_name no)
@@ -104964,19 +104922,18 @@
 				)
 			)
 		)
-		(symbol "[TVS]Littelfuse 1.5KE440A_0_1"
-			(polyline
-				(pts
-					(xy 1.27 -1.52) (xy -1.27 -0.00) (xy 1.27 1.78) (xy 1.27 -1.52)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
+		(property "ki_keywords" "TVS TVS Diodes"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
+		)
+		(symbol "[TVS]Littelfuse 1.5KE440A_0_1"
 			(polyline
 				(pts
 					(xy -2.29 2.29) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.25 -2.29)
@@ -104989,26 +104946,20 @@
 					(type none)
 				)
 			)
-			(pin passive line
-				(at 5.08 -0.00 180)
-				(length 3.81)
-				(name "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(polyline
+				(pts
+					(xy 1.27 -1.52) (xy -1.27 0) (xy 1.27 1.78) (xy 1.27 -1.52)
 				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin passive line
-				(at -5.08 -0.00 0)
+				(at -5.08 0 0)
 				(length 3.81)
 				(name "1"
 					(effects
@@ -105018,6 +104969,24 @@
 					)
 				)
 				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 3.81)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -106228,7 +106197,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -30.48 -31.75 0)
 				(length 5.08)
 				(name "OSCI"
@@ -106426,7 +106395,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -30.48 -46.99 0)
 				(length 5.08)
 				(name "TEST"
