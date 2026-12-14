@@ -1,0 +1,235 @@
+(footprint "[TRIAC]WeEn BT136-600E,127"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "600V 4A Through Hole TO-220F BT136-600E,127, LCSC C123074")
+	(tags "TO-220F BT136-600E,127")
+	(property "Reference" "REF**"
+		(at 0 -6.54 0)
+		(layer "F.SilkS")
+		(uuid "a1a813dd-b4f3-4fe0-80ff-11186789ea62")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[TRIAC]WeEn BT136-600E,127"
+		(at 0 6.54 0)
+		(layer "F.Fab")
+		(uuid "472ec330-ecf1-486b-9e5d-3b631c660911")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a5abd2c-20d7-41be-bbdc-52f88c538d66")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ee24114b-cc90-4522-bb70-da9003e21479")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C123074"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f11dfb35-7232-46f2-8429-a30d31cafa97")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.78 -5.08)
+		(end -1.78 5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7abc67e8-6c31-4978-ba22-16dcb63e182d")
+	)
+	(fp_line
+		(start -1.78 5.08)
+		(end 2.67 5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61192a58-5484-4f1e-bc12-6f05a089edee")
+	)
+	(fp_line
+		(start 1.83 -5.08)
+		(end 1.83 5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "10ee22c5-f0e2-4f48-9d40-53add1eb01a8")
+	)
+	(fp_line
+		(start 2.67 -5.08)
+		(end -1.78 -5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1f2f5d5e-cb8b-4c2a-b1f4-7637c3301ce3")
+	)
+	(fp_line
+		(start 2.67 5.08)
+		(end 2.67 -5.08)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "778534ea-1399-4b8c-9410-3c6d9e05377f")
+	)
+	(fp_arc
+		(start -2.46 -2.77)
+		(mid -2.859996 -2.768726)
+		(end -2.460016 -2.772548)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45d01a62-0a9b-42e8-90e4-9fc6a73cfdc2")
+	)
+	(fp_circle
+		(center -1.87 -5)
+		(end -1.84 -5)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "53c12eda-44ca-4e18-8a16-c1390fac8231")
+	)
+	(fp_circle
+		(center -2.03 -2.79)
+		(end -1.83 -2.79)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "a541d3eb-a7b8-42cc-ab7a-26e1bd1adeae")
+	)
+	(fp_line
+		(start -1.87 -5)
+		(end 2.63 -5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "59257c0c-47f5-479f-a1ad-4673aacad09d")
+	)
+	(fp_line
+		(start -1.87 5)
+		(end -1.87 -5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d56e6449-76dd-45d1-8ed9-fef98715b093")
+	)
+	(fp_line
+		(start 2.63 -5)
+		(end 2.63 5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4afedebb-8f43-4223-9159-d70999041015")
+	)
+	(fp_line
+		(start 2.63 5)
+		(end -1.87 5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fecb5181-480d-48eb-a753-dc36de6745f8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "e223d784-8b34-47d1-93ed-c847c5e40b65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 -2.54 270)
+		(size 2 2.5)
+		(drill 1.300022)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "502366a1-7421-48e9-b735-a6220727aec5")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0 270)
+		(size 2 2.5)
+		(drill 1.300022)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9f07f063-7304-4e09-a9df-efa317c5ec94")
+	)
+	(pad "3" thru_hole oval
+		(at 0 2.54 270)
+		(size 2 2.5)
+		(drill 1.300022)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e30da24e-163c-48b9-b9c6-d65163fa19e3")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[TRIAC]WeEn BT136-600E,127/[TRIAC]WeEn BT136-600E,127.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,237 @@
+(footprint "[DIODE]MDD(Microdiode Semiconductor) 1N5408"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Diode 1kV 3A Through Hole DO-201AD 1N5408, LCSC C2460")
+	(tags "DO-201AD 1N5408")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "18191b2b-d209-46f9-aa87-0c0384834ede")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[DIODE]MDD(Microdiode Semiconductor) 1N5408"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "6e8ae4cb-413f-43f7-8916-d24d4f2debd8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "975b91ee-79a4-4689-bbdf-db987156545b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77e6b135-14e7-47d1-8d07-3cdf68159111")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C2460"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04f74498-5782-49d4-9e32-e5388f300efc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.8 -2.7)
+		(end 4.8 -2.7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc9b292d-b0d9-4873-a46a-570c51ff93d3")
+	)
+	(fp_line
+		(start -4.8 2.7)
+		(end -4.8 -2.7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bbbd5565-3b1f-4601-b26b-61849df83bf7")
+	)
+	(fp_line
+		(start -3.66 2.7)
+		(end -3.66 -2.7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12a87321-6340-4720-9d61-3ce298400c07")
+	)
+	(fp_line
+		(start -3.4 2.7)
+		(end -3.4 -2.54)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b42d8459-5a3e-4d8d-bb7a-82cef4dec9f6")
+	)
+	(fp_line
+		(start 4.8 2.7)
+		(end -4.8 2.7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07d3fc07-99e1-4881-8644-985f72bb5153")
+	)
+	(fp_line
+		(start 4.8 2.7)
+		(end 4.8 -2.7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d48bd842-4366-468a-91ca-bcbd49df2f0a")
+	)
+	(fp_circle
+		(center -7.43 2.65)
+		(end -7.4 2.65)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "76da56cd-5b58-4ed3-87dc-5543783cff5e")
+	)
+	(fp_line
+		(start -4.75 -2.65)
+		(end 4.75 -2.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2bb4fdeb-7c52-40db-95fd-d6f25c823038")
+	)
+	(fp_line
+		(start -4.75 2.65)
+		(end -4.75 -2.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "38f622a7-1e02-48b1-8d01-e25477af19df")
+	)
+	(fp_line
+		(start 4.75 -2.65)
+		(end 4.75 2.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a78b5daa-5d82-4a47-b621-5a052f46f59e")
+	)
+	(fp_line
+		(start 4.75 2.65)
+		(end -4.75 2.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f14f70d1-c971-442b-aa08-eefe4c2c157b")
+	)
+	(fp_circle
+		(center -6.8 0)
+		(end -6.49 0)
+		(stroke
+			(width 0.62)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "20469c17-1110-4ef5-93b9-a12868be555d")
+	)
+	(fp_circle
+		(center 6.8 0)
+		(end 7.11 0)
+		(stroke
+			(width 0.62)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fdcebe2b-3335-4553-8339-32efe1ae6ab1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7b5a814a-38c0-4419-9d9f-3fb668523691")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -6.8 0)
+		(size 2.2 2.2)
+		(drill 1.399998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d2e75d53-fd00-45c1-9505-193453affe8d")
+	)
+	(pad "2" thru_hole circle
+		(at 6.8 0)
+		(size 2.2 2.2)
+		(drill 1.399998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d0aa4e0e-d63b-4995-999e-7787240f493e")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[DIODE]MDD(Microdiode Semiconductor) 1N5408/[DIODE]MDD(Microdiode Semiconductor) 1N5408.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
