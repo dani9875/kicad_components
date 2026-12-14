@@ -1,0 +1,244 @@
+(footprint "[DCDC_POWER_MODULE]YLPTEC H0505S-2WR2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Isolated Module DC DC Converter 1 Output 5V 400mA 4.5V~5.5V Input H0505S-2WR2, LCSC C5369575")
+	(tags "SIP,19.5x9.8mm H0505S-2WR2")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "329953a7-a80b-49f4-9514-8672869fa4e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[DCDC_POWER_MODULE]YLPTEC H0505S-2WR2"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "1f46d1a4-3400-4ade-a8aa-e1ada65e18b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a37a3b87-9021-494d-a51e-0dfd6fb70c57")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f087acd0-9880-49cf-bde1-6bf145cf5add")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C5369575"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "962f2e03-9a7c-42ba-8ef7-3c1752e93279")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.75 -2.8)
+		(end -9.75 7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "501824cc-0895-4218-a4b1-4cd07cd6985e")
+	)
+	(fp_line
+		(start -9.75 7)
+		(end 9.75 7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60da7585-d162-4e4b-9f23-40a075d5c2e3")
+	)
+	(fp_line
+		(start 9.75 -2.8)
+		(end -9.74 -2.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7d5139dd-44f6-4030-bb33-61ca2b733b1e")
+	)
+	(fp_line
+		(start 9.75 7)
+		(end 9.75 -2.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b409c486-4792-4258-91a6-0ece136770c4")
+	)
+	(fp_circle
+		(center -9.75 7)
+		(end -9.72 7)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "06ced8f0-13d4-4c37-b579-dd2e0de4513b")
+	)
+	(fp_circle
+		(center -8.34 7.8)
+		(end -8.09 7.8)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "24e63e8e-8f05-4b20-baec-4d755eba3228")
+	)
+	(fp_circle
+		(center -8.37 5.94)
+		(end -8.12 5.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "dd678189-dc83-419b-b43f-10c536f93569")
+	)
+	(fp_circle
+		(center -7.62 0)
+		(end -7.37 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "acf41cb0-ed09-4a93-8337-e7f7bac9325b")
+	)
+	(fp_line
+		(start -9.75 -2.8)
+		(end 9.75 -2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3f0d867f-54ba-4ed1-b4ed-9a90b4fb366a")
+	)
+	(fp_line
+		(start -9.75 7)
+		(end -9.75 -2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5ed6259f-d419-4a72-91ad-62101a0dbb7c")
+	)
+	(fp_line
+		(start 9.75 -2.8)
+		(end 9.75 7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "497f44d8-aec2-4b74-94e8-0faebc56c168")
+	)
+	(fp_line
+		(start 9.75 7)
+		(end -9.75 7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3c61f0ab-186d-4e6f-b4f6-a39eaf3b5013")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1b2208ae-b342-4863-8c55-82700c8d0c92")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -7.62 0)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "65b371bd-0348-49aa-b06b-76afc3095e36")
+	)
+	(pad "2" thru_hole circle
+		(at -5.08 0)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "83a12f9a-bdde-4088-907a-e1aa1d3117ce")
+	)
+	(pad "5" thru_hole circle
+		(at 2.54 0)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e7668a0e-9000-4fae-80f7-8245692c7443")
+	)
+	(pad "7" thru_hole circle
+		(at 7.62 0)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8ce45db8-c8ba-4bf0-9540-5041787407ae")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[DCDC_POWER_MODULE]YLPTEC H0505S-2WR2/[DCDC_POWER_MODULE]YLPTEC H0505S-2WR2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
