@@ -1,0 +1,259 @@
+(footprint "[PTC_THT]RUILON RLVR240-025"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Polymeric PTC Resettable Fuse 240V 250mA Through Hole P=5.1mm RLVR240-025, LCSC C20871")
+	(tags "Through Hole,P=5.1mm RLVR240-025")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "825a82f3-4451-4709-8b32-12592ca718af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[PTC_THT]RUILON RLVR240-025"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "508d35d0-562f-4b64-882d-c8bb7c0731c3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b6b3878c-71d3-48b3-9791-5f06b8943cd2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5062019-1fb8-4594-aa30-d576162735da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C20871"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "864c8ba0-163d-4a22-92f4-3fdd4f02cc3e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.3 -2.3)
+		(end 5.3 -2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "92e5e1f0-dbd8-4bf6-a3f8-a39153b01b22")
+	)
+	(fp_line
+		(start -5.3 2.3)
+		(end -5.3 -2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87edec9b-b7a2-44fc-8707-875a1c9070c2")
+	)
+	(fp_line
+		(start -1.32 0)
+		(end -0.89 0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f82614a7-02f4-4f00-b76d-b20185b1553f")
+	)
+	(fp_line
+		(start 1.32 0)
+		(end 0.89 0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e83269b-1357-474c-9917-09025ca78d52")
+	)
+	(fp_line
+		(start 5.3 -2.3)
+		(end 5.3 2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a70a9fc-9570-4aa9-afb5-27c4bb69babd")
+	)
+	(fp_line
+		(start 5.3 2.3)
+		(end -5.3 2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d47b617-df3c-4885-9582-42e03f455c36")
+	)
+	(fp_arc
+		(start -0.88 0)
+		(mid -0.44 -0.44)
+		(end 0 0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "957fd7f2-7f1d-4ae6-9de9-c9fa6a348e7c")
+	)
+	(fp_arc
+		(start 0.88 0)
+		(mid 0.44 0.44)
+		(end 0 0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12719694-392b-49ed-88a3-f42d093db605")
+	)
+	(fp_circle
+		(center -5.43 2.43)
+		(end -5.4 2.43)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "4dfc4e7d-4a9f-4de7-a57f-17d6c54fd34c")
+	)
+	(fp_line
+		(start -5.43 -2.43)
+		(end 5.43 -2.43)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8647098c-4b56-4c40-b91f-d050bcff9a1a")
+	)
+	(fp_line
+		(start -5.43 2.43)
+		(end -5.43 -2.43)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "770a3e21-f186-460f-a0b8-7485337cc870")
+	)
+	(fp_line
+		(start 5.43 -2.43)
+		(end 5.43 2.43)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f45d8271-acee-49ea-bb1b-bb1400e33277")
+	)
+	(fp_line
+		(start 5.43 2.43)
+		(end -5.43 2.43)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "782ae7a6-c1e4-4cd1-9dc4-26ae50ce6d39")
+	)
+	(fp_circle
+		(center -2.55 0)
+		(end -2.3 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "619abf28-3806-4e45-81a6-057dd164917b")
+	)
+	(fp_circle
+		(center 2.55 0)
+		(end 2.8 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fcacc0b9-3813-4235-a133-971ec225b8f7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8625b3de-7a8e-4c2c-a995-c7b107fc1618")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.55 0)
+		(size 2 2)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fea9119f-4b61-48da-ac1b-48927c24d181")
+	)
+	(pad "2" thru_hole circle
+		(at 2.55 0)
+		(size 2 2)
+		(drill 1.199998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7bd3e827-7f9f-4142-bf62-848bccfec88e")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[PTC_THT]RUILON RLVR240-025/[PTC_THT]RUILON RLVR240-025.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

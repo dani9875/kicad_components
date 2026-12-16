@@ -42,7 +42,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C46595975.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C46595975.html"
 			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3582,7 +3582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5a3d038c44f6e3872ef57456c5bdf975.pdf?productCode=C72334"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C72334.html"
 			(at 0 -10.922 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3888,7 +3888,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7499336.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C7499336.html"
 			(at 0 -32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12566,7 +12566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e0a08e5f6d2c9d5ce0a4cd8ec838ae9d.pdf?productCode=C209907"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C209907.html"
 			(at -0.508 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12758,7 +12758,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/25500d2a871b69830e75e591bea77547.pdf?productCode=C209904"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C209904.html"
 			(at -0.508 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12950,7 +12950,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/946e31c396749ef42541894d4260feb2.pdf?productCode=C209905"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C209905.html"
 			(at -0.508 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13310,7 +13310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/2f824271ab22a38347e8a63ce0f08b20.pdf?productCode=C20885053"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C20885053.html"
 			(at 0.254 -11.938 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13533,7 +13533,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com.cn/cn/lit/ds/symlink/amc131m03.pdf?ts=1742921316369"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C31656943.html"
 			(at 0.254 -20.828 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15067,7 +15067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/6bca960831536afb68f9b5a4e8ea6ae0.pdf?productCode=C6555263"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C6555263.html"
 			(at 0 -13.208 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15134,7 +15134,7 @@
 			)
 		)
 		(symbol "[BANANA_SOCKET]4MM SHROUDED BLACK_0_1"
-			(pin passive line
+			(pin free line
 				(at -3.81 5.08 0)
 				(length 2.54)
 				(name "1"
@@ -15152,7 +15152,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin free line
 				(at -3.81 2.54 0)
 				(length 2.54)
 				(name "2"
@@ -15170,7 +15170,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin free line
 				(at -3.81 0 0)
 				(length 2.54)
 				(name "3"
@@ -15181,24 +15181,6 @@
 					)
 				)
 				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -3.81 -2.54 0)
-				(length 2.54)
-				(name "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -15228,13 +15210,31 @@
 		(symbol "[BANANA_SOCKET]4MM SHROUDED BLACK_1_1"
 			(rectangle
 				(start -1.27 6.35)
-				(end 1.27 -6.35)
+				(end 1.016 -6.35)
 				(stroke
 					(width 0)
 					(type solid)
 				)
 				(fill
 					(type none)
+				)
+			)
+			(pin free line
+				(at -3.81 -2.54 0)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
 				)
 			)
 		)
@@ -15253,7 +15253,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "BT"
-			(at 0 3.556 0)
+			(at 0 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15283,7 +15283,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5f2599547507c2c2cd861970e69d32be.pdf?productCode=C2988620"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2988620.html"
 			(at 0 -6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15350,9 +15350,20 @@
 			)
 		)
 		(symbol "[BATTERY_HOLDER]MYOUNG BH-18650-B1BA002_0_1"
+			(rectangle
+				(start -1.27 1.524)
+				(end 1.27 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -1.27 2.29) (xy -1.27 -1.78)
+					(xy -0.762 1.27) (xy -0.762 0.762)
 				)
 				(stroke
 					(width 0)
@@ -15364,7 +15375,7 @@
 			)
 			(polyline
 				(pts
-					(xy -0.51 1.27) (xy -0.51 -1.02)
+					(xy -0.762 0.762) (xy -0.762 0.762)
 				)
 				(stroke
 					(width 0)
@@ -15376,7 +15387,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.25 2.29) (xy 0.25 -1.78)
+					(xy -0.508 1.016) (xy -1.016 1.016)
 				)
 				(stroke
 					(width 0)
@@ -15388,7 +15399,31 @@
 			)
 			(polyline
 				(pts
-					(xy 1.02 1.27) (xy 1.02 -1.02)
+					(xy -0.254 1.27) (xy -0.254 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 0.762) (xy 0.508 -0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 1.016) (xy 0.508 1.016)
 				)
 				(stroke
 					(width 0)
@@ -15882,7 +15917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C780769.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C780769.html"
 			(at 0 -9.652 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16108,7 +16143,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C5383001.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5383001.html"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17196,7 +17231,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0111f0fcee8cc02e87a8c2982e50d9f4.pdf?productCode=C5250735"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5250735.html"
 			(at 0.254 -21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17674,7 +17709,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e47c5c410bbab3b843a03db1d33f390b.pdf?productCode=C609744"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C609744.html"
 			(at 0.508 -21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18118,7 +18153,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c75022f2f4d231f59b24c292659cc7fc.pdf?productCode=C496619"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C496619.html"
 			(at 0.254 -12.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22261,7 +22296,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C19702"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C19702.html"
 			(at 0 -12.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24743,7 +24778,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1710"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1710.html"
 			(at 0 -10.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24960,7 +24995,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4eca2bb4b507f1633db47e922d632b95.pdf?productCode=C541512"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C541512.html"
 			(at 0 -10.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26398,7 +26433,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C13832"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C13832.html"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26612,7 +26647,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C170102"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C170102.html"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26829,7 +26864,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C577211"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C577211.html"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27246,7 +27281,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a49864c11e6d7cf675d93cbac6214e2f.pdf?productCode=C4054390"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C4054390.html"
 			(at 2.032 -10.668 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27473,7 +27508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/6bb33807c1fa53027a375b6c3739ee29.pdf?productCode=C249544"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C249544.html"
 			(at 2.032 -10.668 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29029,7 +29064,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/am625.pdf?ts=1740314582358&ref_url=https%253A%252F%252Fwww.ti.com%252Fmicrocontrollers-mcus-processors%252Farm-based-processors%252Fproducts.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5218241.html"
 			(at 0 -11.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39113,7 +39148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a84bd8d530dd46e4b0f6d0ee59d8a89c.pdf?productCode=C13738"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C13738.html"
 			(at 0 -12.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40346,7 +40381,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8fcf4675e08c7bf288c3ae2b31dc37cd.pdf?productCode=C5369575"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5369575.html"
 			(at 0 -9.652 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40558,7 +40593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/DDR-SDRAM_Samsung-K4AAG165WA-BCTD_C2920139.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2920140.html"
 			(at -1.27 -68.326 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42387,7 +42422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2886042.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2886042.html"
 			(at 0 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42625,7 +42660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c2800d8c17ac8252944d03261aecf10.pdf?productCode=C2460"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2460.html"
 			(at 0 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42830,7 +42865,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8b7720fc960f8626e375ebd15030b1eb.pdf?productCode=C2500"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2500.html"
 			(at 1.27 -8.382 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43114,7 +43149,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8abd7fc00ebe41ffb03ad1383c10753b.pdf?productCode=C81598"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C81598.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43314,7 +43349,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C615412.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C615412.html"
 			(at 0 -12.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45701,7 +45736,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d8f954fc5a1ede254061f3c8020c21d7.pdf?productCode=C2937019"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2937019.html"
 			(at 0.508 -11.938 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49188,7 +49223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/523f7523f505d3c27c6cf8d04905d3ef.pdf?productCode=C2911843"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2911843.html"
 			(at -1.27 -35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51057,7 +51092,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1521989.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1521989.html"
 			(at 0 -100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54105,6 +54140,326 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "[FUSE_CERAMIC_TUBE]Littelfuse 0215002.MXP"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 0 2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0215002.MXP"
+			(at 0.254 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.254 -7.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C142716.pdf"
+			(at 0.508 -6.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic tube fuse 2A 250V 1.5kA, time-lag, D5.2xL20mm, for fuse holder (BOM only, not placed on PCB)"
+			(at 0.762 -11.176 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C142716"
+			(at 0.508 -8.636 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 0.508 -13.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Nvalue" "2A"
+			(at 0 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "5x20mm"
+			(at 0.508 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "[FUSE_CERAMIC_TUBE]Littelfuse 0215002.MXP_0_1"
+			(polyline
+				(pts
+					(xy -3.81 0) (xy 3.81 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "[FUSE_CERAMIC_TUBE]Littelfuse 0215002.MXP_1_1"
+			(rectangle
+				(start -3.81 1.27)
+				(end -2.54 -1.27)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.54 1.02)
+				(end 2.54 -1.02)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 1.27)
+				(end 3.81 -1.27)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "[FUSE_CERAMIC_TUBE]Reomax 5.250.1800A"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 0 2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.250.1800A"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.254 -7.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5381758.pdf"
+			(at 0.254 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic tube fuse 8A 250V 1.5kA, D5xL20mm, for fuse holder (BOM only, not placed on PCB)"
+			(at 0.508 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5381758"
+			(at 0.254 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Reomax"
+			(at 0.254 -14.732 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Nvalue" "8A"
+			(at 0 -2.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "5x20mm"
+			(at 0.254 -16.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "[FUSE_CERAMIC_TUBE]Reomax 5.250.1800A_0_1"
+			(polyline
+				(pts
+					(xy -3.81 0) (xy 3.81 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "[FUSE_CERAMIC_TUBE]Reomax 5.250.1800A_1_1"
+			(rectangle
+				(start -3.81 1.27)
+				(end -2.54 -1.27)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.54 1.02)
+				(end 2.54 -1.02)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 1.27)
+				(end 3.81 -1.27)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "[FUSE_HOLDER]Littelfuse 65800001009"
 		(pin_numbers
 			(hide yes)
@@ -54148,7 +54503,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1652e3155d980f7edaafa9ccdd12e162.pdf?productCode=C122783"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C122783.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55027,7 +55382,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4403874d27b94d47900c7dc357ce0299.pdf?productCode=C151122"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C151122.html"
 			(at 0 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59567,7 +59922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/2b87cbebbd5e4ec9a4da8d6cdd765b9b.pdf?productCode=C111822"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C111822.html"
 			(at 0.508 -14.986 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59867,7 +60222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C910544.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C910544.html"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60293,7 +60648,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/39b83f23e3c09cbb1160ebe5b0150c11.pdf?productCode=C2869734"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2869734.html"
 			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64278,7 +64633,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C6186.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67695,7 +68050,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2913206.html"
 			(at 0 -58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72407,7 +72762,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/207b86b979972c7563ac5ed5873f4384.pdf?productCode=C352969"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C352969.html"
 			(at 0 -12.192 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72800,7 +73155,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/710da6e70a66f3b04d799b5e51310454.pdf?productCode=C1527438"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1527438.html"
 			(at 0 -9.652 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72984,7 +73339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/130876b936da464599428c58fd8de8f6.pdf?productCode=C20917"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C20917.html"
 			(at 0 -12.192 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73771,7 +74126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a141b8bd86b14475955ac8c4d3eea0a8.pdf?productCode=C8545"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C8545.html"
 			(at 0 -12.192 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74140,7 +74495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/64780b69b3a3214b7f84fd3c2d8b5c02.pdf?productCode=C78962"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C78962.html"
 			(at 0 -12.192 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75259,7 +75614,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.everlighteurope.com/custom/files/datasheets/DPC-0000046.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2912100.html"
 			(at 0 -11.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75583,7 +75938,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/435b341c5ecc4a95b1d2f6786baf4cd1.pdf?productCode=C8920"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C8920.html"
 			(at 0 -13.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76938,7 +77293,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3c9b0ee5c86c2cb32831b6055fabae83.pdf?productCode=C488349"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C488349.html"
 			(at 0.254 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77927,7 +78282,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/fee353dd1e9e0bc90b295f14f381aa4c.pdf?productCode=C15127"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C15127.html"
 			(at 0 -11.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78700,7 +79055,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5b79b2eac38f90f6a7560f6ab4328b91.pdf?productCode=C1331876"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1331876.html"
 			(at 0 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78951,7 +79306,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C780206.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C780206.html"
 			(at 0.508 -7.874 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79202,7 +79557,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C780183.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C780183.html"
 			(at 0.508 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79453,7 +79808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C840530.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C840530.html"
 			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79704,7 +80059,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C280577.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C280577.html"
 			(at 0 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79955,7 +80310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/afcd84675afba221c86e69c8bf6cfd23.pdf?productCode=C357160"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C357160.html"
 			(at 0 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80206,7 +80561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C167753.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C167753.html"
 			(at 0 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80459,7 +80814,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/932dfd1a69c9e7aaf1b8edd694b64cd7.pdf?productCode=C457473"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C457473.html"
 			(at 0 -10.668 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80934,7 +81289,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5be1a74c54a8f617b27df3afdb28a21d.pdf?productCode=C53100658"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C53100658.html"
 			(at 0.508 -15.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81721,7 +82076,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9b478d86a7f944b6bdc94d64667ac51a.pdf?productCode=C115990"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C115990.html"
 			(at 0 -9.906 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82084,7 +82439,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/da3b83cba02ecf13dff7e1da91409df7.pdf?productCode=C329299"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C329299.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82480,7 +82835,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/76598c474c9acd8357505ce76bf406d9.pdf?productCode=C5274168"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5274168.html"
 			(at 0 -14.986 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82780,7 +83135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/69a7b101c4cff4109841b8c56d463f14.pdf?productCode=C125736"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C125736.html"
 			(at 0 -15.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83345,7 +83700,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/95664877074e59702390e7479561744e.pdf?productCode=C20806"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C20806.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83557,6 +83912,300 @@
 			)
 		)
 		(symbol "[PTC]RUILON SMD1210P150TF_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "[PTC_THT]RUILON RLVR240-025"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RLVR240-025"
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pepy_sym_lib:[PTC_THT]RUILON RLVR240-025"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c6eef0d83c3074872ee1325c5d58ad37.pdf?productCode=C20871"
+			(at 0 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polymeric PTC Resettable Fuse 240V 250mA Through Hole P=5.1mm"
+			(at 0 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "RUILON"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C20871"
+			(at 0 -16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "Through Hole,P=5.1mm"
+			(at 0 -19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "PTC THT Resettable Fuses PTC Resettable Fuses"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "[PTC_THT]RUILON RLVR240-025_0_1"
+			(arc
+				(start -2.794 -2.159)
+				(mid -2.5608 -2.434)
+				(end -2.54 -2.794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.048 -2.794)
+				(mid -2.9736 -2.6144)
+				(end -2.794 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.794 -3.048)
+				(mid -2.9736 -2.9736)
+				(end -3.048 -2.794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.54 -2.794)
+				(mid -2.6144 -2.9736)
+				(end -2.794 -3.048)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -2.54 -1.016)
+				(end 2.54 1.016)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.778) (xy -1.524 -1.778) (xy 1.524 1.778) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.413 -3.175)
+				(mid -2.3165 -3.0506)
+				(end -2.159 -3.048)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.159 -2.54) (xy -2.794 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.159 -2.54)
+				(mid -1.9794 -2.6144)
+				(end -1.905 -2.794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.905 -2.794)
+				(mid -1.9794 -2.9736)
+				(end -2.159 -3.048)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.683 -1.778) (xy 1.397 -1.778) (xy 2.159 -2.032) (xy 2.159 -1.524) (xy 1.397 -1.778) (xy 1.651 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.683 -2.54) (xy 1.397 -2.54) (xy 2.159 -2.794) (xy 2.159 -2.286) (xy 1.397 -2.54) (xy 1.651 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "[PTC_THT]RUILON RLVR240-025_1_1"
 			(pin passive line
 				(at -3.81 0 0)
 				(length 1.27)
@@ -84754,6 +85403,210 @@
 					)
 				)
 				(number "0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FSR"
+			(at 0 1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "FKN2WSFR-73-20R"
+			(at 0 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pepy_sym_lib:[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R"
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/785506cb952114c91f307324fbca2194.pdf?productCode=C1768374"
+			(at 0 -6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "20Ω 2W Wirewound Resistor ±350ppm/℃ ±1% Through Hole,D4.6xL11.5mm Through Hole Resistors RoHS"
+			(at 0 -9.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 -11.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1768374"
+			(at 0 -14.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "Through Hole,D4.6xL11.5mm"
+			(at 0 -17.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Nvalue" "20R"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.7 0.7)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 0 -19.558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "2W"
+			(at 0 -22.098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±350ppm/°C"
+			(at 0 -24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "RES FUSIBLE THT Pre-ordered RLCs Through Hole Resistors"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R_1_1"
+			(rectangle
+				(start -1.778 0.762)
+				(end 1.778 -0.762)
+				(stroke
+					(width 0.15)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -2.54 0 0)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 0 180)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -86212,7 +87065,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25105"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89640,7 +90493,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2907225.pdf?spm=wm.sxq.inf.ggs___wm.gwc.xh.0.cbm&lcsc_vid=QQBdAl1WFlgMVgUHRllZUAJeR1kMUABRQVFWAVIAFVIxVlNRTlNfXlJRQVBWXztW"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2907225.html"
 			(at 0 -8.382 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90645,7 +91498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17437"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17437.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90857,7 +91710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17470"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17470.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91069,7 +91922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17557"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17557.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91281,7 +92134,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17520"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17520.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91493,7 +92346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17560"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17560.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91705,7 +92558,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17630"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17630.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92118,7 +92971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17634"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17634.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92330,7 +93183,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17646"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17646.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92542,7 +93395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17673"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17673.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95367,7 +96220,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/582f8282027972d7482292302802334c.pdf?productCode=C843873"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C843873.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95568,7 +96421,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1a751e5cacd14ca30f43df4722fba38e.pdf?productCode=C318155"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C318155.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95780,7 +96633,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137489"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C137489.html"
 			(at 0.254 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95951,6 +96804,218 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "[RES_SMD_0805_2012Metric]YAGEO RL0805JR-070R5L"
+		(pin_numbers
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 0 1.524 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "RL0805JR-070R5L"
+			(at 0 -3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pepy_sym_lib:[RES_SMD_0805_2012Metric]"
+			(at 0.254 -5.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/6e345befffae464b774cc85b686a004e.pdf?productCode=C705556"
+			(at 0.254 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "500mΩ ±5% 125mW 0805 Thick Film Resistor"
+			(at 0 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C705556"
+			(at 0 -9.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Nvalue" "500m"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.7 0.7)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0.254 -13.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 0.254 -15.494 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±5%"
+			(at 0 -17.272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "125mW"
+			(at 0 -19.812 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage rating" "-"
+			(at 0 -22.352 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±300ppm/°C"
+			(at 0 -24.892 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "RES SMD 0805 2012Metric Resistors Chip Resistor - Surface Mount"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "[RES_SMD_0805_2012Metric]YAGEO RL0805JR-070R5L_1_1"
+			(rectangle
+				(start -1.778 0.762)
+				(end 1.778 -0.762)
+				(stroke
+					(width 0.15)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -2.54 0 0)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 0 180)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "[RES_SMD_1206_3216Metric]Milliohm HoJLR1206-1W-36mR-1%"
 		(pin_numbers
 			(hide yes)
@@ -95992,7 +97057,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1c1d8242aa3d87ce02bd6f21b4aeb19b.pdf?productCode=C2904222"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2904222.html"
 			(at 0 -7.366 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96182,7 +97247,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17904"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17904.html"
 			(at 0 -7.366 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96595,7 +97660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C191172"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C191172.html"
 			(at 0 -7.366 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96810,7 +97875,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C5154003"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5154003.html"
 			(at 0 -7.112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97025,7 +98090,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/bf6eace094b76bcd756cc1a79c576936.pdf?productCode=C2903482"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2903482.html"
 			(at 0 -7.112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97218,7 +98283,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C421592"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C421592.html"
 			(at 0 -7.112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97433,7 +98498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C620890"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C620890.html"
 			(at 0 -7.112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97648,7 +98713,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/85a75c5eb64da76b72a6fb08f0f5736d.pdf?productCode=C216401"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C216401.html"
 			(at 0 -6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97832,12 +98897,12 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "R"
-			(at 0 2.54 0)
+			(at 0 1.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -97863,7 +98928,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c6e3bc9b431bc43bc53f63c986ee5a42.pdf?productCode=C349019"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C349019.html"
 			(at 0 -6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102197,7 +103262,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9977bb85cd7e349115b7bcb7054cfa0d.pdf?productCode=C2480"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2480.html"
 			(at 0 -7.874 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103278,7 +104343,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/facc684708fd3febef29363c3f43748d.pdf?productCode=C221666"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C221666.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105401,7 +106466,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e536d4d59d634ef3df7ca619fee0dfd9.pdf?productCode=C123074"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C123074.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105676,7 +106741,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c3ee80d10ab28d9df0df933f7e90bd84.pdf?productCode=C223923"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C223923.html"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105915,7 +106980,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C83333.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C83333.html"
 			(at 0 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106489,7 +107554,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4ab84a227fae39f9eac85241b8264ead.pdf?productCode=C151267"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C151267.html"
 			(at 0 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106976,7 +108041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1521564.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1521564.html"
 			(at 0 -64.77 0)
 			(show_name no)
 			(do_not_autoplace no)

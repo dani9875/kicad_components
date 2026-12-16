@@ -1,0 +1,217 @@
+(footprint "[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "20Ω 2W Wirewound Resistor ±350ppm/℃ ±1% Through Hole,D4.6xL11.5mm Through Hole Resistors RoHS FKN2WSFR-73-20R, LCSC C1768374")
+	(tags "Through Hole,D4.6xL11.5mm FKN2WSFR-73-20R")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "54c5fe80-5cef-498a-be12-2a1fd817c8b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "6cbb3eda-2bdc-4c3d-925d-353f0f067fd3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94eae623-6b72-4755-b4a5-289a13a4e647")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "23b88a66-6577-4c28-882d-86de4743eb9c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C1768374"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "61548055-027a-4b1f-aea9-6b19e1dae6f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.72 -2.29)
+		(end -5.72 2.29)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d415e96-9a68-42ae-989e-e8bae806d93a")
+	)
+	(fp_line
+		(start -5.72 2.29)
+		(end 5.72 2.29)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7cf7693-bdaf-488a-91a8-c7e009463544")
+	)
+	(fp_line
+		(start 5.72 -2.29)
+		(end -5.72 -2.29)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa1e742d-830b-4054-961e-8f086fef1131")
+	)
+	(fp_line
+		(start 5.72 2.29)
+		(end 5.72 -2.29)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c74bd70-1536-4efa-8006-8d52be1bc746")
+	)
+	(fp_circle
+		(center -8.15 2.3)
+		(end -8.12 2.3)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "faac6dd7-0a3f-4efe-881f-4cda9ee56d5b")
+	)
+	(fp_line
+		(start -5.75 -2.3)
+		(end 5.75 -2.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c5a8d1ff-62b5-4362-b8db-07250b3a1052")
+	)
+	(fp_line
+		(start -5.75 2.3)
+		(end -5.75 -2.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2d43b0f5-61c1-4f89-bee6-051b18eb0db8")
+	)
+	(fp_line
+		(start 5.75 -2.3)
+		(end 5.75 2.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "491f2622-f13d-4aee-ae66-d6eecece7f96")
+	)
+	(fp_line
+		(start 5.75 2.3)
+		(end -5.75 2.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6aa3305f-40f7-4a00-a905-7adac01f7147")
+	)
+	(fp_circle
+		(center -7.75 0)
+		(end -7.55 0)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1d1001f5-d9c0-4f7b-89a1-00e52d2a42e0")
+	)
+	(fp_circle
+		(center 7.75 0)
+		(end 7.95 0)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "263b5df5-7c52-4e51-be02-71d5538e15a9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d53d46d8-d5c9-445f-89d1-6fb559542092")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -7.75 0)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "209243f1-5aca-4a6b-a2b2-31d9fa15574d")
+	)
+	(pad "2" thru_hole circle
+		(at 7.75 0)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4573d9fe-4540-4607-aba6-d0f4b4b8b505")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R/[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
