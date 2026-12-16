@@ -1,0 +1,237 @@
+(footprint "[RES_THT]CCO(Chian Chia Elec) CR-L5W1.5KΩ 5% P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "1.5kΩ 5W 750V Cement Resistor ±350ppm/℃ ±5% Through Hole,D9.5xL22mm Through Hole Resistors RoHS CR-L5W1.5KΩ 5% P, LCSC C216401")
+	(tags "Through Hole,D9.5xL22mm CR-L5W1.5KΩ 5% P")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "e7bc4672-966e-4692-9b3c-cb043b3b9008")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[RES_THT]CCO(Chian Chia Elec) CR-L5W1.5KΩ 5% P"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "8c1f086c-133a-4b11-b61c-09e1f20e9e90")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ce636da-8532-482a-a1ec-177f6ebb8b86")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "14368751-7c6a-4895-9422-be6e14dbbf0c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C216401"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff7cc808-51a3-4f82-bd6c-949bddc70f37")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -11 -4.77)
+		(end 11 -4.77)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f6b0bf17-9920-4089-9c69-f339bde97b9a")
+	)
+	(fp_line
+		(start -11 4.77)
+		(end -11 -4.77)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "25589522-50f8-48ea-91c2-416a4619d62f")
+	)
+	(fp_line
+		(start -10.16 -4.7)
+		(end -10.16 4.7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "88a99f07-d87d-4e57-86e1-8d097c51d47d")
+	)
+	(fp_line
+		(start 10.16 -4.7)
+		(end 10.16 4.7)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "02e434d2-8763-4f4f-b810-6a5c09b5573d")
+	)
+	(fp_line
+		(start 11 -4.77)
+		(end 11 4.77)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef8aaa5a-66f1-4526-b96f-82e8667fcf1a")
+	)
+	(fp_line
+		(start 11 4.77)
+		(end -11 4.77)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9afead79-d9f6-462c-bc0a-1527484dbe22")
+	)
+	(fp_circle
+		(center -14.5 4.75)
+		(end -14.47 4.75)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "456066b1-20ba-4b6e-a85d-e00e0f84096e")
+	)
+	(fp_line
+		(start -11 -4.75)
+		(end 11 -4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "01a6447b-9e28-467a-8f9a-c7d489dbbd1f")
+	)
+	(fp_line
+		(start -11 4.75)
+		(end -11 -4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8d236d10-7944-4314-97c4-3afcb9bd6a28")
+	)
+	(fp_line
+		(start 11 -4.75)
+		(end 11 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "39b67eef-268b-44b6-ac52-417361b83cf1")
+	)
+	(fp_line
+		(start 11 4.75)
+		(end -11 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e0e1a46e-21f4-41d9-a853-d59d32172c4f")
+	)
+	(fp_circle
+		(center -14 0)
+		(end -13.75 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b1a8706e-7c19-4090-8819-b2d86e4520d4")
+	)
+	(fp_circle
+		(center 14 0)
+		(end 14.25 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "890ff4b5-0aa9-49f9-8622-67f0d6384564")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "158b4883-42e1-4c87-8e80-71022631d399")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -14 0)
+		(size 2.5 2.5)
+		(drill 1.500022)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0bf97e8f-1561-4a0b-a750-d5bec5d6eba6")
+	)
+	(pad "2" thru_hole circle
+		(at 14 0)
+		(size 2.5 2.5)
+		(drill 1.500022)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a86c6019-b88a-43ff-bb22-f1c10dc5c997")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[RES_THT]CCO(Chian Chia Elec) CR-L5W1.5KΩ 5% P/[RES_THT]CCO(Chian Chia Elec) CR-L5W1.5KΩ 5% P.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
