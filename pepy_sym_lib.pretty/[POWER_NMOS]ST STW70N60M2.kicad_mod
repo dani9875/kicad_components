@@ -6,9 +6,9 @@
 	(descr "N-Channel 650V 68A 450W Through Hole TO-247 STW70N60M2, LCSC C457473")
 	(tags "TO-247 STW70N60M2")
 	(property "Reference" "REF**"
-		(at 0 -4 0)
+		(at 0 -3.6576 0)
 		(layer "F.SilkS")
-		(uuid "67848f49-eb61-4e38-87c8-ab31eb75d487")
+		(uuid "a9511809-7e93-4014-bbcf-cafe69d3f3fc")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[POWER_NMOS]ST STW70N60M2"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "8a8998dc-cb94-41c9-b73e-4e9aae68ae30")
+		(hide yes)
+		(uuid "358f8661-888f-4f97-be04-efa703c7de31")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "42f1f024-a45b-447c-ad24-362438987288")
+		(uuid "5111d8e1-57ff-4a46-924b-5b02b5c03abd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c9821ace-d34b-4f3f-97dd-70f377648fb8")
+		(uuid "8dfc1987-ef11-44c0-ab9d-77e6104ac6d6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fb581dd2-9342-4b55-ae8c-b121e9abc046")
+		(uuid "e476e795-04cb-4beb-889a-416b70d8465a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4d350cee-5664-4f08-97e6-20b7e2a3a60a")
+		(uuid "81ef44d9-91bc-4ab2-bf68-0f041dd784e8")
 	)
 	(fp_line
 		(start 8.15 -2.7)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e7030c9c-5d3d-40b3-b4de-884146f02242")
+		(uuid "0cef3e89-0673-41bc-bade-ca9b3d65ec1b")
 	)
 	(fp_line
 		(start 8.15 -2.2)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8fea094f-a526-4d68-a55a-f06264f0cf89")
+		(uuid "fd438025-3004-4af2-b966-80cf64797c3b")
 	)
 	(fp_line
 		(start 8.15 2.6)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4bdeb401-7e1a-4a94-9301-4bc0ec119a0b")
+		(uuid "403b5c2d-ed8d-45a1-9232-c271736b1bef")
 	)
 	(fp_line
 		(start 8.15 2.6)
@@ -110,85 +111,34 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "08050851-1ab8-4049-ae67-3bb217ea8358")
+		(uuid "e3433d66-4361-4a3b-9979-a7b6ccfd705d")
 	)
 	(fp_arc
-		(start -8.57 -0.23)
-		(mid -8.568775 0.009994)
-		(end -8.57245 -0.229975)
+		(start -5.716225 2.985806)
+		(mid -5.715 3.2258)
+		(end -5.718675 2.985831)
 		(stroke
 			(width 0.25)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4bf4dc2c-d64d-45fd-be22-8361e1507be2")
+		(uuid "e0b52e2a-e71a-400e-926b-c92fb76b1f9b")
 	)
-	(fp_circle
-		(center -7.95 2.39)
-		(end -7.92 2.39)
+	(fp_rect
+		(start -8.4836 -3.175)
+		(end 8.4836 3.1242)
 		(stroke
-			(width 0.06)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "F.SilkS")
-		(uuid "bf8edcd9-fcab-4ccf-afc1-5b3c9ae67732")
-	)
-	(fp_circle
-		(center -6.81 0.73)
-		(end -6.66 0.73)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "b37d8417-95ae-48f6-bbe7-375d73a942dd")
-	)
-	(fp_line
-		(start -7.95 -2.71)
-		(end 7.95 -2.71)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "9b5c50d4-5fe0-4171-b134-01844204f801")
-	)
-	(fp_line
-		(start -7.95 2.39)
-		(end -7.95 -2.71)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "7f5237d5-2d0f-4ba5-9e56-d210c659018c")
-	)
-	(fp_line
-		(start 7.95 -2.71)
-		(end 7.95 2.39)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "d58a2acc-a0b6-478d-967c-4594dd931849")
-	)
-	(fp_line
-		(start 7.95 2.39)
-		(end -7.95 2.39)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "c3f4e8fa-835a-4e66-be80-0fb62f5ce63d")
+		(layer "F.Fab")
+		(uuid "ed7dc1d4-f98b-4224-868f-62d484aa63fc")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "17e20cd2-6784-4396-9252-09730367e3cf")
+		(uuid "b5b2b141-3e85-4d24-8c4f-659664645835")
 		(effects
 			(font
 				(size 1 1)
@@ -202,7 +152,7 @@
 		(drill oval 1.199998 1.999996)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "957b7dc4-17e5-4fe5-8780-0113ee5948ed")
+		(uuid "84a22d5c-5be3-4dd9-a077-363c5bc2f14f")
 	)
 	(pad "2" thru_hole oval
 		(at 0 0 90)
@@ -210,7 +160,7 @@
 		(drill oval 1.199998 1.999996)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c8ec2842-78ca-41b7-85de-6253ca446d6e")
+		(uuid "f4e6bab0-5a82-46de-a276-e5d7c838f25b")
 	)
 	(pad "3" thru_hole oval
 		(at 5.56 0 90)
@@ -218,7 +168,7 @@
 		(drill oval 1.199998 1.999996)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "f4cafe5a-60bb-4dcb-a7cc-8498106f4792")
+		(uuid "2e5b31c4-a5c2-4f64-ad0f-ecf74ea9d30a")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[POWER_NMOS]ST STW70N60M2/[POWER_NMOS]ST STW70N60M2.step"

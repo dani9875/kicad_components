@@ -79,17 +79,6 @@
 		(layer "F.SilkS")
 		(uuid "dc949e93-8256-41ae-b501-ce186d075f43")
 	)
-	(fp_circle
-		(center -0.0062 0)
-		(end 1.4938 0)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill none)
-		(layer "F.CrtYd")
-		(uuid "6cbf26ac-8d45-47af-8c9b-c1ed9acee408")
-	)
 	(pad "1" smd circle
 		(at -0.0062 0)
 		(size 2 2)

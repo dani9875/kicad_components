@@ -6,12 +6,12 @@
 	(descr "Diode Array 1 Pair Series Connection 100V 215mA Surface Mount SOT-23 BAV99,215, LCSC C2500")
 	(tags "SOT-23 BAV99,215")
 	(property "Reference" "REF**"
-		(at 0 -4.95 0)
+		(at 0 -2.4384 0)
 		(layer "F.SilkS")
-		(uuid "01c52569-48cd-4f18-8d57-aaafb0a04a08")
+		(uuid "a41da023-9f80-4b34-b05b-3a67b52ed65f")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -19,7 +19,8 @@
 	(property "Value" "[DIODE]Nexperia BAV99,215"
 		(at 0 4.95 0)
 		(layer "F.Fab")
-		(uuid "cebce9ed-6c92-44bb-ae49-7c759796b760")
+		(hide yes)
+		(uuid "fabdd654-d422-453a-979b-e9779f176328")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "70ad5be8-0b4d-4a19-8f23-398e22b4eb78")
+		(uuid "2e29e581-07e5-49f3-8723-b6958e11cf2c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "da0367dc-21ee-4df7-84f8-469d279c86e3")
+		(uuid "651608fa-556f-474c-bf01-0188955a8577")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "01549032-f589-41fc-8c98-5f15226d8a5a")
+		(uuid "63160fe3-a969-4828-b466-50b0b79b5c94")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "069e1586-55ad-41d2-a47f-292e9dc84ceb")
+		(uuid "af7ac4f7-52c0-4616-b27b-5352ec156578")
 	)
 	(fp_line
 		(start -0.88 1.54)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "78295b8f-e8cd-4fb8-9d79-2f99d26344c0")
+		(uuid "166025a8-447e-4bb3-96ec-76ac7e12b682")
 	)
 	(fp_line
 		(start 0.88 -1.54)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ea57c924-6deb-4f55-bcfe-dd884b6cfb11")
+		(uuid "d0197b72-1a31-445a-80a6-07311fc5c918")
 	)
 	(fp_line
 		(start 0.88 -0.46)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c3bdc77c-fda6-4985-99b8-c607f516901f")
+		(uuid "7d1732d3-7458-44a5-a66d-b74bb8e2469d")
 	)
 	(fp_line
 		(start 0.88 1.54)
@@ -110,78 +111,38 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "27ecaa92-3c44-4fca-aa1e-86bb8418b906")
+		(uuid "efd5afdc-8f83-46d7-8b86-3f2c43f12f04")
 	)
 	(fp_circle
 		(center 1.4 1.46)
-		(end 1.43 1.46)
+		(end 1.5 1.46)
 		(stroke
 			(width 0.06)
 			(type solid)
 		)
-		(fill no)
+		(fill yes)
 		(layer "F.SilkS")
-		(uuid "1591230a-c5d3-424f-8e8c-121f5506afd3")
+		(uuid "8c4d382f-d653-410d-9019-1955e1030892")
 	)
-	(fp_circle
-		(center 1.65 0.95)
-		(end 1.75 0.95)
+	(fp_rect
+		(start -2.159 -1.8796)
+		(end 2.2352 1.905)
 		(stroke
-			(width 0.2)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "Cmts.User")
-		(uuid "f150b61e-35d7-443c-8388-947d71eff662")
-	)
-	(fp_line
-		(start -0.8 -1.46)
-		(end 0.8 -1.46)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "2083b762-c73e-4141-a5fc-4ec32ddea888")
-	)
-	(fp_line
-		(start -0.8 1.46)
-		(end -0.8 -1.46)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "5ac5c586-bb72-48cf-a620-992eff76a9c9")
-	)
-	(fp_line
-		(start 0.8 -1.46)
-		(end 0.8 1.46)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "8f2aac17-0469-4880-86a4-3018420e665d")
-	)
-	(fp_line
-		(start 0.8 1.46)
-		(end -0.8 1.46)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "a4f74520-c153-4719-834d-3f7ef9f3b870")
+		(layer "F.Fab")
+		(uuid "22a553db-b095-4ae3-85c3-24acb6b48bf4")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "071cecc4-163f-47c6-93f4-169f4135c2cf")
+		(uuid "69d38f8e-edf4-46a0-b1ba-5a0c65a27762")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.125)
 			)
 		)
 	)
@@ -189,19 +150,19 @@
 		(at 1.24 0.95)
 		(size 1.07 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "dec4d94a-0851-4840-9c3c-920cd894a868")
+		(uuid "a1a6043d-ff61-473f-9c33-6ba26802b154")
 	)
 	(pad "2" smd rect
 		(at 1.24 -0.95)
 		(size 1.07 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "b561cc30-e7b1-4a48-a8c4-95feaa59ddf7")
+		(uuid "0c82b560-4757-418b-b240-b6db80f2eb3c")
 	)
 	(pad "3" smd rect
 		(at -1.24 0)
 		(size 1.07 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "6a82c7da-0c07-477e-a1ca-34d06b31ec58")
+		(uuid "bc44ab86-d7cb-4be9-8308-0e1f1de5dd68")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[DIODE]Nexperia BAV99,215/[DIODE]Nexperia BAV99,215.step"
@@ -212,7 +173,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -0 -0 -90)
 		)
 	)
 )

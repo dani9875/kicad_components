@@ -6,9 +6,9 @@
 	(descr "Battery Charging IC Lithium Battery ESOP-8 IP5306-I2C, LCSC C488349")
 	(tags "ESOP-8 IP5306-I2C")
 	(property "Reference" "REF**"
-		(at 0 -6.908 0)
+		(at 0 -4.4704 0)
 		(layer "F.SilkS")
-		(uuid "5b5c67ef-903e-4275-9866-52f37654fab0")
+		(uuid "2926a790-2453-44ce-80e8-0fdd280a986c")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[PMIC]INJOINIC IP5306-I2C"
 		(at 0 6.908 0)
 		(layer "F.Fab")
-		(uuid "0329e108-0088-4668-88d9-39dc2dab6860")
+		(hide yes)
+		(uuid "42de4f35-d257-41e0-8361-8b4a6eb73666")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "007fad90-b235-4ba2-8fa6-2be052d30f22")
+		(uuid "04febb33-1b85-46ea-ae11-66a6704bd5bf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2e282ff3-425c-4dc0-b604-5c1021699791")
+		(uuid "f1e02c65-d0af-41bc-8bdb-c2e855ee5b87")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c69de53f-aaa2-44da-9f52-c73eca3289df")
+		(uuid "2822d0b8-65d4-408d-9a67-1278b920ad84")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "bb703f56-5138-4b0d-95c8-255aec8e0669")
+		(uuid "ad505472-b03f-49b3-b456-be4223ec0c20")
 	)
 	(fp_line
 		(start -2.55 -0.8)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "09a3b9c2-0aa8-4d7f-85ae-011570ab1fb8")
+		(uuid "d2a106ae-472b-41d1-8c61-47a45a98b291")
 	)
 	(fp_line
 		(start -2.55 0.8)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "65525499-b534-4bde-a122-d976fd096e02")
+		(uuid "61e9426f-11e0-455b-bc89-307ccf5a4272")
 	)
 	(fp_line
 		(start 2.55 -2.05)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f4969d0d-8de5-4721-b92c-d0a72d233d25")
+		(uuid "98b2ed9f-72c0-473c-b075-9ce2c74d8e49")
 	)
 	(fp_line
 		(start 2.55 2.05)
@@ -110,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c7dd2fe8-2b1f-4f0b-8886-e665a5358b37")
+		(uuid "49b08134-8dfc-4a26-a81d-abbedd6a28c8")
 	)
 	(fp_arc
 		(start -2.507773 -0.803646)
@@ -121,7 +122,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4a2401bc-9f4c-4251-8752-6dbf8bee26f9")
+		(uuid "c880d9f9-bc3c-4627-a896-256ac6d43f23")
 	)
 	(fp_circle
 		(center -3.03 2.5)
@@ -130,79 +131,28 @@
 			(width 0.25)
 			(type solid)
 		)
-		(fill no)
+		(fill yes)
 		(layer "F.SilkS")
-		(uuid "38081c9a-1c5d-49c7-851b-41c995fc2256")
+		(uuid "2de65c0e-4780-44f7-9e20-5eee54fab333")
 	)
-	(fp_circle
-		(center -2.45 2.95)
-		(end -2.42 2.95)
+	(fp_rect
+		(start -3.6322 -3.7338)
+		(end 3.5814 3.81)
 		(stroke
-			(width 0.06)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "F.SilkS")
-		(uuid "735ee208-c598-48dc-9676-fd4be915fee3")
-	)
-	(fp_circle
-		(center -1.96 3.28)
-		(end -1.81 3.28)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "8e87162b-327a-41b4-b4d6-5489f8a41083")
-	)
-	(fp_line
-		(start -2.45 -1.95)
-		(end 2.45 -1.95)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "9c2d5a37-8e08-481b-b642-80827640cad9")
-	)
-	(fp_line
-		(start -2.45 1.95)
-		(end -2.45 -1.95)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "698f56b5-4e6c-4112-b7a9-07ff7470acfd")
-	)
-	(fp_line
-		(start 2.45 -1.95)
-		(end 2.45 1.95)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "59d6304f-066c-41f3-b941-622b6dc8d692")
-	)
-	(fp_line
-		(start 2.45 1.95)
-		(end -2.45 1.95)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "4b85119f-a071-46e6-accc-5dfdd496bb52")
+		(layer "F.Fab")
+		(uuid "fcf4840c-ea6b-4bc1-b3a1-a31e2bc5224c")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ce6f787d-8ee0-4d92-aae5-51baab0b6d09")
+		(uuid "30b87794-4c60-43f3-8e66-bc24bc8b1576")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -211,66 +161,66 @@
 		(at -1.91 2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "ca96d4ae-18ec-42ca-91e0-99287ae24d82")
+		(uuid "3c841a06-7303-4a87-af87-f273089514de")
 	)
 	(pad "2" smd rect
 		(at -0.63 2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "b60541dc-2c7c-4ef5-8905-73a5067d6ea9")
+		(uuid "7a77fed6-b95d-4464-9944-628245ed654d")
 	)
 	(pad "3" smd rect
 		(at 0.64 2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "3e0d4701-6bcf-45a5-aed7-5fe7d0e4bf92")
+		(uuid "b3485129-5168-4379-84a2-8a7e1785440e")
 	)
 	(pad "4" smd rect
 		(at 1.91 2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "0f51da5b-2fdb-43e4-b527-e08fd562fbb0")
+		(uuid "bcf17a54-98a5-407e-98d7-f19779abfb62")
 	)
 	(pad "5" smd rect
 		(at 1.91 -2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "0fa3c48b-79d7-4d04-bb06-3f9fe9838bd8")
+		(uuid "7c66b9b9-613f-4e1c-bf49-131b8ef27cb9")
 	)
 	(pad "6" smd rect
 		(at 0.64 -2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "831500ff-1128-4722-b500-0af0b2ebeedc")
+		(uuid "103a9611-cf4c-4958-913e-a05c154fcd11")
 	)
 	(pad "7" smd rect
 		(at -0.63 -2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "0adca85c-3d0b-42d1-8cd0-ad585b68b13f")
+		(uuid "7f325525-2900-489c-b383-3086b5ca5012")
 	)
 	(pad "8" smd rect
 		(at -1.91 -2.91)
 		(size 0.6 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c7dd2eb3-1aac-4333-84be-af32d7541311")
+		(uuid "9d8ad9b3-9171-4574-96ce-1eeb80706a3d")
 	)
 	(pad "9" smd rect
 		(at 0 0 180)
 		(size 2 2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "aaa3b019-d4f8-4683-beb5-173e64902320")
+		(uuid "83f72522-b5c9-426c-8c81-ff26bb585041")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[PMIC]INJOINIC IP5306-I2C/[PMIC]INJOINIC IP5306-I2C.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 0.85)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -0 -0 -0)
 		)
 	)
 )

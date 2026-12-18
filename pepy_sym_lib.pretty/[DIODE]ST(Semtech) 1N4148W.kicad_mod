@@ -6,12 +6,12 @@
 	(descr "Diode Independent 75V 150mA Surface Mount SOD-123 1N4148W, LCSC C81598")
 	(tags "SOD-123 1N4148W")
 	(property "Reference" "REF**"
-		(at 0 -4 0)
+		(at -0.0254 -1.5494 0)
 		(layer "F.SilkS")
-		(uuid "a870121c-50fb-4bd2-90d7-e55371d53a74")
+		(uuid "102d2d25-a959-479a-8873-13dd3fc23a3e")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.7 0.7)
 				(thickness 0.15)
 			)
 		)
@@ -19,7 +19,8 @@
 	(property "Value" "[DIODE]ST(Semtech) 1N4148W"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "374c25ab-741f-462c-bbf6-81edd5a5acb7")
+		(hide yes)
+		(uuid "f0255db3-9200-48c8-8e6d-c2c4a5619ab4")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "24f884db-de6f-4cd7-bde5-bb334e36f63f")
+		(uuid "8d7b3784-3f0c-4aa2-903b-5ddf528ec57b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4b225193-9460-4b0e-8e65-924aff914948")
+		(uuid "38ece8da-15e6-4f57-a59c-1ec8db5dbcdb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "319b33a1-7b46-4efc-9f65-7090d900ddd1")
+		(uuid "afa7f63f-cc0b-4ab6-904a-b7a4d7cb0b02")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c3979157-c83c-4405-b3e3-786c9755f1f4")
+		(uuid "0ef85e69-137a-48fd-84e2-9652fe1e9f68")
 	)
 	(fp_line
 		(start -1.38 0.93)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "6387feb5-1ecd-48a0-9f76-4c8d3bd4fe3e")
+		(uuid "b20b593e-48b8-40de-9f8e-c7b2d4177b51")
 	)
 	(fp_line
 		(start -0.92 -0.88)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0c95003c-433f-4e9f-8f38-dd4c869d7d95")
+		(uuid "7fdda260-6497-4275-9b38-d17553363d7d")
 	)
 	(fp_line
 		(start 1.38 -0.93)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "10437517-7c23-407c-b8bb-d867d3ce864a")
+		(uuid "a413469e-52e2-4030-9902-33cb93251ba2")
 	)
 	(fp_line
 		(start 1.38 0.93)
@@ -110,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "810fde7f-c5a1-429a-adbb-637c9eda13ee")
+		(uuid "6ba2cf89-4477-4a85-90b9-9bc4d84023a9")
 	)
 	(fp_circle
 		(center -1.9 0.8)
@@ -121,7 +122,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "f7bf1bf7-328f-4180-8c4d-90a458a7c9af")
+		(uuid "f138c871-a700-4f7e-8a66-c5d5a74af795")
 	)
 	(fp_poly
 		(pts
@@ -134,7 +135,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "12d876f2-bade-402d-b929-4fbc9c0b48af")
+		(uuid "420b2696-cdcc-4349-b788-214e970448b6")
 	)
 	(fp_poly
 		(pts
@@ -146,56 +147,27 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "464c59bc-8cd9-477f-81bb-eee032094d21")
+		(uuid "f9d05c51-d434-4b63-a068-00c077d341ce")
 	)
-	(fp_line
-		(start -1.35 -0.8)
-		(end 1.35 -0.8)
+	(fp_rect
+		(start -2.3876 -1.1938)
+		(end 2.413 1.143)
 		(stroke
-			(width 0.05)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
-		(layer "F.CrtYd")
-		(uuid "1176412a-430e-4711-a632-d80e64ee716e")
-	)
-	(fp_line
-		(start -1.35 0.8)
-		(end -1.35 -0.8)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "1991bd17-2bca-43c8-adc5-bfaa92c32a71")
-	)
-	(fp_line
-		(start 1.35 -0.8)
-		(end 1.35 0.8)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "5c3bb4e3-931e-4fb7-894d-06a29b8ba8ca")
-	)
-	(fp_line
-		(start 1.35 0.8)
-		(end -1.35 0.8)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "5a6fa06e-b87a-4899-bdcf-b4db353d2200")
+		(fill no)
+		(layer "F.Fab")
+		(uuid "abc941d9-0499-4fea-9067-56fd7fc5f8fe")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0e296a3d-6666-420e-9f73-1eec1dc51bc1")
+		(uuid "b82555c9-9772-43d0-b7dd-5f92c6b726fb")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.125)
 			)
 		)
 	)
@@ -203,13 +175,13 @@
 		(at -1.73 0)
 		(size 1.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "65d5b96c-5733-4549-b33f-99f1adc89b0e")
+		(uuid "55c7e4e5-b8e4-43dd-ba9c-fb59fd7c44b9")
 	)
 	(pad "2" smd rect
 		(at 1.73 0)
 		(size 1.1 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "599af92d-fe80-4b33-ab1f-9d42c3407a07")
+		(uuid "7f52b476-f921-46b4-abb8-6960b94ac1f6")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[DIODE]ST(Semtech) 1N4148W/[DIODE]ST(Semtech) 1N4148W.step"

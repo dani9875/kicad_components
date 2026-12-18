@@ -81,17 +81,6 @@
 	)
 	(fp_circle
 		(center 0 0)
-		(end 1 0)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill none)
-		(layer "F.CrtYd")
-		(uuid "f02f025d-d308-4e0d-bc6c-e230724bf915")
-	)
-	(fp_circle
-		(center 0 0)
 		(end 0.7 0)
 		(stroke
 			(width 0.12)

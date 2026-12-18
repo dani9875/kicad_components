@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4 0)
 		(layer "F.SilkS")
-		(uuid "329953a7-a80b-49f4-9514-8672869fa4e8")
+		(uuid "929b108a-7036-4c7d-a85e-e42dd11320be")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[DCDC_POWER_MODULE]YLPTEC H0505S-2WR2"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "1f46d1a4-3400-4ade-a8aa-e1ada65e18b4")
+		(hide yes)
+		(uuid "ee5c0f46-93fa-42b8-b75d-13774c0c5d9c")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a37a3b87-9021-494d-a51e-0dfd6fb70c57")
+		(uuid "f19894bd-4301-4cde-a114-30ea17b9715d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f087acd0-9880-49cf-bde1-6bf145cf5add")
+		(uuid "f67fe7d6-a657-4fde-b48c-1fc9092c34f4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "962f2e03-9a7c-42ba-8ef7-3c1752e93279")
+		(uuid "2cc71abf-d7b0-43a7-930f-b4e3a51c7131")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "501824cc-0895-4218-a4b1-4cd07cd6985e")
+		(uuid "7dd037ef-717d-4888-acd7-83189ea549cc")
 	)
 	(fp_line
 		(start -9.75 7)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "60da7585-d162-4e4b-9f23-40a075d5c2e3")
+		(uuid "08860118-07f1-479c-8821-858df45d3e8a")
 	)
 	(fp_line
 		(start 9.75 -2.8)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7d5139dd-44f6-4030-bb33-61ca2b733b1e")
+		(uuid "ebb89ecb-b6a5-4698-bb99-8ad4c087bdc1")
 	)
 	(fp_line
 		(start 9.75 7)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b409c486-4792-4258-91a6-0ece136770c4")
+		(uuid "22c7f8a8-9c4e-49c8-a9e2-057375f17549")
 	)
 	(fp_circle
 		(center -9.75 7)
@@ -111,7 +112,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "06ced8f0-13d4-4c37-b579-dd2e0de4513b")
+		(uuid "d525671a-1ab1-4b9f-ac97-9bd65ef0da6e")
 	)
 	(fp_circle
 		(center -8.34 7.8)
@@ -122,18 +123,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "24e63e8e-8f05-4b20-baec-4d755eba3228")
-	)
-	(fp_circle
-		(center -8.37 5.94)
-		(end -8.12 5.94)
-		(stroke
-			(width 0.5)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "dd678189-dc83-419b-b43f-10c536f93569")
+		(uuid "c28de593-2080-494a-803c-a682e05d6c0e")
 	)
 	(fp_circle
 		(center -7.62 0)
@@ -144,7 +134,7 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "acf41cb0-ed09-4a93-8337-e7f7bac9325b")
+		(uuid "34b2e90d-d390-4937-bb43-80067109a19d")
 	)
 	(fp_line
 		(start -9.75 -2.8)
@@ -154,7 +144,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "3f0d867f-54ba-4ed1-b4ed-9a90b4fb366a")
+		(uuid "69cd7aa9-0385-4e97-82d7-6c4e3d7127f4")
 	)
 	(fp_line
 		(start -9.75 7)
@@ -164,7 +154,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "5ed6259f-d419-4a72-91ad-62101a0dbb7c")
+		(uuid "e6914736-e7d5-4480-816e-0b80c3924258")
 	)
 	(fp_line
 		(start 9.75 -2.8)
@@ -174,7 +164,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "497f44d8-aec2-4b74-94e8-0faebc56c168")
+		(uuid "134ddd1d-c733-4b16-b14c-43c88dfe9ac4")
 	)
 	(fp_line
 		(start 9.75 7)
@@ -184,12 +174,23 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "3c61f0ab-186d-4e6f-b4f6-a39eaf3b5013")
+		(uuid "cc343759-bb82-4ddf-a6a4-53010e871963")
+	)
+	(fp_rect
+		(start -10.2362 -3.175)
+		(end 10.1854 7.4168)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6849a616-54d4-4e4d-811b-d02e60237e56")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 2.032 0)
 		(layer "F.Fab")
-		(uuid "1b2208ae-b342-4863-8c55-82700c8d0c92")
+		(uuid "41e8dba9-adcf-46bd-8ad6-e070df2db5f6")
 		(effects
 			(font
 				(size 1 1)
@@ -203,7 +204,7 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "65b371bd-0348-49aa-b06b-76afc3095e36")
+		(uuid "3e535cb4-2305-43d9-9b43-fcc21359d9c4")
 	)
 	(pad "2" thru_hole circle
 		(at -5.08 0)
@@ -211,7 +212,7 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "83a12f9a-bdde-4088-907a-e1aa1d3117ce")
+		(uuid "92d34cfa-86c5-4cc8-8948-1bd184830446")
 	)
 	(pad "5" thru_hole circle
 		(at 2.54 0)
@@ -219,7 +220,7 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "e7668a0e-9000-4fae-80f7-8245692c7443")
+		(uuid "ef95fc57-6506-4177-a58d-c7878609a0e8")
 	)
 	(pad "7" thru_hole circle
 		(at 7.62 0)
@@ -227,18 +228,18 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8ce45db8-c8ba-4bf0-9540-5041787407ae")
+		(uuid "122eadc6-dfe6-40bb-803f-6feffbe61d92")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[DCDC_POWER_MODULE]YLPTEC H0505S-2WR2/[DCDC_POWER_MODULE]YLPTEC H0505S-2WR2.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 -2 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -0 -0 -0)
 		)
 	)
 )

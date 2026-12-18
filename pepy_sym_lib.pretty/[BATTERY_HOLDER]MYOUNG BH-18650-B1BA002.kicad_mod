@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -45.313 0)
 		(layer "F.SilkS")
-		(uuid "e55a12d9-f72b-4678-aad8-6287599a99d1")
+		(uuid "27c2e460-c163-4dbf-a787-0b85d251bf47")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[BATTERY_HOLDER]MYOUNG BH-18650-B1BA002"
 		(at 0 45.313 0)
 		(layer "F.Fab")
-		(uuid "c37cbb46-176e-489d-ba0c-85374c78a782")
+		(hide yes)
+		(uuid "06a880fd-d110-452e-acb7-6caad0cce81a")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "893e8e1a-7a64-4b56-a1bb-55fa1a393808")
+		(uuid "6492d68f-327b-4c6f-a822-45223cad9e01")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "67f26891-ed5b-4825-92bf-6d18cc1c91d8")
+		(uuid "1f6cb9c0-2006-4077-9c65-d062eca444a4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f6ab5252-6b86-4835-8519-530b30ef62ef")
+		(uuid "c579714b-3dc5-42e3-92a8-ee4596f66ead")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "67b4aadc-843f-444f-99c8-e1474bd1efe0")
+		(uuid "0972ddea-ace7-4297-abc8-7f6f099c817e")
 	)
 	(fp_line
 		(start -10.35 38.54)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "5ab81952-2eea-4771-a5f9-15f975d7a909")
+		(uuid "1c006b6b-914f-4184-b2f7-948218842843")
 	)
 	(fp_line
 		(start 0 -28.96)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7d1f4011-58cf-474d-adbd-56b16185ca63")
+		(uuid "04b732f4-8b32-4dbb-b2b8-1d6ae8671ab4")
 	)
 	(fp_line
 		(start 0 26.67)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e061b4ad-750d-463e-81f6-c1152d590136")
+		(uuid "20ed2614-83ab-4306-a249-67861d612280")
 	)
 	(fp_line
 		(start 1.14 -27.81)
@@ -110,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d65d104f-b06b-444d-8003-6e494def9770")
+		(uuid "f62fe6bd-39cd-49be-a99c-71b33ccc7734")
 	)
 	(fp_line
 		(start 10.35 -38.54)
@@ -120,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7fd89477-b305-4bce-8402-0957f732d7fc")
+		(uuid "8e6346e7-b75b-47af-98b3-a3b24ad92e63")
 	)
 	(fp_line
 		(start 10.35 38.54)
@@ -130,7 +131,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3de0b0e0-8243-4f9d-a1d0-c6329569f332")
+		(uuid "98beb551-f5e6-4170-9294-357828353ea2")
 	)
 	(fp_circle
 		(center 0 -27.81)
@@ -141,7 +142,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "5b4b240a-7f87-4b89-932f-62f879a0f128")
+		(uuid "8de9af80-1802-4cce-84ad-23bc941986ab")
 	)
 	(fp_circle
 		(center 0 27.81)
@@ -152,18 +153,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "9c17c7c9-7419-42bb-a0bf-2071cab40cc6")
-	)
-	(fp_circle
-		(center 10.35 43.02)
-		(end 10.38 43.02)
-		(stroke
-			(width 0.06)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "7bb627af-ace1-4bed-acf5-01f2f807e86b")
+		(uuid "75a6163d-7960-41ae-af05-d8f30a9124ea")
 	)
 	(fp_circle
 		(center 8 -35.84)
@@ -174,132 +164,23 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "d2c6818c-7989-4690-a56f-ed5e063af1f1")
+		(uuid "87f4de92-5215-429f-8224-ad7c16a8188c")
 	)
-	(fp_line
-		(start -10.35 -38.52)
-		(end -10.35 38.52)
+	(fp_rect
+		(start -11.811 -45.0342)
+		(end 11.7856 45.2374)
 		(stroke
-			(width 0.05)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
-		(layer "F.CrtYd")
-		(uuid "f82e5373-e5a2-48b3-9db6-3ca500e15563")
-	)
-	(fp_line
-		(start -10.35 38.52)
-		(end 9.5 38.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "2a44005c-0985-455e-8c92-b56fc8f0b392")
-	)
-	(fp_line
-		(start -10 38)
-		(end -9.8 0)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "db5a0d82-eea9-4e55-b6b1-8202fe826bb8")
-	)
-	(fp_line
-		(start -9.8 -38)
-		(end 9.9 -38)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "e9cf8d22-f2ad-490d-9271-69f3cce4390a")
-	)
-	(fp_line
-		(start -9.8 0)
-		(end -9.8 -38)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "205b2b48-a9f8-458b-aaf9-9ee1dc4f4abc")
-	)
-	(fp_line
-		(start 9.5 38)
-		(end -10 38)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "4e1acd7b-4947-4126-9ca3-4837e0f654a6")
-	)
-	(fp_line
-		(start 9.5 38.5)
-		(end 9.5 38)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "dfe5466c-847a-43b8-b4f5-c36cd7fadc71")
-	)
-	(fp_line
-		(start 9.7 0.3)
-		(end 9.8 38.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "2d59f5d4-d9c1-497a-8eea-4e7ed7ec3a2e")
-	)
-	(fp_line
-		(start 9.8 38.5)
-		(end 10.35 38.52)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "543ff9af-06a0-4a13-b7fe-c4ecaa91aa09")
-	)
-	(fp_line
-		(start 9.9 -38)
-		(end 9.7 0.3)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "9a317809-0a3f-40ee-8fde-7715de88da29")
-	)
-	(fp_line
-		(start 10.35 -38.52)
-		(end -10.35 -38.52)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "c1898b65-3302-497c-900e-ed4119366b74")
-	)
-	(fp_line
-		(start 10.35 38.52)
-		(end 10.35 -38.52)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "629c6122-7d2a-4543-8dda-0915c52134a0")
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a6cdf55e-41cb-4524-995f-2fa438a00d47")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f9d3f271-6230-470a-be13-29d5196a7f1c")
+		(uuid "3b7c2386-770c-4bed-9a92-e7e9592090c4")
 		(effects
 			(font
 				(size 1 1)
@@ -313,19 +194,19 @@
 		(drill 2.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "508faed5-684f-4993-9400-df093863d9b4")
+		(uuid "100b37c7-ef4a-4fc1-b963-dd07035b7af7")
 	)
 	(pad "1" smd rect
 		(at 0 41.31)
 		(size 7.62 5.08)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "dda985ee-786b-4cfb-97d2-f2fdeec26cb8")
+		(uuid "c3e3a3cf-212c-4eb3-a013-e137222077dd")
 	)
 	(pad "2" smd rect
 		(at 0 -41.31)
 		(size 7.62 5.08)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "29427aa8-5470-4ce1-8381-81ba67c78c38")
+		(uuid "bf421370-4847-4e4d-95eb-197873f64a0b")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[BATTERY_HOLDER]MYOUNG BH-18650-B1BA002/[BATTERY_HOLDER]MYOUNG BH-18650-B1BA002.step"

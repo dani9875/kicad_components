@@ -6,9 +6,9 @@
 	(descr "Cylindrical 10A 1 SMD Fuseholders RoHS 65800001009, LCSC C122783")
 	(tags "SMD 65800001009")
 	(property "Reference" "REF**"
-		(at 0 -4 0)
+		(at 0 -6.2992 0)
 		(layer "F.SilkS")
-		(uuid "44559ee8-de87-4373-a966-e3e26f5aac38")
+		(uuid "d244729d-70e0-4e20-97dc-b25ce6a9508e")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[FUSE_HOLDER]Littelfuse 65800001009"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "1f438cd6-ab64-49e7-92bd-409b2ef5baac")
+		(hide yes)
+		(uuid "eb6737e7-70e7-4332-8dbe-ec025ef5a9fa")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "20ed243d-845a-49a4-a451-50fa8bb54d02")
+		(uuid "c0ae827e-fd33-49bc-ac95-cdba9b3ff95f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1f20b81e-12c0-4927-8d35-6b23d6fa0bc4")
+		(uuid "6c8b0393-e3da-4500-ad41-dfa816541867")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "925d6649-d2dc-4c5b-95bc-e2e791fcbfea")
+		(uuid "531255a7-9fb4-411b-95db-b4e95405a215")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "cccf8884-2292-41c3-b263-a0119c377ac9")
+		(uuid "d7d706a2-ca3e-46ec-9b33-c858e279c76d")
 	)
 	(fp_line
 		(start -11.3 -3.3)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "370fd1c7-6d7c-4baa-8ea4-92ba15a79688")
+		(uuid "4a5f6c29-d80b-42f1-b24e-42a8899979d8")
 	)
 	(fp_line
 		(start -11.3 3.43)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "77a7014f-551e-41e4-b5d3-38d8990ced1c")
+		(uuid "ad9ba574-54ec-4fcc-9047-cbd8ed10e998")
 	)
 	(fp_line
 		(start -11.3 5.08)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9edc5dde-d77e-4d9d-96d9-add56a6248ca")
+		(uuid "32181b9d-c914-4f0c-82c3-5a0f24b18958")
 	)
 	(fp_line
 		(start 11.43 -5.08)
@@ -110,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8e3d48b1-4d7a-4497-b320-c76deeea0d3c")
+		(uuid "a6f0c65c-3ffd-44ab-b636-55de6e22b3e7")
 	)
 	(fp_line
 		(start 11.43 5.08)
@@ -120,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "6359a3cf-487e-44e1-a85d-94408957f866")
+		(uuid "2e0d00a1-b2d4-4774-91a7-435025fa7657")
 	)
 	(fp_circle
 		(center -11.35 -5.04)
@@ -131,52 +132,23 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "05c77863-3bd1-491b-85fe-baa95b4998ad")
+		(uuid "a7478737-2280-4b33-bbd2-ad44fc3990f7")
 	)
-	(fp_line
-		(start -11.35 -5.04)
-		(end 11.35 -5.04)
+	(fp_rect
+		(start -12.1412 -5.5118)
+		(end 12.065 5.588)
 		(stroke
-			(width 0.05)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
-		(layer "F.CrtYd")
-		(uuid "a07f086f-ddef-48a8-966c-71d68eaaffa1")
-	)
-	(fp_line
-		(start -11.35 5.04)
-		(end -11.35 -5.04)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "f6bdd2e7-f67e-4c6f-a933-fd0997de778c")
-	)
-	(fp_line
-		(start 11.35 -5.04)
-		(end 11.35 5.04)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "378009d0-40be-48a1-9a57-449602498fbc")
-	)
-	(fp_line
-		(start 11.35 5.04)
-		(end -11.35 5.04)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "827cff93-86ca-4dd1-827e-ad99beb552db")
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ad404079-cf02-474e-a254-553a0e852a18")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "177d9785-c6d6-4d27-af93-4b51a37018b6")
+		(uuid "10edf3ce-80e0-4970-85e1-b99d8f4e1864")
 		(effects
 			(font
 				(size 1 1)
@@ -188,13 +160,13 @@
 		(at -8.9 0 180)
 		(size 6 6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "416745f6-cdd8-4584-abcd-7304ce1e5d4f")
+		(uuid "41efedeb-1cf2-46de-a703-f2b6e7c8fb2f")
 	)
 	(pad "2" smd rect
 		(at 8.9 0)
 		(size 6 6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a934fdb1-5161-40fd-82ac-1d23569e72d4")
+		(uuid "ee829b1b-a7da-437d-aaae-cbda9a020d97")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[FUSE_HOLDER]Littelfuse 65800001009/[FUSE_HOLDER]Littelfuse 65800001009.step"

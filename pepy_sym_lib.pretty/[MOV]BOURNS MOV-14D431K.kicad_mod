@@ -6,9 +6,9 @@
 	(descr "430V 4.5kA Varistor Through Hole,P=7.5mm MOV-14D431K, LCSC C1527438")
 	(tags "Through Hole,P=7.5mm MOV-14D431K")
 	(property "Reference" "REF**"
-		(at 0 -5.5 0)
+		(at 0 -4.0386 0)
 		(layer "F.SilkS")
-		(uuid "0b8f18e4-23e7-4cde-ba53-99db59c7a502")
+		(uuid "5128f627-ee47-4964-a838-c5151c1c4af5")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[MOV]BOURNS MOV-14D431K"
 		(at 0 5.5 0)
 		(layer "F.Fab")
-		(uuid "40b72483-5e20-4966-b006-789ecfdc4201")
+		(hide yes)
+		(uuid "d81b3daa-5e8c-4ebd-b57b-fcf4e69d2cae")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4b1e7135-6d7e-49e4-a5a0-926bf5d6cdb9")
+		(uuid "fdf5c0cb-e5af-4bc2-a9fd-2c93e796992f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b2804885-4fb5-4614-bf59-7be4ae080e66")
+		(uuid "a5f176d0-d632-4d8a-b0bb-6af436552b03")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7c4c5eb5-7293-452d-b5b2-5c7a91903e82")
+		(uuid "d3521d64-ea20-40cb-aaf7-772068adce55")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8f707c95-e445-4d78-b7d3-ac4234efa77d")
+		(uuid "84185d60-6150-4255-9b69-02c74c8fbcf2")
 	)
 	(fp_line
 		(start -8.25 2.8)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b499a2b0-cfe8-44a1-bc59-1fd034cd3ec8")
+		(uuid "81cf9367-89fb-41db-a7f2-57f49328b9ab")
 	)
 	(fp_line
 		(start 8.25 -2.8)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "84160137-de55-44da-8c6e-7697576ed1b8")
+		(uuid "6e0da987-2bf2-4fab-8c6a-5a6f64f61e0f")
 	)
 	(fp_line
 		(start 8.25 2.8)
@@ -100,58 +101,18 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "cb38f34f-cba6-4852-88d3-7a793fec31ee")
+		(uuid "cdb032ea-642f-47d9-a665-bc642c2f71f9")
 	)
-	(fp_circle
-		(center -8.38 -2.93)
-		(end -8.35 -2.93)
+	(fp_rect
+		(start -8.509 -3.2004)
+		(end 8.509 3.2004)
 		(stroke
-			(width 0.06)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "F.SilkS")
-		(uuid "fed92a79-5af3-45c6-bc54-eda2065903aa")
-	)
-	(fp_line
-		(start -8.38 -2.93)
-		(end 8.38 -2.93)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "ca67a7aa-aa6e-4d23-9c0a-1a58b6611a04")
-	)
-	(fp_line
-		(start -8.38 2.93)
-		(end -8.38 -2.93)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "c21f800b-7b41-49aa-8648-ffa007cd3a09")
-	)
-	(fp_line
-		(start 8.38 -2.93)
-		(end 8.38 2.93)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "d3f588f3-b501-4a3b-8a53-19f907547b07")
-	)
-	(fp_line
-		(start 8.38 2.93)
-		(end -8.38 2.93)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "5a492b0b-73d7-45ae-a9c8-2a0fc9b36eb6")
+		(layer "F.Fab")
+		(uuid "2d64624b-f115-405f-ba51-bc79e5b9ed93")
 	)
 	(fp_circle
 		(center -3.8 -1.5)
@@ -162,7 +123,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "b79125b1-01f0-47ed-b88b-7883dbb74714")
+		(uuid "7e8da647-51ce-4b60-9892-8b9bc9146a2d")
 	)
 	(fp_circle
 		(center 3.8 1.5)
@@ -173,12 +134,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "06b574ef-c9d7-4f9d-8883-fe8810c1434f")
+		(uuid "3561b587-d71b-419d-a772-24d5413ac321")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "7e2d69ed-e94d-4959-85dd-c0dee2f017ba")
+		(uuid "7adc1992-a566-4a27-9570-aee8ede047b8")
 		(effects
 			(font
 				(size 1 1)
@@ -192,7 +153,7 @@
 		(drill 1.399998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "17a1011a-0f64-40c3-9c7c-2dc59c340e07")
+		(uuid "9100269a-51de-44e3-b4bb-e702021907b0")
 	)
 	(pad "2" thru_hole circle
 		(at 3.8 1.5)
@@ -200,7 +161,7 @@
 		(drill 1.399998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "1c0110b1-bd24-4272-acfa-9c8245cfd51c")
+		(uuid "8e7cf3d2-8432-4e6c-898a-2bd0a7deec11")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[MOV]BOURNS MOV-14D431K/[MOV]BOURNS MOV-14D431K.step"

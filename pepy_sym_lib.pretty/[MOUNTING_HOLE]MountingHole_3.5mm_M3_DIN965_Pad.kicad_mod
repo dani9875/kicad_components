@@ -67,17 +67,6 @@
 		(layer "Cmts.User")
 		(uuid "b9ba1372-2b0e-4a17-9e52-639d268fbf0b")
 	)
-	(fp_circle
-		(center -0.0162 0.0254)
-		(end 3.7338 0.0254)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "7a6f77c5-14ea-43fd-a3c9-a1e5bf9ae5ed")
-	)
 	(fp_text user "${REFERENCE}"
 		(at -0.0162 0.0254 0)
 		(layer "F.Fab")

@@ -6,9 +6,9 @@
 	(descr "15kΩ 8W Wirewound Resistor ±250ppm/℃ ±5% Through Hole,D9xL31.5mm Through Hole Resistors RoHS EWWR0008J15K0T9, LCSC C349019")
 	(tags "Through Hole,D9xL31.5mm EWWR0008J15K0T9")
 	(property "Reference" "REF**"
-		(at 0 -4 0)
+		(at 0 -6.5024 0)
 		(layer "F.SilkS")
-		(uuid "dd25c9d2-5d5e-4e28-8d88-b2e4e5420c02")
+		(uuid "e2dc669f-644e-4aca-9c8f-3984045608f2")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[RES_THT]RESI EWWR0008J15K0T9"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "776fc7ff-6822-420b-ae98-d767b176eaa1")
+		(hide yes)
+		(uuid "56a9a1c9-766c-4bf1-b0f3-6abcee017587")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6160f1e3-908b-49b8-8628-cc710f5d3525")
+		(uuid "39daa843-c749-494f-8fba-2e59349837bf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c4b6c1c2-8bd4-4d18-8b70-265f92775e57")
+		(uuid "c3ff89e2-2b64-4cd1-8a1c-07f46398c716")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "89f99427-4160-41c4-bcd7-0865a7f5de44")
+		(uuid "cd977322-ac60-409f-96ee-0f385270dd85")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "149f2bf7-6af0-4e6e-8d66-1a23dcdffd44")
+		(uuid "8b6c674b-4f4a-4e70-91ac-a8d3fa0b5a86")
 	)
 	(fp_line
 		(start 16.3 -5)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "fa50e063-da38-4502-a9d8-62ec47c712c6")
+		(uuid "0aea29e4-386f-48de-a51f-7fb3668e07a1")
 	)
 	(fp_line
 		(start 16.3 -5)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7e8e705d-d2c8-4db1-9802-3a8a881cabd0")
+		(uuid "24167e65-93b7-44c8-b4ce-b90bff23cc10")
 	)
 	(fp_line
 		(start 16.3 5)
@@ -100,58 +101,18 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b2bbde00-41b3-4e2f-a37f-2aa29c8d1616")
+		(uuid "f478bca0-cfa3-4ecf-98ea-4b280b0bedae")
 	)
-	(fp_circle
-		(center -18.88 4.5)
-		(end -18.85 4.5)
+	(fp_rect
+		(start -20.0914 -5.7912)
+		(end 20.1676 5.7912)
 		(stroke
-			(width 0.06)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "F.SilkS")
-		(uuid "3c04ebfa-5896-4380-8702-099e87a350ca")
-	)
-	(fp_line
-		(start -15.75 -4.5)
-		(end 15.75 -4.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "1cd3846a-7e8b-4381-8d6b-79b85ac5d7ff")
-	)
-	(fp_line
-		(start -15.75 4.5)
-		(end -15.75 -4.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "3e6806d8-83e2-4ba6-99d2-c754d2045e69")
-	)
-	(fp_line
-		(start 15.75 -4.5)
-		(end 15.75 4.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "e8b3f1cc-0e30-4924-a617-28e6c4be8506")
-	)
-	(fp_line
-		(start 15.75 4.5)
-		(end -15.75 4.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "544961c3-f2b5-4413-8942-4ceeb42bc06a")
+		(layer "F.Fab")
+		(uuid "dc93063c-aec7-4dbc-abc6-1636ec1e0d19")
 	)
 	(fp_circle
 		(center -18.5 0)
@@ -162,7 +123,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "fa5a1ac9-ee6f-4656-87b4-2439b678fa59")
+		(uuid "702a3fd3-cc82-4e4b-ac7b-408945df7081")
 	)
 	(fp_circle
 		(center 18.5 0)
@@ -173,12 +134,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "2f9e7ac0-6c52-43d7-9413-cdbb0a8bb826")
+		(uuid "f4601fd7-df66-4637-a579-95e4d86cafa4")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ee8e1a1b-dfa2-46be-96dd-b6086cf77062")
+		(uuid "a64c44c3-5100-4ee4-bd44-df839eea4d29")
 		(effects
 			(font
 				(size 1 1)
@@ -192,7 +153,7 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "75cf7d4d-1811-49c2-8ce4-b2e8d4e34cfa")
+		(uuid "257423cd-ba3c-40cb-acd1-d1bd0f9bc988")
 	)
 	(pad "2" thru_hole circle
 		(at 18.5 0)
@@ -200,18 +161,18 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "50daf230-20a0-413f-a953-4e03e941e051")
+		(uuid "f2784972-8e61-46e4-9737-e4f16292079a")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[RES_THT]RESI EWWR0008J15K0T9/[RES_THT]RESI EWWR0008J15K0T9.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 5)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -0 -0 -0)
 		)
 	)
 )

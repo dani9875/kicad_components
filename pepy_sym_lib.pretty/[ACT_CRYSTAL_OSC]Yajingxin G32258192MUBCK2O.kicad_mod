@@ -6,9 +6,9 @@
 	(descr "Oscillator 8.192MHz 1.8V~3.3V SMD3225-4P G32258192MUBCK2O, LCSC C20885053")
 	(tags "SMD3225-4P G32258192MUBCK2O")
 	(property "Reference" "REF**"
-		(at 0 -4.875 0)
+		(at 0 -2.6162 0)
 		(layer "F.SilkS")
-		(uuid "a021050d-6bbe-4718-ba1e-0e119d317a39")
+		(uuid "371fb79b-e3bd-4d27-99b7-45d1dd4bbdcf")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[ACT_CRYSTAL_OSC]Yajingxin G32258192MUBCK2O"
 		(at 0 4.875 0)
 		(layer "F.Fab")
-		(uuid "654f99dc-8a57-4a3d-84f3-52ed202b7999")
+		(hide yes)
+		(uuid "d954019b-c9d9-4586-b64c-d88ec3a60278")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ac6a528e-61c9-49f5-937a-d1a73bf01e26")
+		(uuid "dda87c51-88b1-413f-8fe5-6c42fba518c3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "32eebc2e-823d-4e4c-aa0d-83c6030ef4ce")
+		(uuid "cef4f021-4a73-4602-be5a-8befae83e34a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ea504553-9938-4a24-bd17-474bfd9e0657")
+		(uuid "5802c114-a583-42ba-bcbc-f4bf91037e11")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2baa9ae7-734a-4dfc-abbe-49b0e2a7d983")
+		(uuid "5f44a00c-828c-4a5a-8ec0-360bce89b556")
 	)
 	(fp_line
 		(start -2.29 1.9)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a2d94aab-298b-461b-92b7-894bb27d30b9")
+		(uuid "7d6881b3-da7f-46f3-96fa-68f0f052a80e")
 	)
 	(fp_line
 		(start -2.03 -1.72)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "5e1b2d40-5757-45fa-9950-b64d9e8e8f0b")
+		(uuid "acd95b7d-54a5-4f39-bbf0-6c35c59bf033")
 	)
 	(fp_line
 		(start -2.03 1.68)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "abf66891-78be-4eaa-b3a7-dd962a06c7d1")
+		(uuid "d7307b79-d104-4ce8-8b8a-0b10dd74b7b1")
 	)
 	(fp_line
 		(start 2.07 -1.72)
@@ -110,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b77f4450-3a06-40c1-9419-e642436d5acc")
+		(uuid "2fb94d53-a13e-4093-9281-24bee55c0b9b")
 	)
 	(fp_line
 		(start 2.07 1.68)
@@ -120,77 +121,26 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "417315d6-6047-442f-9950-ca8874c6e6ee")
+		(uuid "dc8f454b-9913-42fd-87c4-8ec39174c9db")
 	)
-	(fp_circle
-		(center -1.6 1.25)
-		(end -1.57 1.25)
+	(fp_rect
+		(start -2.6924 -1.9304)
+		(end 2.54 2.1336)
 		(stroke
-			(width 0.06)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "F.SilkS")
-		(uuid "2e35f515-d2c0-4386-9522-aabe4c47334b")
-	)
-	(fp_circle
-		(center -1.09 1.57)
-		(end -0.96 1.57)
-		(stroke
-			(width 0.25)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "c65b4791-e051-4db1-89ee-e023dedd31c7")
-	)
-	(fp_line
-		(start -1.6 -1.25)
-		(end 1.6 -1.25)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "049cd1ab-c030-4515-9431-32a61374e02b")
-	)
-	(fp_line
-		(start -1.6 1.25)
-		(end -1.6 -1.25)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "0a20c6cb-63a9-4d67-910b-395876884ab5")
-	)
-	(fp_line
-		(start 1.6 -1.25)
-		(end 1.6 1.25)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "a1ff06d2-29af-4af2-8018-d30d1c19521c")
-	)
-	(fp_line
-		(start 1.6 1.25)
-		(end -1.6 1.25)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "983604c8-3370-4a1d-af46-396f05e8ead6")
+		(layer "F.Fab")
+		(uuid "2057ceba-f1fc-40e0-93ef-4b3acbde0078")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5c1cb57c-3edd-470c-a0bc-9aa54febc245")
+		(uuid "ff1aacf8-67ee-407e-a43d-542f5599c03b")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -199,25 +149,25 @@
 		(at -1.1 0.88)
 		(size 1.4 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "5531b821-b766-4bff-b2af-369c242ed409")
+		(uuid "a5749b65-79a0-4219-8c42-635c554d9725")
 	)
 	(pad "2" smd rect
 		(at 1.1 0.88)
 		(size 1.4 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "0e3fdbfd-fbf6-448a-bc2f-28a879b6ab7f")
+		(uuid "a632cc20-0cbb-4abc-b60a-b5e341fd4b3f")
 	)
 	(pad "3" smd rect
 		(at 1.1 -0.88)
 		(size 1.4 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "cb099842-833c-4836-8247-8e280c09423b")
+		(uuid "9a6c1ee9-8768-4b27-acd6-8d77e2e14a94")
 	)
 	(pad "4" smd rect
 		(at -1.1 -0.88)
 		(size 1.4 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c192f70f-038e-46a6-854a-d6cd1700264b")
+		(uuid "f03f5d49-7dbc-49c7-ab71-5e41d94731eb")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[ACT_CRYSTAL_OSC]Yajingxin G32258192MUBCK2O/[ACT_CRYSTAL_OSC]Yajingxin G32258192MUBCK2O.step"

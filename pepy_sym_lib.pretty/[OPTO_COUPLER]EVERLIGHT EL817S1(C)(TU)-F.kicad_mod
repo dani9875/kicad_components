@@ -6,9 +6,9 @@
 	(descr "Phototransistor Output 5kVrms SOP-4-2.54mm EL817S1(C)(TU)-F, LCSC C2912100")
 	(tags "SOP-4-2.54mm EL817S1(C)(TU)-F")
 	(property "Reference" "REF**"
-		(at 0 -5.27 0)
+		(at 0 -3.2512 0)
 		(layer "F.SilkS")
-		(uuid "1877743d-710a-4d7c-b80f-a1a57361e85c")
+		(uuid "ca9fc018-9b1a-4557-8388-85616d44ec92")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[OPTO_COUPLER]EVERLIGHT EL817S1(C)(TU)-F"
 		(at 0 5.27 0)
 		(layer "F.Fab")
-		(uuid "b1c83e77-3a61-4dc8-9ad6-e8fb5e76bbbc")
+		(hide yes)
+		(uuid "ca88b03b-1064-433a-88e6-5d4735b93d9f")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dc08246a-9f7e-4383-9e5c-1268c5834f10")
+		(uuid "a4076c5a-9071-4011-be8f-1f9f6d5ef07e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1a7c985d-f42d-4374-8890-a29f62213349")
+		(uuid "24f09ba8-5395-461e-9120-2a524b785f07")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "124b5dba-3d97-4010-9a6c-4624be1bb24c")
+		(uuid "9d23489a-6294-4d68-ad73-d88d7ef0466a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a89bfed3-c24d-479b-b290-fe6aea62dd1b")
+		(uuid "451e28fc-8663-471a-9b9f-a818d71101a0")
 	)
 	(fp_line
 		(start -2.85 2.38)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "db92d497-0cc6-427f-a7cd-83b44b894a54")
+		(uuid "a788e2ce-9a8e-4233-8d44-dfef6ca142ca")
 	)
 	(fp_line
 		(start 2.85 -2.38)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c7028c6a-ce3b-44c4-b549-4f7ac83d4a65")
+		(uuid "3e04b75f-b86c-4c01-b3c8-e75e43798a1a")
 	)
 	(fp_line
 		(start 2.85 2.38)
@@ -100,18 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9158f6cd-ca42-4853-b7c1-095f125601c9")
-	)
-	(fp_circle
-		(center -5.15 -2.3)
-		(end -5.12 -2.3)
-		(stroke
-			(width 0.06)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "d68df5f7-3d5a-495a-aee2-8f8a3bfcd3c3")
+		(uuid "22a96b9c-03c7-4aca-b9e5-0765ef85178f")
 	)
 	(fp_circle
 		(center -3.56 -2.54)
@@ -122,7 +112,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "b879d7e8-acfb-4125-abf6-1ab207e5d42e")
+		(uuid "7ce6258e-9cd8-484e-b3b8-97aa22a308bd")
 	)
 	(fp_circle
 		(center -2.44 -1.97)
@@ -133,7 +123,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "93e2a88e-d887-44cd-953f-91a34c67f964")
+		(uuid "fbc58980-8cfa-4f6a-872c-efadc211a888")
 	)
 	(fp_circle
 		(center -4.06 -1.27)
@@ -144,45 +134,26 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "9e851fc6-6378-43da-8361-5cc0dfc009af")
+		(uuid "a55e7c44-09c3-466e-8838-7c67050dd62b")
 	)
-	(fp_line
-		(start -3.25 2.3)
-		(end 3.25 2.3)
+	(fp_rect
+		(start -6.1976 -3.0226)
+		(end 6.2484 2.921)
 		(stroke
-			(width 0.05)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
-		(layer "F.CrtYd")
-		(uuid "2f000dbb-2467-4718-b30f-ea9246d6f270")
-	)
-	(fp_line
-		(start 3.25 -2.3)
-		(end -3.25 2.3)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "0586385e-4e0f-45d2-8a57-10ee03639c95")
-	)
-	(fp_line
-		(start 3.25 2.3)
-		(end 3.25 -2.3)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "5ba4f16c-8ade-449b-a215-b354f50b0b4e")
+		(fill no)
+		(layer "F.Fab")
+		(uuid "808cddcf-c097-4e9f-a7ad-9b3253e0265a")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "6c428acc-2c9c-408a-b621-575dda770989")
+		(uuid "e256cbfd-9e38-4409-84b2-41075c7e45d1")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -191,25 +162,25 @@
 		(at -4.45 -1.27)
 		(size 2.6 1.422)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "2eb0c27a-a555-4f95-85cf-c3e4fa1242c4")
+		(uuid "8805e18f-fda8-435d-a127-749c1c8b1434")
 	)
 	(pad "2" smd rect
 		(at -4.45 1.27)
 		(size 2.6 1.422)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "cd7cb35b-b2f6-4592-89dd-8760f85ff415")
+		(uuid "ee662572-9e7e-4caf-bdce-fe317b0e6bf2")
 	)
 	(pad "3" smd rect
 		(at 4.45 1.27)
 		(size 2.6 1.422)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "7f516430-3b40-458b-b5bf-8d3c2286e9fa")
+		(uuid "b986c23b-0733-43c7-ae93-d4f4048a787d")
 	)
 	(pad "4" smd rect
 		(at 4.45 -1.27)
 		(size 2.6 1.422)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "7249620a-ad2e-490c-baef-90292b9d2d19")
+		(uuid "62e8b0a4-5b3c-4958-a5ff-abff273ab7e5")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[OPTO_COUPLER]EVERLIGHT EL817S1(C)(TU)-F/[OPTO_COUPLER]EVERLIGHT EL817S1(C)(TU)-F.step"

@@ -6,9 +6,9 @@
 	(descr "600V 4A Through Hole TO-220F BT136-600E,127, LCSC C123074")
 	(tags "TO-220F BT136-600E,127")
 	(property "Reference" "REF**"
-		(at 0 -6.54 0)
+		(at 0 -6.1468 0)
 		(layer "F.SilkS")
-		(uuid "a1a813dd-b4f3-4fe0-80ff-11186789ea62")
+		(uuid "24c134eb-fe09-48a0-af70-af60c16c9cbb")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[TRIAC]WeEn BT136-600E,127"
 		(at 0 6.54 0)
 		(layer "F.Fab")
-		(uuid "472ec330-ecf1-486b-9e5d-3b631c660911")
+		(hide yes)
+		(uuid "046a5617-64f4-4cd3-87ef-ca8e8b6ee25c")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0a5abd2c-20d7-41be-bbdc-52f88c538d66")
+		(uuid "dd00a1e0-b319-4c92-afe1-8faafbf30aff")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ee24114b-cc90-4522-bb70-da9003e21479")
+		(uuid "bbe1f4a6-8ac5-4620-8732-3cf2948cabd0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f11dfb35-7232-46f2-8429-a30d31cafa97")
+		(uuid "608acf28-8188-45e5-af33-837a58dad10f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7abc67e8-6c31-4978-ba22-16dcb63e182d")
+		(uuid "291f8791-7351-4fa1-9c3c-97aec4679cbb")
 	)
 	(fp_line
 		(start -1.78 5.08)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "61192a58-5484-4f1e-bc12-6f05a089edee")
+		(uuid "88bd0d5b-0607-4d1a-87cc-58a31bd99d35")
 	)
 	(fp_line
 		(start 1.83 -5.08)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "10ee22c5-f0e2-4f48-9d40-53add1eb01a8")
+		(uuid "6197f4dc-19b6-4821-96f5-3cbba7076ec6")
 	)
 	(fp_line
 		(start 2.67 -5.08)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "1f2f5d5e-cb8b-4c2a-b1f4-7637c3301ce3")
+		(uuid "041b4448-c6f5-47dc-a551-ea95030cfe2d")
 	)
 	(fp_line
 		(start 2.67 5.08)
@@ -110,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "778534ea-1399-4b8c-9410-3c6d9e05377f")
+		(uuid "b1a82122-c776-4e8d-b8be-1f66906f556a")
 	)
 	(fp_arc
 		(start -2.46 -2.77)
@@ -121,7 +122,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "45d01a62-0a9b-42e8-90e4-9fc6a73cfdc2")
+		(uuid "1afe92e5-e210-4f32-8cd9-76b5ca8204ff")
 	)
 	(fp_circle
 		(center -1.87 -5)
@@ -132,18 +133,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "53c12eda-44ca-4e18-8a16-c1390fac8231")
-	)
-	(fp_circle
-		(center -2.03 -2.79)
-		(end -1.83 -2.79)
-		(stroke
-			(width 0.4)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "a541d3eb-a7b8-42cc-ab7a-26e1bd1adeae")
+		(uuid "853cc637-540f-4425-86f3-836e83ad9297")
 	)
 	(fp_line
 		(start -1.87 -5)
@@ -153,7 +143,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "59257c0c-47f5-479f-a1ad-4673aacad09d")
+		(uuid "3a78b86f-3585-42af-924f-3a83cf25827b")
 	)
 	(fp_line
 		(start -1.87 5)
@@ -163,7 +153,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d56e6449-76dd-45d1-8ed9-fef98715b093")
+		(uuid "b78502b7-7227-4dc2-aa8a-a4d47b783414")
 	)
 	(fp_line
 		(start 2.63 -5)
@@ -173,7 +163,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "4afedebb-8f43-4223-9159-d70999041015")
+		(uuid "1e44974f-8560-4387-998f-3ad432089a84")
 	)
 	(fp_line
 		(start 2.63 5)
@@ -183,15 +173,26 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "fecb5181-480d-48eb-a753-dc36de6745f8")
+		(uuid "8cc2d067-4666-48de-829d-26a016c3be81")
+	)
+	(fp_rect
+		(start -3.4036 -5.4356)
+		(end 3.5052 5.4864)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b6fbb286-2df5-4100-bd24-222691654051")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "e223d784-8b34-47d1-93ed-c847c5e40b65")
+		(uuid "2d451e1d-a569-427d-8c6b-8a1ad596ae90")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -202,7 +203,7 @@
 		(drill 1.300022)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "502366a1-7421-48e9-b735-a6220727aec5")
+		(uuid "22f9ae68-0a4f-4ba2-adf0-effef1cc7b7a")
 	)
 	(pad "2" thru_hole oval
 		(at 0 0 270)
@@ -210,7 +211,7 @@
 		(drill 1.300022)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "9f07f063-7304-4e09-a9df-efa317c5ec94")
+		(uuid "8db2fbf4-dd9a-4037-8d56-76bc7e9c1583")
 	)
 	(pad "3" thru_hole oval
 		(at 0 2.54 270)
@@ -218,7 +219,7 @@
 		(drill 1.300022)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "e30da24e-163c-48b9-b9c6-d65163fa19e3")
+		(uuid "e42fd906-9cee-443c-b0f4-ae03f4887a7f")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[TRIAC]WeEn BT136-600E,127/[TRIAC]WeEn BT136-600E,127.step"
@@ -229,7 +230,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -0 -0 -90)
 		)
 	)
 )

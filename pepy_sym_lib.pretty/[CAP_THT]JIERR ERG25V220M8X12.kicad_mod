@@ -106,26 +106,6 @@
 		(layer "F.SilkS")
 		(uuid "77f29c6e-b03e-4d6d-a23c-262b3a1fe813")
 	)
-	(fp_line
-		(start 0 4.07)
-		(end 0 4.07)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "b787e928-d4f5-452e-89c9-79e9a881c23b")
-	)
-	(fp_line
-		(start 0 4.07)
-		(end 0 4.07)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "bc05d023-0978-48b9-be06-c40fad017f52")
-	)
 	(fp_arc
 		(start 0.07 -4)
 		(mid 0.045605 4.000109)

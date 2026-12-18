@@ -155,46 +155,6 @@
 		(layer "F.SilkS")
 		(uuid "4dfc4e7d-4a9f-4de7-a57f-17d6c54fd34c")
 	)
-	(fp_line
-		(start -5.43 -2.43)
-		(end 5.43 -2.43)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "8647098c-4b56-4c40-b91f-d050bcff9a1a")
-	)
-	(fp_line
-		(start -5.43 2.43)
-		(end -5.43 -2.43)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "770a3e21-f186-460f-a0b8-7485337cc870")
-	)
-	(fp_line
-		(start 5.43 -2.43)
-		(end 5.43 2.43)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "f45d8271-acee-49ea-bb1b-bb1400e33277")
-	)
-	(fp_line
-		(start 5.43 2.43)
-		(end -5.43 2.43)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "782ae7a6-c1e4-4cd1-9dc4-26ae50ce6d39")
-	)
 	(fp_circle
 		(center -2.55 0)
 		(end -2.3 0)

@@ -6,12 +6,12 @@
 	(descr "N-Channel 30V Surface Mount SOT-23-3L AO3400A, LCSC C20917")
 	(tags "SOT-23 AO3400A")
 	(property "Reference" "REF**"
-		(at 0 -4.95 0)
+		(at 0 -2.0574 0)
 		(layer "F.SilkS")
-		(uuid "1897aa6d-f67f-4d94-a353-bade834a8798")
+		(uuid "4bc7f025-31dd-4a3c-9550-ffadccba86f5")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -19,7 +19,8 @@
 	(property "Value" "[NMOS]AOS AO3400A"
 		(at 0 4.95 0)
 		(layer "F.Fab")
-		(uuid "4c5709ed-5713-404d-94a1-3f85ee190ed2")
+		(hide yes)
+		(uuid "252ee912-e231-49f5-84f7-2ab9fb5d7924")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a37d4c9f-c8cc-446d-b3cd-7535e1740dd6")
+		(uuid "ea61d4e8-a416-4daa-acfe-91a77499b35f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4fa74243-7424-4ece-90bc-80021a5c2c40")
+		(uuid "b0978301-c699-4b67-a9cd-d2ea68ed8e6b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "23955854-2393-4c65-b7b0-3f5d19845275")
+		(uuid "f7294f63-c52f-4be3-8f29-8967853d8637")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "eb91385a-fe4e-4a28-a317-6722a194030e")
+		(uuid "6232cecd-9a8f-437b-9702-072c3b70ce3e")
 	)
 	(fp_line
 		(start -0.73 1.53)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7d69a25f-1333-436f-b9b7-c9f821fe2185")
+		(uuid "4245597b-4803-4047-857e-e0073733492f")
 	)
 	(fp_line
 		(start 0.73 -1.53)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "436fe074-5037-400b-9b97-67d54166dd09")
+		(uuid "b306fbc0-f912-452e-9395-44117c521509")
 	)
 	(fp_line
 		(start 0.73 -0.46)
@@ -100,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "79f32fd7-b48b-46e1-8b5e-9100ee631299")
+		(uuid "728c7e34-12bf-4e0a-a653-8da89fc259b1")
 	)
 	(fp_line
 		(start 0.73 1.53)
@@ -110,78 +111,38 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ad055750-4c2a-4b41-9fdc-fef2f8e27662")
+		(uuid "c62767de-81c2-482a-b053-2d2fbe7d2cbe")
 	)
 	(fp_circle
 		(center 1.2 1.45)
-		(end 1.23 1.45)
+		(end 1.3 1.45)
 		(stroke
 			(width 0.06)
 			(type solid)
 		)
-		(fill no)
+		(fill yes)
 		(layer "F.SilkS")
-		(uuid "c09289ef-06a2-4605-b5b7-6f0aefdbb754")
+		(uuid "90e46bf8-3b02-498e-9567-5758a1dfa092")
 	)
-	(fp_circle
-		(center 1.46 1.1)
-		(end 1.56 1.1)
+	(fp_rect
+		(start -1.6002 -1.7272)
+		(end 1.6764 1.8542)
 		(stroke
-			(width 0.2)
-			(type solid)
+			(width 0.1)
+			(type default)
 		)
 		(fill no)
-		(layer "Cmts.User")
-		(uuid "b3ebb3c1-fee7-419f-95e6-8c46529427a3")
-	)
-	(fp_line
-		(start -0.65 -1.45)
-		(end 0.65 -1.45)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "60c3e9a9-c4e2-4b01-99dc-587687198cf2")
-	)
-	(fp_line
-		(start -0.65 1.45)
-		(end -0.65 -1.45)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "c8d4fb44-636c-416d-b204-b46589db18ae")
-	)
-	(fp_line
-		(start 0.65 -1.45)
-		(end 0.65 1.45)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "507cf588-8145-4a41-a3cd-6226090d2d6d")
-	)
-	(fp_line
-		(start 0.65 1.45)
-		(end -0.65 1.45)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "cdc62b44-f715-435a-9d79-ffefb62f93e2")
+		(layer "F.Fab")
+		(uuid "cf8657aa-97f0-44e0-8636-42469d777424")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "e0f9bc09-423d-4f82-9272-2fdacfaa0ef9")
+		(uuid "fa7aaa6d-43c9-40f8-8e3f-609e61b2a2a0")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.125)
 			)
 		)
 	)
@@ -189,19 +150,19 @@
 		(at 1 0.95)
 		(size 1 0.65)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "89a5b2c5-ec2e-4b39-963b-dbb2ab80ca87")
+		(uuid "d5ad40ec-d85a-4c21-98e8-330267e7036a")
 	)
 	(pad "2" smd rect
 		(at 1 -0.95)
 		(size 1 0.65)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "b4ff5f28-e79a-437f-a72f-01920cbf25e4")
+		(uuid "01c8763f-93ce-4df6-9af7-9d2648c40d40")
 	)
 	(pad "3" smd rect
 		(at -1 0)
 		(size 1 0.65)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "83961e28-db65-48da-8f61-b51368821542")
+		(uuid "9452c154-6267-4246-8653-669737f994c7")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[NMOS]AOS AO3400A/[NMOS]AOS AO3400A.step"
@@ -212,7 +173,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -0 -0 -180)
 		)
 	)
 )

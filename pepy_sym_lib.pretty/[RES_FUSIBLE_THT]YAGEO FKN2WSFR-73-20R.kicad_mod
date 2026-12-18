@@ -6,9 +6,9 @@
 	(descr "20Ω 2W Wirewound Resistor ±350ppm/℃ ±1% Through Hole,D4.6xL11.5mm Through Hole Resistors RoHS FKN2WSFR-73-20R, LCSC C1768374")
 	(tags "Through Hole,D4.6xL11.5mm FKN2WSFR-73-20R")
 	(property "Reference" "REF**"
-		(at 0 -4 0)
+		(at 0 -3.4036 0)
 		(layer "F.SilkS")
-		(uuid "54c5fe80-5cef-498a-be12-2a1fd817c8b4")
+		(uuid "0e40f87f-021b-4c08-aba4-0df5bc6a060d")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,8 @@
 	(property "Value" "[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "6cbb3eda-2bdc-4c3d-925d-353f0f067fd3")
+		(hide yes)
+		(uuid "b344ca67-a152-4511-a3a2-942992bf0840")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "94eae623-6b72-4755-b4a5-289a13a4e647")
+		(uuid "be8e3d5b-bd51-4608-b507-c09e01656b14")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "23b88a66-6577-4c28-882d-86de4743eb9c")
+		(uuid "39cd8cb0-3cef-4d2e-926a-ba093186da77")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "61548055-027a-4b1f-aea9-6b19e1dae6f8")
+		(uuid "0b022eac-cb0e-4563-90d4-917681f673a2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -70,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2d415e96-9a68-42ae-989e-e8bae806d93a")
+		(uuid "31339520-d65c-4ee4-87d0-d6cbec2274ba")
 	)
 	(fp_line
 		(start -5.72 2.29)
@@ -80,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f7cf7693-bdaf-488a-91a8-c7e009463544")
+		(uuid "0fbe8b81-e6cc-4377-b913-28b4320f9ff2")
 	)
 	(fp_line
 		(start 5.72 -2.29)
@@ -90,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "fa1e742d-830b-4054-961e-8f086fef1131")
+		(uuid "dcd3b3d1-253e-459e-90a8-942de3d9c348")
 	)
 	(fp_line
 		(start 5.72 2.29)
@@ -100,18 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3c74bd70-1536-4efa-8006-8d52be1bc746")
-	)
-	(fp_circle
-		(center -8.15 2.3)
-		(end -8.12 2.3)
-		(stroke
-			(width 0.06)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "faac6dd7-0a3f-4efe-881f-4cda9ee56d5b")
+		(uuid "58dabd21-8805-405f-b57a-dcd3ced08165")
 	)
 	(fp_line
 		(start -5.75 -2.3)
@@ -121,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "c5a8d1ff-62b5-4362-b8db-07250b3a1052")
+		(uuid "ef5e0f3b-1b54-41f3-ab74-5f1c2cc5c5cf")
 	)
 	(fp_line
 		(start -5.75 2.3)
@@ -131,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "2d43b0f5-61c1-4f89-bee6-051b18eb0db8")
+		(uuid "6074c158-1fba-4a08-a49f-eaefe7387d9a")
 	)
 	(fp_line
 		(start 5.75 -2.3)
@@ -141,7 +131,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "491f2622-f13d-4aee-ae66-d6eecece7f96")
+		(uuid "b27c667d-dd79-4a68-8e23-04b6029793b3")
 	)
 	(fp_line
 		(start 5.75 2.3)
@@ -151,7 +141,18 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "6aa3305f-40f7-4a00-a905-7adac01f7147")
+		(uuid "eb1f7280-c663-43f1-919e-e6536e946832")
+	)
+	(fp_rect
+		(start -8.89 -2.7432)
+		(end 8.8138 2.7432)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f010710a-f67e-4b8c-a901-023bd2a998cb")
 	)
 	(fp_circle
 		(center -7.75 0)
@@ -162,7 +163,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "1d1001f5-d9c0-4f7b-89a1-00e52d2a42e0")
+		(uuid "f0d1eb60-acdf-466c-ad34-a5503dd5c7df")
 	)
 	(fp_circle
 		(center 7.75 0)
@@ -173,12 +174,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "263b5df5-7c52-4e51-be02-71d5538e15a9")
+		(uuid "961e0ab5-d75c-47fc-8400-9a19423e8526")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "d53d46d8-d5c9-445f-89d1-6fb559542092")
+		(uuid "11531d58-d4e1-4700-b428-fde10506dfdf")
 		(effects
 			(font
 				(size 1 1)
@@ -192,7 +193,7 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "209243f1-5aca-4a6b-a2b2-31d9fa15574d")
+		(uuid "6ee32730-0a39-4f63-a904-b3897b24c010")
 	)
 	(pad "2" thru_hole circle
 		(at 7.75 0)
@@ -200,18 +201,18 @@
 		(drill 0.999998)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4573d9fe-4540-4607-aba6-d0f4b4b8b505")
+		(uuid "88fe28cd-7677-4348-923a-232ad1b5a347")
 	)
 	(embedded_fonts no)
 	(model "${ORIGINAL_COMPONENTS}/[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R/[RES_FUSIBLE_THT]YAGEO FKN2WSFR-73-20R.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 2.5)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -0 -0 -0)
 		)
 	)
 )
