@@ -1,0 +1,331 @@
+(footprint "[FPC_18P_05MM]JUSHUO AFC07-S18ECA-00"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "FFC/FPC Connector 18 Position 0.5mm Pitch Top Contact Surface Mount, Right Angle AFC07-S18ECA-00, LCSC C262640")
+	(tags "SMD,P=0.5mm,Surface Mount,Right Angle AFC07-S18ECA-00")
+	(property "Reference" "REF**"
+		(at 0 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "0e1aa313-577d-49c5-9c5c-c65294d0dd93")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "[FPC_18P_05MM]JUSHUO AFC07-S18ECA-00"
+		(at 0 5.133 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5628989-b9ea-46f5-aee7-f5c0eaafe118")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44e1727c-55bf-4cd5-9af0-26e40b569806")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94decb32-8678-4eac-8671-65df21dcc55f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C262640"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3818d8ab-ceb6-4862-9c35-1a881d70f665")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.38 5.22)
+		(end -7.38 4.39)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "57e0fca2-7e9e-4bd8-8afe-833f7e200658")
+	)
+	(fp_line
+		(start -7.37 -0.63)
+		(end -7.36 3.95)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d97e14aa-af4b-4f68-ae84-d34990473a0e")
+	)
+	(fp_line
+		(start -7.37 -0.63)
+		(end -4.64 -0.63)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82aafd3e-5990-4967-a95d-08e173cc0aa8")
+	)
+	(fp_line
+		(start -6.44 2.81)
+		(end -6.44 3.97)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae923f1d-6239-40c7-9a0a-79563f663bb0")
+	)
+	(fp_line
+		(start 6.38 3.97)
+		(end 6.38 2.81)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa8021ed-90f3-4513-97d5-1978bcdc636b")
+	)
+	(fp_line
+		(start 7.33 -0.64)
+		(end 4.7 -0.64)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "872e4664-1e58-436e-9d96-e6e8cc302686")
+	)
+	(fp_line
+		(start 7.33 3.97)
+		(end -7.37 3.97)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8cc873ee-6f61-48b5-b425-c2525463915c")
+	)
+	(fp_line
+		(start 7.33 3.97)
+		(end 7.33 -0.64)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4359a87f-fe77-4375-940c-8d8a23d61f96")
+	)
+	(fp_line
+		(start 7.33 5.22)
+		(end -7.38 5.22)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "40a3f294-e2c9-4a4e-ba09-10ef98b98e64")
+	)
+	(fp_line
+		(start 7.33 5.22)
+		(end 7.33 4.39)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "232f21df-0bb2-4f2e-80a4-d1cba215bd12")
+	)
+	(fp_circle
+		(center -4.9276 -1.18)
+		(end -4.8276 -1.18)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "fbd9571c-1f20-4786-ba64-87b79e9c4894")
+	)
+	(fp_rect
+		(start -7.9756 -2.159)
+		(end 7.874 5.6642)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "81801566-11ea-4166-aa55-26ec4613d9a9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.7272 0)
+		(layer "F.Fab")
+		(uuid "15cb062b-d318-4a53-9728-7a044a48a91c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.26 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7f4dca04-dc3f-40cd-b2cf-3f5df65e84b9")
+	)
+	(pad "2" smd rect
+		(at -3.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "95b86c61-a9f5-4a13-a670-3676d73c899b")
+	)
+	(pad "3" smd rect
+		(at -3.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "34af0434-ffb3-471b-818a-58aa3030d8d1")
+	)
+	(pad "4" smd rect
+		(at -2.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6d275ca5-a591-4b73-b0fa-195922154a5a")
+	)
+	(pad "5" smd rect
+		(at -2.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "457baca2-ca04-4ea1-8d15-00f051053867")
+	)
+	(pad "6" smd rect
+		(at -1.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9375e467-eeb3-4dd6-be3f-78d2156eb8f7")
+	)
+	(pad "7" smd rect
+		(at -1.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f83afa50-21ad-42c0-8aba-5353a56eb5bb")
+	)
+	(pad "8" smd rect
+		(at -0.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9252d233-24e1-478a-b611-f7408e1a40bd")
+	)
+	(pad "9" smd rect
+		(at -0.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "abfc1b8d-f717-46a3-9fee-1c2c67e9f8ca")
+	)
+	(pad "10" smd rect
+		(at 0.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "139fbe3c-4c8d-4b7c-bf59-5460b13eb66c")
+	)
+	(pad "11" smd rect
+		(at 0.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "35604490-8ae3-46c6-8ed3-d7ad9cee1435")
+	)
+	(pad "12" smd rect
+		(at 1.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1425694c-05e9-4d77-bdfc-b5f3eaa0bea1")
+	)
+	(pad "13" smd rect
+		(at 1.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "78599552-428b-46fc-b227-26c346ba7bcf")
+	)
+	(pad "14" smd rect
+		(at 2.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f5629f0b-81f5-457e-a6a8-f53831d24a78")
+	)
+	(pad "15" smd rect
+		(at 2.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0f24296c-c4d0-4249-8da6-c7db0c268547")
+	)
+	(pad "16" smd rect
+		(at 3.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9521fa60-8144-4a7d-ab94-8eb636bbbd4e")
+	)
+	(pad "17" smd rect
+		(at 3.75 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bff8295f-681a-4fa4-9b3f-b1fc09483e73")
+	)
+	(pad "18" smd rect
+		(at 4.25 -1.13 180)
+		(size 0.3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cf6189eb-a3ed-45ff-b27e-32af2f159bfa")
+	)
+	(pad "19" smd rect
+		(at 5.9 1.13 180)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9b668b3f-eafb-4759-a76d-c977999cbbe3")
+	)
+	(pad "20" smd rect
+		(at -5.9 1.13)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a4813fe6-901c-4eeb-a298-7cfb5ef4dbd2")
+	)
+	(embedded_fonts no)
+	(model "${ORIGINAL_COMPONENTS}/[FPC_18P_05MM]JUSHUO AFC07-S18ECA-00/[FPC_18P_05MM]JUSHUO AFC07-S18ECA-00.step"
+		(offset
+			(xyz 14.4 -1 -1.7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
